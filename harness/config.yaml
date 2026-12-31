@@ -1,0 +1,36 @@
+# Autonomous Bidirectional Evaluation & Ratchet Harness Configuration
+directions:
+  - ary_to_en
+  - en_to_ary
+
+deployment_budget:
+  max_ary_to_en_mb: 60.0
+  max_en_to_ary_mb: 60.0
+  max_total_bundle_mb: 70.0
+  quantization: int8
+
+decoding:
+  beam_size: 2
+  repetition_penalty: 1.0
+  no_repeat_ngram_size: 5
+  length_penalty: 1.05
+  coverage_penalty: 0.0
+
+gates:
+  max_splice_glitch_rate: 0.0
+  max_nonword_rate: 0.01
+  max_msa_drift_rate: 0.02
+  min_length_ratio: 0.45
+  max_length_ratio: 2.15
+  max_p95_latency_ms: 950.0
+  min_contrastive_pass_rate: 0.95
+  min_ary_to_en_sem: 90.0
+  min_en_to_ary_chrf: 48.0
+
+anti_hacking:
+  max_eval_jaccard: 0.55
+  max_eval_cosine: 0.85
+  holdout_visibility: aggregate_only
+  max_mutations_per_step: 1
+  plateau_stop_iterations: 4
+  max_cpu_minutes_per_run: 8.0

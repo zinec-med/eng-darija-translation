@@ -1,0 +1,16 @@
+{
+  "drive_1m_raw": 1000000,
+  "drive_1m_clean_unique": 977600,
+  "drive_1m_heldout_test": 1000,
+  "drive_1m_skeleton_buckets": 1207,
+  "v3_master_total": 40500,
+  "v3_drive_1m_diverse_25pct": 10000,
+  "v3_natural_targeted_75pct": 30500,
+  "filter_stats": {
+    "kept_Daily Life": 350000,
+    "kept_Travel & Directions": 228000,
+    "kept_Numbers & Quantities": 222000,
+    "kept_Descriptions": 177600,
+    "dropped_dup": 22400
+  }
+}

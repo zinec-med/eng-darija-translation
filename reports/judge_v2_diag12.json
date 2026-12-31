@@ -1,0 +1,347 @@
+{
+  "input_dataset": "data/benchmarks/darija_12_diagnostic.jsonl",
+  "models_dir": "models/release",
+  "mode": "local",
+  "num_examples": 12,
+  "corpus_metrics": {
+    "bleu": 28.98,
+    "chrf++": 51.65,
+    "ter": 48.53,
+    "avg_judge_score_out_of_25": 12.92
+  },
+  "severity_distribution": {
+    "major": 5,
+    "moderate": 5,
+    "minor": 1,
+    "critical": 1
+  },
+  "error_category_distribution": {
+    "pronoun": 2,
+    "idiom": 1
+  },
+  "recommendation_distribution": {
+    "correct_and_retrain": 6,
+    "human_review": 5,
+    "keep": 1
+  },
+  "judgments": [
+    {
+      "source": "إلى ما لقيتيش الطوبيس اللي كيدوز من حدا الحومة، سول شي واحد واش كاين شي طريق آخر يوصلك للمطار بلا ما تبدل بزاف ديال المواصلات.",
+      "model_translation": "If you find the bus that goes through the store, asked someone else to reach you another way to the airport without changeing the airport.",
+      "corrected_translation": "If you can't find the bus that passes near the neighbourhood, ask someone if there's another route that can get you to the airport without changing transportation too many times.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 42.0,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [
+        "conditional",
+        "negation",
+        "relative_clause",
+        "vocabulary",
+        "long_sentence"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 1,
+      "latency_ms": 449.4
+    },
+    {
+      "source": "قال ليا صاحبي باللي كان باغي يجي عندنا البارح ولكن الخدمة شداتو وما قدرش يخرج.",
+      "model_translation": "He told me my friend that he wanted to come to us yesterday, but the work and could not go out.",
+      "corrected_translation": "My friend told me that he wanted to come over yesterday, but work kept him busy and he couldn't leave.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 53.44,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [
+        "pronoun",
+        "tense",
+        "negation",
+        "vocabulary"
+      ],
+      "training_recommendation": "human_review",
+      "id": 2,
+      "latency_ms": 295.32
+    },
+    {
+      "source": "عطيتها الكتاب اللي سلفتيني وقلت ليها ترجعو ليك ملي تسالي منو.",
+      "model_translation": "I gave her the book that you took me and told it back to you when you finish.",
+      "corrected_translation": "I gave her the book you lent me and told her to give it back to you when she finishes reading it.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 13
+      },
+      "sentence_chrf++": 54.12,
+      "severity": "major",
+      "errors": [
+        {
+          "category": "pronoun",
+          "source_span": "عطيتها الكتاب اللي سلفتيني وقلت ليها ترجعو ليك ملي تسالي منو",
+          "model_span": "I gave her the book that you took me and told it back to you",
+          "explanation": "Pronoun mismatch vs reference (ref={'i': 1, 'her': 2, 'you': 2, 'me': 1, 'she': 1}, hyp={'i': 1, 'her': 1, 'you': 3, 'me': 1}).",
+          "suggested_correction": "I gave her the book you lent me and told her to give it back to you when she finishes reading it."
+        }
+      ],
+      "linguistic_tags": [
+        "pronoun",
+        "relative_clause",
+        "tense"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 3,
+      "latency_ms": 213.51
+    },
+    {
+      "source": "كون عرفت باللي غادي تتأخر هاد القدر، ما كنتش غادي نبقى كنتسناك حتى لهاد الوقت.",
+      "model_translation": "If I knew that you will be late, I would not wait for you until this time.",
+      "corrected_translation": "If I had known you were going to be this late, I wouldn't have kept waiting for you until now.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 40.67,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [
+        "conditional",
+        "tense",
+        "negation",
+        "pronoun"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 4,
+      "latency_ms": 221.47
+    },
+    {
+      "source": "ما تحكمش على شي واحد من المظهر ديالو، حيث ما كتعرفش شنو داز منو فحياتو.",
+      "model_translation": "Don't judge someone from his appearance, where you don't know what he passed on his life.",
+      "corrected_translation": "Don't judge someone by their appearance, because you don't know what they've been through in life.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 13
+      },
+      "sentence_chrf++": 54.2,
+      "severity": "major",
+      "errors": [
+        {
+          "category": "pronoun",
+          "source_span": "ما تحكمش على شي واحد من المظهر ديالو، حيث ما كتعرفش شنو داز ",
+          "model_span": "Don't judge someone from his appearance, where you don't kno",
+          "explanation": "Pronoun mismatch vs reference (ref={'their': 1, 'you': 1, 'they': 1}, hyp={'his': 2, 'you': 1, 'he': 1}).",
+          "suggested_correction": "Don't judge someone by their appearance, because you don't know what they've been through in life."
+        }
+      ],
+      "linguistic_tags": [
+        "negation",
+        "idiom",
+        "pronoun"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 5,
+      "latency_ms": 290.89
+    },
+    {
+      "source": "يمكن نمشيو غدا إلا ما تبدلاتش الأحوال الجوية، ولكن خاصنا نتأكدو واش الطريق محلولة.",
+      "model_translation": "We can go tomorrow if we don't change, but we need to make sure if the road is open.",
+      "corrected_translation": "We might go tomorrow if the weather conditions don't change, but we need to make sure the road is open.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 69.51,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [
+        "conditional",
+        "negation",
+        "vocabulary"
+      ],
+      "training_recommendation": "keep",
+      "id": 6,
+      "latency_ms": 347.21
+    },
+    {
+      "source": "منين وصلنا للمحطة، لقينا القطار مشى، واضطرينا نتسناو حتى يجي القطار اللي من بعد.",
+      "model_translation": "When we arrive at the station, we found the train, and we had to wait for us to come on the next train.",
+      "corrected_translation": "When we arrived at the station, we found that the train had already left, so we had to wait for the next one.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 62.52,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [
+        "tense",
+        "relative_clause",
+        "long_sentence"
+      ],
+      "training_recommendation": "human_review",
+      "id": 7,
+      "latency_ms": 327.49
+    },
+    {
+      "source": "اللي بغا العسل يصبر لقريص النحل.",
+      "model_translation": "who wants to be patient with the bed.",
+      "corrected_translation": "Whoever wants honey must be willing to endure bee stings.",
+      "scores": {
+        "semantic_accuracy": 1,
+        "grammar": 1,
+        "lexical_accuracy": 0,
+        "completeness": 1,
+        "fluency": 1,
+        "total": 4
+      },
+      "sentence_chrf++": 17.34,
+      "severity": "critical",
+      "errors": [
+        {
+          "category": "idiom",
+          "source_span": "اللي بغا العسل يصبر لقريص النحل.",
+          "model_span": "who wants to be patient with the bed.",
+          "explanation": "Low character-ngram semantic overlap with reference (chrF++=17.3).",
+          "suggested_correction": "Whoever wants honey must be willing to endure bee stings."
+        }
+      ],
+      "linguistic_tags": [
+        "idiom",
+        "relative_clause"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 8,
+      "latency_ms": 155.32
+    },
+    {
+      "source": "ماشي حيث ما جاوبتكش يعني ما بغيتش نهضر معاك، غير كنت مشغول وما كانش عندي الوقت.",
+      "model_translation": "I didn't reply to you, that I don't want to talk with you, but I was busy.",
+      "corrected_translation": "Just because I didn't reply to you doesn't mean I don't want to talk to you. I was simply busy and didn't have time.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 43.15,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [
+        "negation",
+        "pronoun",
+        "tense"
+      ],
+      "training_recommendation": "correct_and_retrain",
+      "id": 9,
+      "latency_ms": 328.59
+    },
+    {
+      "source": "البنت اللي شفتيها البارح هي ختي، والراجل اللي كان معاها هو الأستاذ اللي كيقريها فالجامعة.",
+      "model_translation": "The girl who saw her sister is my sister, and the man with her was the teacher who was reading at the university.",
+      "corrected_translation": "The girl you saw yesterday is my sister, and the man who was with her is the professor who teaches her at university.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 57.87,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [
+        "relative_clause",
+        "pronoun",
+        "tense"
+      ],
+      "training_recommendation": "human_review",
+      "id": 10,
+      "latency_ms": 290.87
+    },
+    {
+      "source": "إلا كنتي فبلاصتي، واش كنتي غادي تقبل تخدم فواحد المدينة بعيدة على عائلتك غير باش تربح شوية ديال الفلوس؟",
+      "model_translation": "If you are in my place, would you accept work in a distance from your family just to make some money?",
+      "corrected_translation": "If you were in my position, would you accept working in a city far away from your family just to earn a little money?",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 56.42,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [
+        "conditional",
+        "pronoun",
+        "vocabulary",
+        "long_sentence"
+      ],
+      "training_recommendation": "human_review",
+      "id": 11,
+      "latency_ms": 293.24
+    },
+    {
+      "source": "رغم أنني كنت عارف باللي الاجتماع غادي يبدا مع الثامنة، بقيت كنتسنى صاحبي حيث وعدني يجي ياخذني بالسيارة، ولكن فالأخير عيط ليا وقال ليا باللي الطوموبيل تعطلات.",
+      "model_translation": "Although I knew that the meeting is going to start with eight, I was waiting for my friend where he promised me to take me by a car, but at last he called me, and told me the car.",
+      "corrected_translation": "Although I knew the meeting was going to start at eight, I kept waiting for my friend because he had promised to pick me up by car. But eventually, he called and told me that his car had broken down.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 53.59,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [
+        "long_sentence",
+        "tense",
+        "pronoun",
+        "vocabulary",
+        "relative_clause"
+      ],
+      "training_recommendation": "human_review",
+      "id": 12,
+      "latency_ms": 549.12
+    }
+  ]
+}

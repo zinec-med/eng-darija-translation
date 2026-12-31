@@ -1,0 +1,135 @@
+{
+  "tag": "v8_r1",
+  "suites": {
+    "hard_300k_test": {
+      "n": 200,
+      "bleu": 82.84,
+      "chrf++": 88.29,
+      "ter": 12.46,
+      "judge_pct": 95.68,
+      "pass_minor_or_none_pct": 96.0,
+      "avg_ms": 47.0,
+      "samples": [
+        [
+          "كيما كتعرف، مع أول أزمة حقيقية، ما قدرنا نعرفو لا فين مشا لا واش باغي يرجع أصلا، وحتى الخدمة ديال السيمانة الجاية تعقلات بسببهم.",
+          "As you already know, at the first real crisis, we couldn't figure out where he went or whether he even plans to come back, and even next week's work got derailed because of them.",
+          "As you already know, at the first real crisis, we couldn't figure out where he went or whether he even plans to come back, and even next week's work got derailed because of them."
+        ],
+        [
+          "واللي كيعصب أكثر هو أن ف الرباط، الماء ديال العين بارد، ولكن العائلة خايفة من العين ديال بنادم، وإيلا بقينا هكا ما غاديش نوصلو ل حتى شي نتيجة.",
+          "And what's even more frustrating is that in Rabat, the spring water is ice-cold, yet the family's worried about people giving them the evil eye, and if we keep going like this, we won't get anywhere.",
+          "And what's even more frustrating is that in Rabat, the spring water is ice-cold, yet the family's worried about people, and if we keep going like this, we won't get anywhere."
+        ],
+        [
+          "صراحة، ف نص الليل، مخبلين ليا الوريقات ديال التمارة كاملين وسط البزطام الصغير، المشكل ماشي ف الفلوس قد ما هو ف الاحترام.",
+          "Honestly, in the middle of the night, all my work stubs from busting my tail got jammed into a tangled mess inside my little wallet, it's not even about the money as much as it is about basic respect.",
+          "Honestly, in the middle of the night, all my work stubs from busting my tail got jammed into a tangled mess inside a little wallet, it's not even about the money as much as it is about basic respect."
+        ]
+      ]
+    },
+    "custom_hard_30": {
+      "n": 30,
+      "bleu": 28.76,
+      "chrf++": 49.63,
+      "ter": 53.51,
+      "judge_pct": 54.67,
+      "pass_minor_or_none_pct": 23.3,
+      "avg_ms": 25.7,
+      "samples": [
+        [
+          "ماشي حيت سكتت ليك يعني خايف منك، غير ما بغيتش ندير الصداع قدام الناس.",
+          "Just because I stayed quiet doesn't mean I'm afraid of you; I just didn't want to cause a scene in front of people.",
+          "Just because I stayed for you doesn't mean I'm afraid of you, except I don't want to make noise in front of everybody."
+        ],
+        [
+          "مول الحانوت عطاه الكريدي بالنية ولكن فالأخير غبر وما بقاش كيبان فالحومة.",
+          "The corner-store owner gave him credit on good faith, but in the end he disappeared and stopped showing up in the neighborhood.",
+          "The corner store gave him credited him credit, but at the end it's just making it back and there's nothing left left."
+        ],
+        [
+          "تكونيكطا معايا ف Zoom مع العشرة باش نفاليديو الكود قبل ما نصيفطو ال API للكليان.",
+          "Hop on Zoom with me at ten so we can validate the code before sending the API to the client.",
+          "Beaking with Zooom at 10 so we can send a code before I dropped up to the client."
+        ]
+      ]
+    },
+    "drive_2m_test": {
+      "n": 200,
+      "bleu": 89.98,
+      "chrf++": 93.44,
+      "ter": 7.25,
+      "judge_pct": 96.86,
+      "pass_minor_or_none_pct": 98.5,
+      "avg_ms": 30.0,
+      "samples": [
+        [
+          "أختي، فين حطيتي السوارت ديال الدار؟ حيت ما بغيتش نضيع الفرصة، سول حتى صحابك.",
+          "Hey sis, where did you put the house keys? Because I don't want to miss the chance, Ask your friends too.",
+          "Hey sis, where did you put the house keys? Because I don't want to miss the chance, Ask your friends too."
+        ],
+        [
+          "غير بيناتنا، شحال كيدير الكرا فهاد الحي؟ حيت المدير سولني عليها، غير قول ليا آه ولا لا.",
+          "Just between us, how much is rent in this neighborhood? Because the boss asked me about it, Just tell me yes or no.",
+          "Just between us, how much is rent in this neighborhood? Because the boss asked me about it, Just tell me yes or no."
+        ],
+        [
+          "ألالة، علاش ما جيتيش للحفلة؟ باش نرتبو الأمور مزيان، الله يرحم الوالدين.",
+          "Ma'am, why didn't you come to the party? So we can organize things properly, Appreciate it so much.",
+          "Ma'am, why didn't you come to the party? So we can organize things properly, Appreciate it up."
+        ]
+      ]
+    },
+    "diag_12_frozen": {
+      "n": 12,
+      "bleu": 35.7,
+      "chrf++": 55.28,
+      "ter": 45.96,
+      "judge_pct": 54.33,
+      "pass_minor_or_none_pct": 16.7,
+      "avg_ms": 59.4,
+      "samples": [
+        [
+          "إلى ما لقيتيش الطوبيس اللي كيدوز من حدا الحومة، سول شي واحد واش كاين شي طريق آخر يوصلك للمطار بلا ما تبدل بزاف ديال المواصلات.",
+          "If you can't find the bus that passes near the neighbourhood, ask someone if there's another route that can get you to the airport without changing transportation too many times.",
+          "If you can't find the bus that passes near the neighborhood, asked someone else to get you another way to the airport without a change."
+        ],
+        [
+          "قال ليا صاحبي باللي كان باغي يجي عندنا البارح ولكن الخدمة شداتو وما قدرش يخرج.",
+          "My friend told me that he wanted to come over yesterday, but work kept him busy and he couldn't leave.",
+          "My friend asked me that he wanted to come yesterday, but the work got caught caught him and couldn't go out."
+        ],
+        [
+          "عطيتها الكتاب اللي سلفتيني وقلت ليها ترجعو ليك ملي تسالي منو.",
+          "I gave her the book you lent me and told her to give it back to you when she finishes reading it.",
+          "I gave her the book you lent me and told her to get back to you once you're done."
+        ]
+      ]
+    },
+    "ling_200_nat": {
+      "n": 200,
+      "bleu": 31.82,
+      "chrf++": 48.33,
+      "ter": 60.17,
+      "judge_pct": 48.56,
+      "pass_minor_or_none_pct": 20.0,
+      "avg_ms": 39.0,
+      "samples": [
+        [
+          "المجتمع الراقي ديال فيريير بدا كيتعصب حيت الانتقادات ديالهم ما كانتش كأثر في ميسيو دو رينال.",
+          "The high society of Verrieres began to grow indignant that its anathemas were making so little impression upon M. de Renal.",
+          "The honest society of Verriered to be frustrating because M. de Renal didn't affect any effect on M. De Renal."
+        ],
+        [
+          "«شنو خاصنا نديرو؟» قال للكونت، وهو ما عارفش راسو شنو كيدير، غير حيت ولف يشاورو فكلشي.",
+          "- Que faut-il faire ? dit-il au comte, sans trop savoir ce qu'il faisait lui-même et entraîné par l'habitude de le consulter sur tout.",
+          "'What should we do?' he said to the count, when he don't know what they actually know, except because they showed up, and they just saw him everything."
+        ],
+        [
+          "كروا دي سيد تورز كاينة فالعمارة رقم 9، عمارة أومليل، شارع الحسن التاني فأكادير. يمكن ليك تتصل بيهم على الرقم 0528825225 باش تاخد المزيد من التوجيهات.",
+          "CROIX DU SUD TOURS is located at N° 9, Imm Oumlil, Av. Hassan II in Agadir. You can call them at 0528 825225 for further directions.",
+          "Croa de Sidi TOURS is located at ATM n°9, Imm Amill, Bd Hassan II in Agadir. You can call them at 0528 825225 for further directions."
+        ]
+      ]
+    }
+  }
+}

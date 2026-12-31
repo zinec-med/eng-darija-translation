@@ -1,0 +1,19 @@
+{
+  "direction": "en_to_ary",
+  "base_dir": "/home/antigravity/zinec-med/sllm/models/baselines/abdeljalilELmajjodi__Terjman-Nano-v2.1/hf",
+  "old_vocab_size": 62802,
+  "new_vocab_size": 14000,
+  "enc_layers": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "dec_layers": [
+    0,
+    5
+  ],
+  "params_millions": 28.71,
+  "src_token_coverage": 0.9383,
+  "tgt_token_coverage": 0.9526
+}

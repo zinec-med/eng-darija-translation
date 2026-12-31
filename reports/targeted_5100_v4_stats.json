@@ -1,0 +1,18 @@
+{
+  "upload_raw_rows": 4808,
+  "cleaned_targeted_unique": 4805,
+  "v4_total_rows": 24010,
+  "v4_targeted_2x_rows": 9610,
+  "v4_natural_replay_rows": 14400,
+  "stats": {
+    "kept_Negation and polarity": 1000,
+    "english_polished": 159,
+    "kept_Subject/object pronouns": 1000,
+    "kept_Darija verb conjugation": 799,
+    "dropped_benchmark_leak": 3,
+    "kept_Everyday vocabulary": 706,
+    "kept_Conditional structures": 500,
+    "kept_Idioms and proverbs": 300,
+    "kept_Long contextual sentences": 500
+  }
+}

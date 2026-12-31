@@ -1,0 +1,8 @@
+{
+  "direction": "ary_to_en",
+  "arch": "6E/6D",
+  "vocab_size": 20000,
+  "params_millions": 54.9,
+  "donor": "/home/antigravity/zinec-med/sllm/models/trained/ary_to_en_v14_soup_65",
+  "base": "/home/antigravity/zinec-med/sllm/models/baselines/Helsinki-NLP__opus-mt-ar-en/hf_safe"
+}

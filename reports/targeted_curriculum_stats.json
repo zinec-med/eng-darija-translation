@@ -1,0 +1,28 @@
+{
+  "total_targeted_pairs": 40500,
+  "bucket_counts": {
+    "multi_category_rich": 10000,
+    "pronouns_participants": 3500,
+    "negation": 3500,
+    "verb_tense_aspect": 3000,
+    "conditionals": 3000,
+    "idioms_proverbs": 2000,
+    "relative_clauses": 2500,
+    "long_contextual": 3500,
+    "moroccan_vocab": 3500,
+    "general_replay": 6000
+  },
+  "available_in_622k": {
+    "verb_tense_aspect": 268277,
+    "relative_clauses": 299413,
+    "long_contextual": 194973,
+    "pronouns_participants": 126597,
+    "negation": 86164,
+    "moroccan_vocab": 85593,
+    "conditionals": 31552,
+    "idioms_proverbs": 3278
+  },
+  "available_multi_category": 290547,
+  "heldout_diagnostic_12": 12,
+  "heldout_linguistic_200": 200
+}

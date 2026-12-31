@@ -1,0 +1,6062 @@
+{
+  "input_dataset": "data/benchmarks/drive_1m_test.jsonl",
+  "models_dir": "models/release",
+  "mode": "local",
+  "num_examples": 300,
+  "corpus_metrics": {
+    "bleu": 76.45,
+    "chrf++": 85.58,
+    "ter": 14.99,
+    "avg_judge_score_out_of_25": 22.7
+  },
+  "severity_distribution": {
+    "minor": 71,
+    "none": 198,
+    "moderate": 24,
+    "major": 6,
+    "critical": 1
+  },
+  "error_category_distribution": {
+    "omission": 3,
+    "vocabulary": 1
+  },
+  "recommendation_distribution": {
+    "keep": 269,
+    "human_review": 24,
+    "correct_and_retrain": 7
+  },
+  "judgments": [
+    {
+      "source": "بغا جوج صيكان فالريسطوران",
+      "model_translation": "He wants two bag in the restaurant.",
+      "corrected_translation": "He wants two bags at the restaurant.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.61,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 1,
+      "latency_ms": 110.85
+    },
+    {
+      "source": "ما شراتش الحوت فالمكتبة قبيل",
+      "model_translation": "She didn't buy fish at the library a little while ago.",
+      "corrected_translation": "She didn't buy fish at the library a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 2,
+      "latency_ms": 219.56
+    },
+    {
+      "source": "الكتاب ديالها صفر فالكراج السيمانة الجاية",
+      "model_translation": "Her book is yellow in the garage next week.",
+      "corrected_translation": "Her book is yellow at the garage next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 85.35,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 3,
+      "latency_ms": 134.8
+    },
+    {
+      "source": "الكتاب ديالنا نقي فمكناس غدا",
+      "model_translation": "Our book clean in Meknes tomorrow.",
+      "corrected_translation": "Our book is clean in Meknes tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 84.16,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 4,
+      "latency_ms": 144.87
+    },
+    {
+      "source": "التيليفون ديالنا غالي فالوطيل السيمانة الجاية",
+      "model_translation": "Our phone is high at the hotel next week.",
+      "corrected_translation": "Our phone is expensive at the hotel next week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 73.3,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 5,
+      "latency_ms": 117.78
+    },
+    {
+      "source": "مشينا للجديدة مع جدي الشهر اللي فات",
+      "model_translation": "We went to El Jadida with my grandmother last month.",
+      "corrected_translation": "We went to El Jadida with my grandfather last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.88,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 6,
+      "latency_ms": 170.09
+    },
+    {
+      "source": "الساروت ديالك قديم فالقنيطرة اليوم",
+      "model_translation": "Your key is old in the corner store today.",
+      "corrected_translation": "Your key is old in Kenitra today.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.6,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 7,
+      "latency_ms": 123.81
+    },
+    {
+      "source": "بغا سبعة سوارت فالفارماسيان فالصباح",
+      "model_translation": "He wants seven keys in the pharmacy in the morning.",
+      "corrected_translation": "He wants seven keys at the pharmacy in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.66,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 8,
+      "latency_ms": 148.75
+    },
+    {
+      "source": "بغا خمسين تيليفونات فالحانوت",
+      "model_translation": "He wants fifty phone at the corner store.",
+      "corrected_translation": "He wants fifty phones at the corner store.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.59,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 9,
+      "latency_ms": 110.11
+    },
+    {
+      "source": "شريتي التلفازة فالخدمة البارح فالليل",
+      "model_translation": "You bought the TV at work yesterday.",
+      "corrected_translation": "You bought the TV at work last night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.71,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 10,
+      "latency_ms": 113.72
+    },
+    {
+      "source": "ما شفناش خيزو فالبارك الشهر اللي فات",
+      "model_translation": "We didn't see carrots at the park last month.",
+      "corrected_translation": "We didn't see carrots at the park last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 11,
+      "latency_ms": 183.43
+    },
+    {
+      "source": "بغا جوج بيضات فالمحطة فالعشية",
+      "model_translation": "He wants two eggs at the station this afternoon.",
+      "corrected_translation": "He wants two eggs at the station in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 81.75,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 12,
+      "latency_ms": 165.92
+    },
+    {
+      "source": "بغا خمسة صيكان فالقهوة فالعشية",
+      "model_translation": "He wants five bags in the coffee shop this afternoon.",
+      "corrected_translation": "He wants five bags at the coffee shop in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.25,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 13,
+      "latency_ms": 138.45
+    },
+    {
+      "source": "شاف الساروت فالفران السيمانة اللي فاتت",
+      "model_translation": "He saw the key at the bakery last week.",
+      "corrected_translation": "He saw the key at the bakery last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 14,
+      "latency_ms": 165.17
+    },
+    {
+      "source": "الكتاب ديالكم بيض فالمدينة اليوم",
+      "model_translation": "Your book is white in the city today.",
+      "corrected_translation": "Your book is white in the city today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 15,
+      "latency_ms": 117.42
+    },
+    {
+      "source": "بغيتي طناش كتوبة فالفران فالعشية",
+      "model_translation": "You want twelve books in the bakery this afternoon.",
+      "corrected_translation": "You want twelve books at the bakery in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 75.19,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 16,
+      "latency_ms": 208.34
+    },
+    {
+      "source": "الكتاب ديالهم زوين فالخدمة هاد السيمانة",
+      "model_translation": "Their book is beautiful at work this week.",
+      "corrected_translation": "Their book is nice at work this week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.7,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 17,
+      "latency_ms": 188.68
+    },
+    {
+      "source": "ما شافتش المصباح فالجامعة البارح",
+      "model_translation": "I didn't see the lamp at the university yesterday.",
+      "corrected_translation": "She didn't see the lamp at the university yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.61,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 18,
+      "latency_ms": 183.88
+    },
+    {
+      "source": "هو غادي للكوميسارية مع مديري بكري",
+      "model_translation": "He is going to the police station with my boss early.",
+      "corrected_translation": "He's going to the police station with my boss early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.53,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 19,
+      "latency_ms": 162.79
+    },
+    {
+      "source": "هي غادية للجديدة مع أستاذي معطل",
+      "model_translation": "She is going to El Jadida with my teacher late.",
+      "corrected_translation": "She's going to El Jadida with my teacher late.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.47,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 20,
+      "latency_ms": 173.74
+    },
+    {
+      "source": "ما شريتيش الحوت فالحانوت بكري",
+      "model_translation": "You didn't buy fish at the corner store early.",
+      "corrected_translation": "You didn't buy fish at the corner store early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 21,
+      "latency_ms": 158.45
+    },
+    {
+      "source": "مشينا للجردة مع الفرملي بكري",
+      "model_translation": "We went to the garden with the beer early.",
+      "corrected_translation": "We went to the garden with the nurse early.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 79.85,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 22,
+      "latency_ms": 131.39
+    },
+    {
+      "source": "بغيت عشرة خبزات فالحانوت دابا",
+      "model_translation": "I want 10 bread at the corner store right now.",
+      "corrected_translation": "I want ten loaves of bread at the corner store right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 72.34,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 23,
+      "latency_ms": 148.17
+    },
+    {
+      "source": "بغيت حضاش تيليفونات فالخدمة فالعشية",
+      "model_translation": "I want to talk about phone at work this afternoon.",
+      "corrected_translation": "I want eleven phones at work in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 46.69,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 24,
+      "latency_ms": 138.25
+    },
+    {
+      "source": "نتي غادية للجديدة مع جارتي فالعشية",
+      "model_translation": "You're going to El Jadida with my neighbor this afternoon.",
+      "corrected_translation": "You're going to El Jadida with my neighbor in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 84.19,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 25,
+      "latency_ms": 216.71
+    },
+    {
+      "source": "ما بغيتش واحد قميجة فالدار اليوم",
+      "model_translation": "I don't want a shirt at home today.",
+      "corrected_translation": "I don't want one shirt at home today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 81.03,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 26,
+      "latency_ms": 208.88
+    },
+    {
+      "source": "مشاو لمراكش مع الفرملي هاد الصباح",
+      "model_translation": "They went to Marrakech with the beer this morning.",
+      "corrected_translation": "They went to Marrakech with the nurse this morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.81,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 27,
+      "latency_ms": 130.4
+    },
+    {
+      "source": "شراو الحليب فالقهوة السيمانة اللي فاتت",
+      "model_translation": "They bought milk at the coffee shop last week.",
+      "corrected_translation": "They bought milk at the coffee shop last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 28,
+      "latency_ms": 131.35
+    },
+    {
+      "source": "شريت أتاي فالمدرسة البارح فالليل",
+      "model_translation": "I bought mint tea at school last night.",
+      "corrected_translation": "I bought mint tea at school last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 29,
+      "latency_ms": 121.73
+    },
+    {
+      "source": "نتوما غاديين للصويرة مع صاحبي هاد السيمانة",
+      "model_translation": "You all are going to Essaouira with my friend this week.",
+      "corrected_translation": "You all are going to Essaouira with my friend this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 30,
+      "latency_ms": 204.38
+    },
+    {
+      "source": "مشات للدار مع الخدام بكري",
+      "model_translation": "She went home with the worker early.",
+      "corrected_translation": "She went home with the worker early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 31,
+      "latency_ms": 118.84
+    },
+    {
+      "source": "شرات الخبز فالفران البارح فالليل",
+      "model_translation": "She bought bread at the bakery last night.",
+      "corrected_translation": "She bought bread at the bakery last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 32,
+      "latency_ms": 134.01
+    },
+    {
+      "source": "التيليفون ديالي زوين فمراكش دابا",
+      "model_translation": "My phone is beautiful in Marrakech right now.",
+      "corrected_translation": "My phone is nice in Marrakech right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.15,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 33,
+      "latency_ms": 119.18
+    },
+    {
+      "source": "ما شراتش الماكلة فالمدرسة",
+      "model_translation": "She didn't buy the food at school.",
+      "corrected_translation": "She didn't buy the food at school.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 34,
+      "latency_ms": 128.82
+    },
+    {
+      "source": "ما بغيتش عشرين كيسان فالجامعة دابا",
+      "model_translation": "I don't want twenty cups at the university right now.",
+      "corrected_translation": "I don't want twenty glasses at the university right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.74,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 35,
+      "latency_ms": 169.5
+    },
+    {
+      "source": "التيليفون ديالي طويل فشفشاون بعد شوية",
+      "model_translation": "My phone is long in Chefchaouene after a moment.",
+      "corrected_translation": "My phone is long in Chefchaouen in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.44,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 36,
+      "latency_ms": 160.51
+    },
+    {
+      "source": "ما شافش أتاي فالبارك السيمانة اللي فاتت",
+      "model_translation": "He didn't see tea at the park last week.",
+      "corrected_translation": "He didn't see mint tea at the park last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.47,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 37,
+      "latency_ms": 165.57
+    },
+    {
+      "source": "ما شراتش القميجة فالمطار ولبارح",
+      "model_translation": "She didn't buy the shirt at the airport the day before yesterday.",
+      "corrected_translation": "She didn't buy the shirt at the airport the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 38,
+      "latency_ms": 208.27
+    },
+    {
+      "source": "نتا غادي للوطيل مع خويا فالصباح",
+      "model_translation": "You are going to the hotel with my brother in the morning.",
+      "corrected_translation": "You're going to the hotel with my brother in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.32,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 39,
+      "latency_ms": 173.11
+    },
+    {
+      "source": "التيليفون ديالها خايب فالناظور",
+      "model_translation": "Her phone is bad in the Nadador.",
+      "corrected_translation": "Her phone is bad in Nador.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.27,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 40,
+      "latency_ms": 123.07
+    },
+    {
+      "source": "نتوما غاديين لكازا مع جارتي فالعشية",
+      "model_translation": "You all are going to Casablanca with my neighbor this afternoon.",
+      "corrected_translation": "You all are going to Casablanca with my neighbor in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 85.64,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 41,
+      "latency_ms": 160.96
+    },
+    {
+      "source": "مشا للجديدة مع الفرملي بكري",
+      "model_translation": "He went to El Jadida with the beer early.",
+      "corrected_translation": "He went to El Jadida with the nurse early.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 79.33,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 42,
+      "latency_ms": 159.54
+    },
+    {
+      "source": "ما شريتيش البنان فالسوق السيمانة اللي فاتت",
+      "model_translation": "You didn't buy the banana at the market last week.",
+      "corrected_translation": "You didn't buy bananas at the market last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.19,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 43,
+      "latency_ms": 187.56
+    },
+    {
+      "source": "الكتاب ديالهم ساهل ففاس فالعشية",
+      "model_translation": "Their book is easy in Fez this afternoon.",
+      "corrected_translation": "Their book is easy in Fez in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.98,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 44,
+      "latency_ms": 121.64
+    },
+    {
+      "source": "مشا للرباط مع عمي",
+      "model_translation": "He went to Rabat with my uncle.",
+      "corrected_translation": "He went to Rabat with my uncle.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 45,
+      "latency_ms": 114.79
+    },
+    {
+      "source": "التيليفون ديالك قصير فالبارك فالعشية",
+      "model_translation": "Your phone is short at the park this afternoon.",
+      "corrected_translation": "Your phone is short at the park in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 80.75,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 46,
+      "latency_ms": 135.42
+    },
+    {
+      "source": "ما شراتش البيض فالخدمة قبيل",
+      "model_translation": "She didn't buy eggs at work a little while ago.",
+      "corrected_translation": "She didn't buy eggs at work a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 47,
+      "latency_ms": 167.67
+    },
+    {
+      "source": "أنا غادي للبحر مع بنتي السيمانة الجاية",
+      "model_translation": "I'm going to the beach with my daughter next week.",
+      "corrected_translation": "I'm going to the beach with my daughter next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 48,
+      "latency_ms": 137.65
+    },
+    {
+      "source": "التيليفون ديالو بارد فالمدينة اليوم",
+      "model_translation": "His phone is cold in the city today.",
+      "corrected_translation": "His phone is cold in the city today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 49,
+      "latency_ms": 129.09
+    },
+    {
+      "source": "ما شريتيش المصباح فالكراج العام اللي فات",
+      "model_translation": "You didn't buy the lamp at the garage last year.",
+      "corrected_translation": "You didn't buy the lamp at the garage last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 50,
+      "latency_ms": 150.06
+    },
+    {
+      "source": "ما شفتش النضاضر فالبارك البارح",
+      "model_translation": "I didn't see the glasses at the park yesterday.",
+      "corrected_translation": "I didn't see the glasses at the park yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 51,
+      "latency_ms": 161.94
+    },
+    {
+      "source": "بغيت ستة خبزات فالوطيل اليوم",
+      "model_translation": "I want six bread at the hotel today.",
+      "corrected_translation": "I want six loaves of bread at the hotel today.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.19,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 52,
+      "latency_ms": 107.74
+    },
+    {
+      "source": "شراو الفورماج فالبحر",
+      "model_translation": "They bought the cheese at the beach.",
+      "corrected_translation": "They bought cheese at the beach.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.58,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 53,
+      "latency_ms": 131.26
+    },
+    {
+      "source": "الكتاب ديالك صعيب فالفارماسيان فالعشية",
+      "model_translation": "Your book is difficult at the pharmacy this afternoon.",
+      "corrected_translation": "Your book is difficult at the pharmacy in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.94,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 54,
+      "latency_ms": 123.05
+    },
+    {
+      "source": "مشا لآسفي مع ماما قبيل",
+      "model_translation": "He went to Safi with my mom a little while ago.",
+      "corrected_translation": "He went to Safi with my mom a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 55,
+      "latency_ms": 136.74
+    },
+    {
+      "source": "شفنا البنان فالمكتبة البارح فالليل",
+      "model_translation": "We saw the bananas at the library last night.",
+      "corrected_translation": "We saw bananas at the library last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.42,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 56,
+      "latency_ms": 130.91
+    },
+    {
+      "source": "الكتاب ديالها موسخ فالبارك دابا",
+      "model_translation": "Her book is dirty at the park right now.",
+      "corrected_translation": "Her book is dirty at the park right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 57,
+      "latency_ms": 129.22
+    },
+    {
+      "source": "الكتاب ديالهم صغير فالقنيطرة غدا",
+      "model_translation": "Their book is small in the corner store tomorrow.",
+      "corrected_translation": "Their book is small in Kenitra tomorrow.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 70.16,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 58,
+      "latency_ms": 121.24
+    },
+    {
+      "source": "شفت الصاك فالبارك العام اللي فات",
+      "model_translation": "I saw the bag at the park last year.",
+      "corrected_translation": "I saw the bag at the park last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 59,
+      "latency_ms": 109.27
+    },
+    {
+      "source": "شرات الساروت فالبحر البارح فالليل",
+      "model_translation": "She bought the key in the beach yesterday.",
+      "corrected_translation": "She bought the key at the beach last night.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 58.38,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 60,
+      "latency_ms": 114.65
+    },
+    {
+      "source": "ما شفتش كسكسو فالبارك ولبارح",
+      "model_translation": "I didn't see couscous at the park the day before yesterday.",
+      "corrected_translation": "I didn't see couscous at the park the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 61,
+      "latency_ms": 210.77
+    },
+    {
+      "source": "ما شفتش العدس فالمطار العام اللي فات",
+      "model_translation": "I didn't see pain at the airport last year.",
+      "corrected_translation": "I didn't see lentils at the airport last year.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.31,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 62,
+      "latency_ms": 146.95
+    },
+    {
+      "source": "بغيت تمنية ديور فالريسطوران اليوم",
+      "model_translation": "I want eight houses today.",
+      "corrected_translation": "I want eight houses at the restaurant today.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 2,
+        "fluency": 3,
+        "total": 14
+      },
+      "sentence_chrf++": 56.64,
+      "severity": "major",
+      "errors": [
+        {
+          "category": "omission",
+          "source_span": "بغيت تمنية ديور فالريسطوران اليوم",
+          "model_span": "I want eight houses today.",
+          "explanation": "Output significantly shorter than reference (5 vs 8 words).",
+          "suggested_correction": "I want eight houses at the restaurant today."
+        }
+      ],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 63,
+      "latency_ms": 83.48
+    },
+    {
+      "source": "ما بغيتش تلاتين صيكان فالمدرسة بعد شوية",
+      "model_translation": "I didn't want to three shoes at school after a moment.",
+      "corrected_translation": "I don't want thirty bags at school in a little bit.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 35.3,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 64,
+      "latency_ms": 183.12
+    },
+    {
+      "source": "نتوما غاديين للقهوة مع أستاذي معطل",
+      "model_translation": "You all are going to the coffee shop with my teacher late.",
+      "corrected_translation": "You all are going to the coffee shop with my teacher late.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 65,
+      "latency_ms": 154.38
+    },
+    {
+      "source": "ما مشيتش للناظور مع المهندس اليوم فالصباح",
+      "model_translation": "I didn't go to Nador with the engineer today.",
+      "corrected_translation": "I didn't go to Nador with the engineer this morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.21,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 66,
+      "latency_ms": 179.81
+    },
+    {
+      "source": "شرات الفورماج فالمكتبة السيمانة اللي فاتت",
+      "model_translation": "She bought cheese at the library last week.",
+      "corrected_translation": "She bought cheese at the library last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 67,
+      "latency_ms": 137.39
+    },
+    {
+      "source": "الكتاب ديالها سخون فشفشاون السيمانة الجاية",
+      "model_translation": "Her book is hot in Chefchaouene next week.",
+      "corrected_translation": "Her book is hot in Chefchaouen next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 88.86,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 68,
+      "latency_ms": 149.78
+    },
+    {
+      "source": "هو غادي لتطوان مع الخدام غدا",
+      "model_translation": "He is going to Tetouan with the worker tomorrow.",
+      "corrected_translation": "He's going to Tetouan with the worker tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.51,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 69,
+      "latency_ms": 146.22
+    },
+    {
+      "source": "الكتاب ديالكم بارد فالريسطوران اليوم",
+      "model_translation": "Your book is cold at the restaurant today.",
+      "corrected_translation": "Your book is cold at the restaurant today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 70,
+      "latency_ms": 107.31
+    },
+    {
+      "source": "بغا تلاتين سوارت فالبحر اليوم",
+      "model_translation": "He wants to three keys at the beach today.",
+      "corrected_translation": "He wants thirty keys at the beach today.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.45,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 71,
+      "latency_ms": 143.99
+    },
+    {
+      "source": "ما شريتيش السرجم فالسبيطار بكري",
+      "model_translation": "You didn't buy the window at the hospital early.",
+      "corrected_translation": "You didn't buy the window at the hospital early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 72,
+      "latency_ms": 143.64
+    },
+    {
+      "source": "حنا غاديين لأكادير مع ماما غدا",
+      "model_translation": "We are going to Agadir with my mom tomorrow.",
+      "corrected_translation": "We're going to Agadir with my mom tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.89,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 73,
+      "latency_ms": 146.14
+    },
+    {
+      "source": "التيليفون ديالها صحيح فالسوق بعد شوية",
+      "model_translation": "Her phone is right at the market after a moment.",
+      "corrected_translation": "Her phone is strong at the market in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 48.81,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 74,
+      "latency_ms": 121.0
+    },
+    {
+      "source": "بغيت تلاتين بطاقات فالوطيل فالعشية",
+      "model_translation": "I want two cards at the hotel this afternoon.",
+      "corrected_translation": "I want thirty cards at the hotel in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.92,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 75,
+      "latency_ms": 127.29
+    },
+    {
+      "source": "الكتاب ديالها قديم فالبوسطا السيمانة الجاية",
+      "model_translation": "Her book is old in the post office next week.",
+      "corrected_translation": "Her book is old at the post office next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.07,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 76,
+      "latency_ms": 130.81
+    },
+    {
+      "source": "مشاو لفاس مع خالتي البارح فالليل",
+      "model_translation": "They went to Fez with my aunt last night.",
+      "corrected_translation": "They went to Fez with my aunt last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 77,
+      "latency_ms": 123.16
+    },
+    {
+      "source": "ما شفتش الكفتة فالبحر",
+      "model_translation": "I didn't see ground in the ocean.",
+      "corrected_translation": "I didn't see ground beef at the beach.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 54.36,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 78,
+      "latency_ms": 119.28
+    },
+    {
+      "source": "الكتاب ديالو بارد فالكوميسارية غدا",
+      "model_translation": "His book is cold in the police station tomorrow.",
+      "corrected_translation": "His book is cold at the police station tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.8,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 79,
+      "latency_ms": 123.44
+    },
+    {
+      "source": "بغيت جوج بنانات فالمدرسة دابا",
+      "model_translation": "I want two bananas at school right now.",
+      "corrected_translation": "I want two bananas at school right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 80,
+      "latency_ms": 126.58
+    },
+    {
+      "source": "ما شريتش الحريرة فالكراج",
+      "model_translation": "I didn't buy harira soup at the garage.",
+      "corrected_translation": "I didn't buy harira soup at the garage.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 81,
+      "latency_ms": 198.59
+    },
+    {
+      "source": "التيليفون ديالهم كحل فالبوسطا غدا",
+      "model_translation": "Their phone is black in the post office tomorrow.",
+      "corrected_translation": "Their phone is black at the post office tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.04,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 82,
+      "latency_ms": 112.97
+    },
+    {
+      "source": "شرينا الفلوس فالمدينة قبيل",
+      "model_translation": "We bought the money in the city a little while ago.",
+      "corrected_translation": "We bought the money in the city a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 83,
+      "latency_ms": 137.54
+    },
+    {
+      "source": "حنا غاديين للجامعة مع اختي بكري",
+      "model_translation": "We are going to the university with my sister early.",
+      "corrected_translation": "We're going to the university with my sister early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.24,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 84,
+      "latency_ms": 126.56
+    },
+    {
+      "source": "هو غادي لوجدة مع بنت عمي فالصباح",
+      "model_translation": "He is going to Odda with my cousin in the morning.",
+      "corrected_translation": "He's going to Oujda with my cousin in the morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 80.11,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 85,
+      "latency_ms": 165.92
+    },
+    {
+      "source": "ما شريناش البطاقة فالجامعة السيمانة اللي فاتت",
+      "model_translation": "We didn't buy the ID card last week.",
+      "corrected_translation": "We didn't buy the card at the university last week.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 55.6,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 86,
+      "latency_ms": 171.45
+    },
+    {
+      "source": "ما شفتش الفورماج فالوطيل البارح",
+      "model_translation": "I didn't see the cheese at the hotel yesterday.",
+      "corrected_translation": "I didn't see cheese at the hotel yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.74,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 87,
+      "latency_ms": 196.64
+    },
+    {
+      "source": "ما شافوش الملوي فالبحر الشهر اللي فات",
+      "model_translation": "He didn't see flatbread in the beach last month.",
+      "corrected_translation": "They didn't see flatbread at the beach last month.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.93,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 88,
+      "latency_ms": 154.74
+    },
+    {
+      "source": "بغيتي تمنية طوموبيلات فالحانوت",
+      "model_translation": "You want eight cars in the corner store.",
+      "corrected_translation": "You want eight cars at the corner store.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 84.15,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 89,
+      "latency_ms": 103.5
+    },
+    {
+      "source": "نتوما غاديين لأكادير مع جدتي معطل",
+      "model_translation": "You all are going to Agadir with my grandmother late.",
+      "corrected_translation": "You all are going to Agadir with my grandmother late.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 90,
+      "latency_ms": 149.24
+    },
+    {
+      "source": "حنا غاديين لطنجة مع الفرملي فالصباح",
+      "model_translation": "We are going to Tangier with the bedley in the morning.",
+      "corrected_translation": "We're going to Tangier with the nurse in the morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 75.37,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 91,
+      "latency_ms": 200.6
+    },
+    {
+      "source": "أنا ماشي للخدمة مع جدي دابا",
+      "model_translation": "I'm not working with my grandfather right now.",
+      "corrected_translation": "I'm not going to work with my grandfather right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 72.94,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 92,
+      "latency_ms": 250.38
+    },
+    {
+      "source": "بغا خمسة بطاقات فالقهوة دابا",
+      "model_translation": "He wants five cards at the coffee shop right now.",
+      "corrected_translation": "He wants five cards at the coffee shop right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 93,
+      "latency_ms": 164.55
+    },
+    {
+      "source": "ما شفتيش الحوت فالوطيل البارح فالليل",
+      "model_translation": "You didn't see fish at the hotel last night.",
+      "corrected_translation": "You didn't see fish at the hotel last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 94,
+      "latency_ms": 154.9
+    },
+    {
+      "source": "هو غادي للقهوة مع صاحبتي السيمانة الجاية",
+      "model_translation": "He is going to the coffee shop with my friend next week.",
+      "corrected_translation": "He's going to the coffee shop with my friend next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.99,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 95,
+      "latency_ms": 152.72
+    },
+    {
+      "source": "ما شراش السفنج فالفران بكري",
+      "model_translation": "He didn't buy Moroccans at the bakery early.",
+      "corrected_translation": "He didn't buy Moroccan donuts at the bakery early.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 80.89,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 96,
+      "latency_ms": 190.77
+    },
+    {
+      "source": "شفتي اللوبيا فالكراج البارح فالليل",
+      "model_translation": "You saw white beans at the garage last night.",
+      "corrected_translation": "You saw white beans at the garage last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 97,
+      "latency_ms": 134.93
+    },
+    {
+      "source": "ما شفتيش الباب فالمحطة البارح فالليل",
+      "model_translation": "You didn't see the door at the station last night.",
+      "corrected_translation": "You didn't see the door at the station last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 98,
+      "latency_ms": 174.91
+    },
+    {
+      "source": "ما شريناش الكرسي فالسوق العام اللي فات",
+      "model_translation": "We didn't buy the chair at the market last year.",
+      "corrected_translation": "We didn't buy the chair at the market last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 99,
+      "latency_ms": 152.6
+    },
+    {
+      "source": "هوما غاديين لآسفي مع مراتي العام الجاي",
+      "model_translation": "They are going to Safi with my wife next year.",
+      "corrected_translation": "They're going to Safi with my wife next year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 89.5,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 100,
+      "latency_ms": 135.86
+    },
+    {
+      "source": "شرات الفراش فالمدينة ولبارح",
+      "model_translation": "She bought the bed in the city the day before yesterday.",
+      "corrected_translation": "She bought the bed in the city the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 101,
+      "latency_ms": 160.49
+    },
+    {
+      "source": "شراو البيصارة فالبانكة بكري",
+      "model_translation": "They bought fava bean soup at the bank early.",
+      "corrected_translation": "They bought fava bean soup at the bank early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 102,
+      "latency_ms": 173.26
+    },
+    {
+      "source": "بغيت واحد صاك فالكراج اليوم",
+      "model_translation": "I want a bag in the garage today.",
+      "corrected_translation": "I want one bag at the garage today.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 64.01,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 103,
+      "latency_ms": 102.77
+    },
+    {
+      "source": "نتوما غاديين لأكادير مع صاحبي الشهر الجاي",
+      "model_translation": "You all will Agadir with my friend next month.",
+      "corrected_translation": "You all are going to Agadir with my friend next month.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 72.05,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 104,
+      "latency_ms": 203.48
+    },
+    {
+      "source": "نتوما غاديين للكراج مع صاحبتي هاد السيمانة",
+      "model_translation": "You all are going to the garage with my friend this week.",
+      "corrected_translation": "You all are going to the garage with my friend this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 105,
+      "latency_ms": 149.95
+    },
+    {
+      "source": "حنا غاديين لأكادير مع جارتي السيمانة الجاية",
+      "model_translation": "We are going to Agadir with my neighbor next week.",
+      "corrected_translation": "We're going to Agadir with my neighbor next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.99,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 106,
+      "latency_ms": 184.3
+    },
+    {
+      "source": "هوما غاديين للمكتبة مع راجلي دابا",
+      "model_translation": "They are going to the library with my husband right now.",
+      "corrected_translation": "They're going to the library with my husband right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.36,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 107,
+      "latency_ms": 134.57
+    },
+    {
+      "source": "الساروت ديالي صفر فالمدينة هاد السيمانة",
+      "model_translation": "My key is yellow in the city this week.",
+      "corrected_translation": "My key is yellow in the city this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 108,
+      "latency_ms": 144.08
+    },
+    {
+      "source": "ما شافوش الملوي فالسوق قبيل",
+      "model_translation": "He didn't see flatbread at the market a little while ago.",
+      "corrected_translation": "They didn't see flatbread at the market a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.22,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 109,
+      "latency_ms": 202.21
+    },
+    {
+      "source": "هي غادية للمدرسة مع ولدي دابا",
+      "model_translation": "She is going to school with my son right now.",
+      "corrected_translation": "She's going to school with my son right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.07,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 110,
+      "latency_ms": 118.71
+    },
+    {
+      "source": "شافت الكرسي فالمدينة العام اللي فات",
+      "model_translation": "I saw the chair in the city last year.",
+      "corrected_translation": "She saw the chair in the city last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.65,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 111,
+      "latency_ms": 136.29
+    },
+    {
+      "source": "ما شافوش الحريرة فالسبيطار الشهر اللي فات",
+      "model_translation": "He didn't see him at the hospital last month.",
+      "corrected_translation": "They didn't see harira soup at the hospital last month.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.7,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 112,
+      "latency_ms": 203.03
+    },
+    {
+      "source": "شراو السروال فالكراج البارح فالليل",
+      "model_translation": "They bought the pants at the garage yesterday.",
+      "corrected_translation": "They bought the pants at the garage last night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.77,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 113,
+      "latency_ms": 151.41
+    },
+    {
+      "source": "شافو الماكلة فالمدينة البارح",
+      "model_translation": "They saw the food in the city yesterday.",
+      "corrected_translation": "They saw the food in the city yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 114,
+      "latency_ms": 116.44
+    },
+    {
+      "source": "ما شريتش السكر فالخدمة الشهر اللي فات",
+      "model_translation": "I didn't buy sugar at work last month.",
+      "corrected_translation": "I didn't buy sugar at work last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 115,
+      "latency_ms": 163.13
+    },
+    {
+      "source": "شرات العدس فالسبيطار بكري",
+      "model_translation": "She bought lentil at the hospital early.",
+      "corrected_translation": "She bought lentils at the hospital early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.97,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 116,
+      "latency_ms": 116.32
+    },
+    {
+      "source": "شفتي الوراق فالمكتبة البارح فالليل",
+      "model_translation": "You saw the papers at the library last night.",
+      "corrected_translation": "You saw the papers at the library last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 117,
+      "latency_ms": 108.62
+    },
+    {
+      "source": "ما شريتش الفراش فالبارك",
+      "model_translation": "I didn't buy the bed at the park.",
+      "corrected_translation": "I didn't buy the bed at the park.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 118,
+      "latency_ms": 123.09
+    },
+    {
+      "source": "بغيت مية ليمونات فالمكتبة بعد شوية",
+      "model_translation": "I want a hundred oranges at the library after a moment.",
+      "corrected_translation": "I want one hundred oranges at the library in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 60.57,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 119,
+      "latency_ms": 126.56
+    },
+    {
+      "source": "ما شافتش البيسكليت فالفران البارح",
+      "model_translation": "I didn't see the bike at the bakery yesterday.",
+      "corrected_translation": "She didn't see the bike at the bakery yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.1,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 120,
+      "latency_ms": 163.69
+    },
+    {
+      "source": "التيليفون ديالها بيض فالصويرة هاد السيمانة",
+      "model_translation": "Her phone is white in Essaouira this week.",
+      "corrected_translation": "Her phone is white in Essaouira this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 121,
+      "latency_ms": 181.78
+    },
+    {
+      "source": "شفتي الدوا فالدار السيمانة اللي فاتت",
+      "model_translation": "You saw the medicine at home last week.",
+      "corrected_translation": "You saw the medicine at home last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 122,
+      "latency_ms": 107.97
+    },
+    {
+      "source": "ما شفناش الخبز فالسبيطار البارح",
+      "model_translation": "We didn't see bread at the hospital yesterday.",
+      "corrected_translation": "We didn't see bread at the hospital yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 123,
+      "latency_ms": 118.58
+    },
+    {
+      "source": "شفنا الحمص فالبانكة ولبارح",
+      "model_translation": "We saw chickpeas at the bank the day before yesterday.",
+      "corrected_translation": "We saw chickpeas at the bank the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 124,
+      "latency_ms": 142.42
+    },
+    {
+      "source": "بغا جوج كراسا فالسوق بعد شوية",
+      "model_translation": "He wants two chairs at the market after a moment.",
+      "corrected_translation": "He wants two chairs at the market in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.64,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 125,
+      "latency_ms": 112.07
+    },
+    {
+      "source": "ما شراوش الحريرة فالريسطوران العام اللي فات",
+      "model_translation": "They didn't buy harira at the restaurant last year.",
+      "corrected_translation": "They didn't buy harira soup at the restaurant last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.87,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 126,
+      "latency_ms": 204.22
+    },
+    {
+      "source": "نتي غادية للبحر مع الخدام دابا",
+      "model_translation": "You are going to the beach right now.",
+      "corrected_translation": "You're going to the beach with the worker right now.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 58.03,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 127,
+      "latency_ms": 111.8
+    },
+    {
+      "source": "نتا غادي لمراكش مع أستاذي كل يوم",
+      "model_translation": "You are going to Marrakech every day.",
+      "corrected_translation": "You're going to Marrakech with my teacher every day.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 58.63,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 128,
+      "latency_ms": 124.47
+    },
+    {
+      "source": "ما شفتيش الحريرة فالقهوة السيمانة اللي فاتت",
+      "model_translation": "You didn't see harira soup at the coffee shop last week.",
+      "corrected_translation": "You didn't see harira soup at the coffee shop last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 129,
+      "latency_ms": 178.56
+    },
+    {
+      "source": "نتا غادي لأكادير مع الطبيب السيمانة الجاية",
+      "model_translation": "You are going to Agadir with next week.",
+      "corrected_translation": "You're going to Agadir with the doctor next week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 64.8,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 130,
+      "latency_ms": 135.04
+    },
+    {
+      "source": "ما بغيتش طناش كيسان فالبانكة غدا",
+      "model_translation": "I don't want twelve wins at the bank tomorrow.",
+      "corrected_translation": "I don't want twelve glasses at the bank tomorrow.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 80.17,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 131,
+      "latency_ms": 150.57
+    },
+    {
+      "source": "شريت البيسكليت فالوطيل",
+      "model_translation": "I bought the bike at the hotel.",
+      "corrected_translation": "I bought the bike at the hotel.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 132,
+      "latency_ms": 110.5
+    },
+    {
+      "source": "مشات لتطوان مع صاحبتي الشهر اللي فات",
+      "model_translation": "She went to Tetouan with my friend last month.",
+      "corrected_translation": "She went to Tetouan with my friend last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 133,
+      "latency_ms": 124.05
+    },
+    {
+      "source": "ما بغيتش تلاتين بيضات فالمدينة",
+      "model_translation": "I don't want to three eggs in the city.",
+      "corrected_translation": "I don't want thirty eggs in the city.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 75.48,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 134,
+      "latency_ms": 152.1
+    },
+    {
+      "source": "الكتاب ديالك بارد فالسوق بعد شوية",
+      "model_translation": "Your book is cold in the market after a moment.",
+      "corrected_translation": "Your book is cold at the market in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 55.25,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 135,
+      "latency_ms": 136.63
+    },
+    {
+      "source": "شفت الكفتة فالقهوة السيمانة اللي فاتت",
+      "model_translation": "I saw the beef at the coffee shop last week.",
+      "corrected_translation": "I saw ground beef at the coffee shop last week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 79.57,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 136,
+      "latency_ms": 174.33
+    },
+    {
+      "source": "ما شافوش الطاجين فالبارك البارح",
+      "model_translation": "He didn't see tagine at the park yesterday.",
+      "corrected_translation": "They didn't see tagine at the park yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 89.68,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 137,
+      "latency_ms": 143.06
+    },
+    {
+      "source": "ما شفناش البنان فالحانوت البارح",
+      "model_translation": "We didn't see the bananas yesterday.",
+      "corrected_translation": "We didn't see bananas at the corner store yesterday.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 56.41,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 138,
+      "latency_ms": 181.31
+    },
+    {
+      "source": "أنا ماشي للبارك مع الشيفور معطل",
+      "model_translation": "I'm not to the park with the driver late.",
+      "corrected_translation": "I'm not going to the park with the driver late.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.44,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 139,
+      "latency_ms": 142.0
+    },
+    {
+      "source": "التيليفون ديالنا بيض فالحانوت",
+      "model_translation": "Our phone is white in the corner store.",
+      "corrected_translation": "Our phone is white at the corner store.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.75,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 140,
+      "latency_ms": 120.56
+    },
+    {
+      "source": "ما بغيتش تسعود تفاحات فالريسطوران غدا",
+      "model_translation": "I don't want nine apples at the restaurant tomorrow.",
+      "corrected_translation": "I don't want nine apples at the restaurant tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 141,
+      "latency_ms": 175.41
+    },
+    {
+      "source": "ما شراتش المانطة فالمدرسة البارح",
+      "model_translation": "She didn't buy the blanket at school yesterday.",
+      "corrected_translation": "She didn't buy the blanket at school yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 142,
+      "latency_ms": 162.07
+    },
+    {
+      "source": "نتا غادي للكراج مع عمي",
+      "model_translation": "You are going to the garage with my uncle.",
+      "corrected_translation": "You're going to the garage with my uncle.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 89.27,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 143,
+      "latency_ms": 138.7
+    },
+    {
+      "source": "نتوما غاديين لمكناس مع بنت عمي بكري",
+      "model_translation": "You all are going to Meknes with my cousin early.",
+      "corrected_translation": "You all are going to Meknes with my cousin early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 144,
+      "latency_ms": 143.62
+    },
+    {
+      "source": "هوما غاديين للحانوت مع أستاذي دابا",
+      "model_translation": "They are going to the corner store with my teacher now.",
+      "corrected_translation": "They're going to the corner store with my teacher right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.75,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 145,
+      "latency_ms": 120.83
+    },
+    {
+      "source": "التيليفون ديالك خايب فمراكش السيمانة الجاية",
+      "model_translation": "Your phone is bad in Marrakech next week.",
+      "corrected_translation": "Your phone is bad in Marrakech next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 146,
+      "latency_ms": 150.03
+    },
+    {
+      "source": "الكتاب ديالنا رخيص فالفارماسيان فالصباح",
+      "model_translation": "Our book is cheap in the pharmacy in the morning.",
+      "corrected_translation": "Our book is cheap at the pharmacy in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.19,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 147,
+      "latency_ms": 176.19
+    },
+    {
+      "source": "بغا مية سوارت فالدار فالصباح",
+      "model_translation": "He wants a hundred key at home in the morning.",
+      "corrected_translation": "He wants one hundred keys at home in the morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 75.63,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 148,
+      "latency_ms": 136.49
+    },
+    {
+      "source": "شرينا الكتاب فالكراج بكري",
+      "model_translation": "We bought the book at the garage early.",
+      "corrected_translation": "We bought the book at the garage early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 149,
+      "latency_ms": 116.63
+    },
+    {
+      "source": "بغيت حضاش بنانات فالحانوت غدا",
+      "model_translation": "I want to talk about the corner store tomorrow.",
+      "corrected_translation": "I want eleven bananas at the corner store tomorrow.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 62.04,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 150,
+      "latency_ms": 156.37
+    },
+    {
+      "source": "ما بغيتش ستة بيضات فالمدينة بعد شوية",
+      "model_translation": "I don't want six eggs in the city after a moment.",
+      "corrected_translation": "I don't want six eggs in the city in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.68,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 151,
+      "latency_ms": 203.91
+    },
+    {
+      "source": "ما شافش الحوت فالدار البارح فالليل",
+      "model_translation": "He didn't see fish at home last night.",
+      "corrected_translation": "He didn't see fish at home last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 152,
+      "latency_ms": 179.7
+    },
+    {
+      "source": "ما شريتش الخوخ فالبارك قبيل",
+      "model_translation": "I didn't buy the peaches at the park a little while ago.",
+      "corrected_translation": "I didn't buy peaches at the park a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.51,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 153,
+      "latency_ms": 248.7
+    },
+    {
+      "source": "هوما غاديين للمطار مع مديري الشهر الجاي",
+      "model_translation": "They are going to the airport with my boss next month.",
+      "corrected_translation": "They're going to the airport with my boss next month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.07,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 154,
+      "latency_ms": 177.24
+    },
+    {
+      "source": "التيليفون ديالها قصير فالمحطة اليوم",
+      "model_translation": "Her phone is short at the station today.",
+      "corrected_translation": "Her phone is short at the station today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 155,
+      "latency_ms": 173.87
+    },
+    {
+      "source": "شافو الحوايج فالبانكة الشهر اللي فات",
+      "model_translation": "They saw the clothes at the bank last month.",
+      "corrected_translation": "They saw the clothes at the bank last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 156,
+      "latency_ms": 165.16
+    },
+    {
+      "source": "نتا غادي للجامعة مع الفرملي كل سيمانة",
+      "model_translation": "You are going to the university at the borry every week.",
+      "corrected_translation": "You're going to the university with the nurse every week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.56,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 157,
+      "latency_ms": 180.89
+    },
+    {
+      "source": "الكتاب ديالنا بيض فمكناس غدا",
+      "model_translation": "Our book is white in Meknes tomorrow.",
+      "corrected_translation": "Our book is white in Meknes tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 158,
+      "latency_ms": 143.96
+    },
+    {
+      "source": "ما بغيتش حضاش سباطات فالقهوة",
+      "model_translation": "I don't want to get shoes at the coffee shop.",
+      "corrected_translation": "I don't want eleven shoes at the coffee shop.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.54,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 159,
+      "latency_ms": 160.0
+    },
+    {
+      "source": "شرا الدجاج فالمحطة بكري",
+      "model_translation": "He bought chicken at the station early.",
+      "corrected_translation": "He bought chicken at the station early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 160,
+      "latency_ms": 120.48
+    },
+    {
+      "source": "أنا ماشي للصويرة مع ماما السيمانة الجاية",
+      "model_translation": "I'm not a soup with my mom next week.",
+      "corrected_translation": "I'm not going to Essaouira with my mom next week.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 58.78,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 161,
+      "latency_ms": 181.22
+    },
+    {
+      "source": "التيليفون ديالك رخيص فالجردة فالعشية",
+      "model_translation": "Your phone is cheap in the afternoon.",
+      "corrected_translation": "Your phone is cheap in the garden in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.2,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 162,
+      "latency_ms": 117.52
+    },
+    {
+      "source": "ما شراوش البصلة فالمطار البارح",
+      "model_translation": "They didn't buy onions at the airport yesterday.",
+      "corrected_translation": "They didn't buy onions at the airport yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 163,
+      "latency_ms": 146.14
+    },
+    {
+      "source": "ما شراوش الملحة فالمدينة ولبارح",
+      "model_translation": "They didn't buy salt in the city the day before yesterday.",
+      "corrected_translation": "They didn't buy salt in the city the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 164,
+      "latency_ms": 184.22
+    },
+    {
+      "source": "شريت السروال فالكراج اليوم فالصباح",
+      "model_translation": "I bought the pants in the garage today.",
+      "corrected_translation": "I bought the pants at the garage this morning.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 60.13,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 165,
+      "latency_ms": 134.86
+    },
+    {
+      "source": "بغيتي عشرين ديور فالخدمة غدا",
+      "model_translation": "You want twenty houses at work tomorrow.",
+      "corrected_translation": "You want twenty houses at work tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 166,
+      "latency_ms": 92.4
+    },
+    {
+      "source": "ما شراش الماكلة فالحانوت البارح",
+      "model_translation": "He didn't buy the food at the corner store yesterday.",
+      "corrected_translation": "He didn't buy the food at the corner store yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 167,
+      "latency_ms": 155.05
+    },
+    {
+      "source": "ما شافش البيسي فالمطار ولبارح",
+      "model_translation": "He didn't see the laptop at the airport the day before yesterday.",
+      "corrected_translation": "He didn't see the laptop at the airport the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 168,
+      "latency_ms": 195.54
+    },
+    {
+      "source": "التيليفون ديالهم جديد فالجديدة فالعشية",
+      "model_translation": "Their phone is new in the afternoon.",
+      "corrected_translation": "Their phone is new in El Jadida in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.76,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 169,
+      "latency_ms": 105.69
+    },
+    {
+      "source": "ما شافتش الحوت فالبارك السيمانة اللي فاتت",
+      "model_translation": "I didn't see fish at the park last week.",
+      "corrected_translation": "She didn't see fish at the park last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.08,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 170,
+      "latency_ms": 196.97
+    },
+    {
+      "source": "نتا غادي للبحر مع صاحبتي هاد السيمانة",
+      "model_translation": "You are going to the beach with my friend this week.",
+      "corrected_translation": "You're going to the beach with my friend this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.42,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 171,
+      "latency_ms": 165.6
+    },
+    {
+      "source": "الساروت ديالي صحيح فالبوسطا فالعشية",
+      "model_translation": "My key is true in the post office this afternoon.",
+      "corrected_translation": "My key is strong at the post office in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 65.78,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 172,
+      "latency_ms": 150.38
+    },
+    {
+      "source": "الكتاب ديالكم كحل فالبارك هاد السيمانة",
+      "model_translation": "Your book is black at the park this week.",
+      "corrected_translation": "Your book is black at the park this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 173,
+      "latency_ms": 137.19
+    },
+    {
+      "source": "شريت الحوايج فالمطار البارح فالليل",
+      "model_translation": "I bought the clothes at the airport last night.",
+      "corrected_translation": "I bought the clothes at the airport last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 174,
+      "latency_ms": 126.84
+    },
+    {
+      "source": "الكتاب ديالنا غالي فالصويرة دابا",
+      "model_translation": "Our book is high in Essaouira right now.",
+      "corrected_translation": "Our book is expensive in Essaouira right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 72.81,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 175,
+      "latency_ms": 140.88
+    },
+    {
+      "source": "بغا تسعود صيكان فالبحر",
+      "model_translation": "He wants nine shoes in the beach.",
+      "corrected_translation": "He wants nine bags at the beach.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.93,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 176,
+      "latency_ms": 94.88
+    },
+    {
+      "source": "مشيتي للقهوة مع جارتي الشهر اللي فات",
+      "model_translation": "You went to the coffee shop with my neighbor last month.",
+      "corrected_translation": "You went to the coffee shop with my neighbor last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 177,
+      "latency_ms": 157.66
+    },
+    {
+      "source": "ما شافش الدلاح فالمحطة السيمانة اللي فاتت",
+      "model_translation": "He didn't see water at the station last week.",
+      "corrected_translation": "He didn't see watermelon at the station last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.18,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 178,
+      "latency_ms": 169.53
+    },
+    {
+      "source": "هوما غاديين للقنيطرة مع بنت عمي كل سيمانة",
+      "model_translation": "They are going to the bridge with my cousin every week.",
+      "corrected_translation": "They're going to Kenitra with my cousin every week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 69.53,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 179,
+      "latency_ms": 150.16
+    },
+    {
+      "source": "مشينا للجردة مع صاحبي",
+      "model_translation": "We went to the garden with my friend.",
+      "corrected_translation": "We went to the garden with my friend.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 180,
+      "latency_ms": 101.38
+    },
+    {
+      "source": "الكتاب ديالنا خضر فوجدة دابا",
+      "model_translation": "Our book is green in a ready now.",
+      "corrected_translation": "Our book is green in Oujda right now.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 61.52,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 181,
+      "latency_ms": 110.45
+    },
+    {
+      "source": "التيليفون ديالهم تقيل فشفشاون فالليل",
+      "model_translation": "Their phone is leaning in Chefchaouene tonight.",
+      "corrected_translation": "Their phone is heavy in Chefchaouen at night.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 60.1,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 182,
+      "latency_ms": 145.67
+    },
+    {
+      "source": "ما مشيتش للسينما مع الشيفور هاد الصباح",
+      "model_translation": "I didn't go the movies this morning.",
+      "corrected_translation": "I didn't go to the movie theater with the driver this morning.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 2,
+        "fluency": 3,
+        "total": 14
+      },
+      "sentence_chrf++": 50.55,
+      "severity": "major",
+      "errors": [
+        {
+          "category": "omission",
+          "source_span": "ما مشيتش للسينما مع الشيفور هاد الصباح",
+          "model_span": "I didn't go the movies this morning.",
+          "explanation": "Output significantly shorter than reference (7 vs 12 words).",
+          "suggested_correction": "I didn't go to the movie theater with the driver this morning."
+        }
+      ],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 183,
+      "latency_ms": 169.07
+    },
+    {
+      "source": "ما شفتيش المكانة فالدار اليوم فالصباح",
+      "model_translation": "You didn't see the watch at home this morning.",
+      "corrected_translation": "You didn't see the watch at home this morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 184,
+      "latency_ms": 149.88
+    },
+    {
+      "source": "بغا عشرة بيضات فالمطار اليوم",
+      "model_translation": "He wants 10 eggs at the airport today.",
+      "corrected_translation": "He wants ten eggs at the airport today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 81.62,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 185,
+      "latency_ms": 115.92
+    },
+    {
+      "source": "الكتاب ديالها قديم فالمدينة غدا",
+      "model_translation": "Her book is old in the city tomorrow.",
+      "corrected_translation": "Her book is old in the city tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 186,
+      "latency_ms": 113.36
+    },
+    {
+      "source": "نتي غادية للمطار مع جدتي بعد شوية",
+      "model_translation": "You are going to the airport with my grandmother after a moment.",
+      "corrected_translation": "You're going to the airport with my grandmother in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.72,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 187,
+      "latency_ms": 195.11
+    },
+    {
+      "source": "نتوما غاديين لآسفي مع جدي فالصباح",
+      "model_translation": "You all are going to Safi with my grandmother in the morning.",
+      "corrected_translation": "You all are going to Safi with my grandfather in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 89.74,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 188,
+      "latency_ms": 188.76
+    },
+    {
+      "source": "بغيتي تلاتين بنانات فالجامعة",
+      "model_translation": "You want two girls at the university.",
+      "corrected_translation": "You want thirty bananas at the university.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.51,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 189,
+      "latency_ms": 118.58
+    },
+    {
+      "source": "شافو النضاضر فالمدينة العام اللي فات",
+      "model_translation": "They saw the glasses in the city last year.",
+      "corrected_translation": "They saw the glasses in the city last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 190,
+      "latency_ms": 113.88
+    },
+    {
+      "source": "الكتاب ديالو بارد فالجردة فالليل",
+      "model_translation": "His book is cold in the garden tonight.",
+      "corrected_translation": "His book is cold in the garden at night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 82.41,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 191,
+      "latency_ms": 107.83
+    },
+    {
+      "source": "مشاو لوجدة مع راجلي ولبارح",
+      "model_translation": "They went to Oujda with my husband the day before yesterday.",
+      "corrected_translation": "They went to Oujda with my husband the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 192,
+      "latency_ms": 143.35
+    },
+    {
+      "source": "بغا ستة سباطات فالسبيطار",
+      "model_translation": "He wants six shoes at the hospital.",
+      "corrected_translation": "He wants six shoes at the hospital.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 193,
+      "latency_ms": 96.64
+    },
+    {
+      "source": "ما بغيتش خمسة تيليفونات فالسبيطار فالعشية",
+      "model_translation": "I don't want five phone in the hospital this afternoon.",
+      "corrected_translation": "I don't want five phones at the hospital in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.06,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 194,
+      "latency_ms": 150.63
+    },
+    {
+      "source": "ما شراتش خيزو فالخدمة ولبارح",
+      "model_translation": "She didn't buy car at work the day before yesterday.",
+      "corrected_translation": "She didn't buy carrots at work the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.47,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 195,
+      "latency_ms": 189.09
+    },
+    {
+      "source": "بغيت عشرة قمايج فالبحر فالصباح",
+      "model_translation": "I want ten shirts in the beach in the morning.",
+      "corrected_translation": "I want ten shirts at the beach in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.37,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 196,
+      "latency_ms": 154.45
+    },
+    {
+      "source": "التيليفون ديالنا صعيب فالقنيطرة",
+      "model_translation": "Our phone is difficult in the corner",
+      "corrected_translation": "Our phone is difficult in Kenitra.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 70.85,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 197,
+      "latency_ms": 102.95
+    },
+    {
+      "source": "ما شافش الطبلة فالبارك العام اللي فات",
+      "model_translation": "He didn't see the table at the park last year.",
+      "corrected_translation": "He didn't see the table at the park last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 198,
+      "latency_ms": 179.71
+    },
+    {
+      "source": "بغات جوج طوموبيلات فالمدرسة فالصباح",
+      "model_translation": "She wants two cars at school in the morning.",
+      "corrected_translation": "She wants two cars at school in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 199,
+      "latency_ms": 120.85
+    },
+    {
+      "source": "شافو الحريرة فالمطار",
+      "model_translation": "They saw harira soup at the airport.",
+      "corrected_translation": "They saw harira soup at the airport.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 200,
+      "latency_ms": 128.87
+    },
+    {
+      "source": "شرا التلفازة فالمدينة العام اللي فات",
+      "model_translation": "He bought the TV in the city last year.",
+      "corrected_translation": "He bought the TV in the city last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 201,
+      "latency_ms": 111.21
+    },
+    {
+      "source": "ما شافش الفورماج فالمدرسة الشهر اللي فات",
+      "model_translation": "He didn't see the cheese at school last month.",
+      "corrected_translation": "He didn't see cheese at school last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.58,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 202,
+      "latency_ms": 161.67
+    },
+    {
+      "source": "بغيت تسعود طوموبيلات فالكراج فالصباح",
+      "model_translation": "I want nine cars in the garage in the morning.",
+      "corrected_translation": "I want nine cars at the garage in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.37,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 203,
+      "latency_ms": 128.2
+    },
+    {
+      "source": "ما شريناش كسكسو فالمكتبة البارح",
+      "model_translation": "We didn't buy couscous at the library yesterday.",
+      "corrected_translation": "We didn't buy couscous at the library yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 204,
+      "latency_ms": 185.94
+    },
+    {
+      "source": "نتا غادي للقنيطرة مع المهندس بكري",
+      "model_translation": "You are going to the bridge with the engineer early.",
+      "corrected_translation": "You're going to Kenitra with the engineer early.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 68.16,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 205,
+      "latency_ms": 129.97
+    },
+    {
+      "source": "شاف المخدة فالقهوة الشهر اللي فات",
+      "model_translation": "He saw the pillow at the coffee shop last month.",
+      "corrected_translation": "He saw the pillow at the coffee shop last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 206,
+      "latency_ms": 137.67
+    },
+    {
+      "source": "ما شافش الطاجين فالكراج الشهر اللي فات",
+      "model_translation": "He didn't see tagine at the garage last month.",
+      "corrected_translation": "He didn't see tagine at the garage last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 207,
+      "latency_ms": 147.97
+    },
+    {
+      "source": "نتا غادي للوطيل مع خويا هاد السيمانة",
+      "model_translation": "You are going to the hotel with my brother this week.",
+      "corrected_translation": "You're going to the hotel with my brother this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.56,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 208,
+      "latency_ms": 138.26
+    },
+    {
+      "source": "بغيتي ستة بيسيات فالفران فالليل",
+      "model_translation": "You want six laptops at the bakery tonight.",
+      "corrected_translation": "You want six laptops at the bakery at night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.81,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 209,
+      "latency_ms": 138.18
+    },
+    {
+      "source": "الكتاب ديالهم موسخ فالناظور فالليل",
+      "model_translation": "Their book is dirty in the Nadors tonight.",
+      "corrected_translation": "Their book is dirty in Nador at night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 69.46,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 210,
+      "latency_ms": 122.77
+    },
+    {
+      "source": "بغيتي حضاش ستيلويات فالفران بعد شوية",
+      "model_translation": "You want to talk about the bakery after a moment.",
+      "corrected_translation": "You want eleven pens at the bakery in a little bit.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 36.86,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 211,
+      "latency_ms": 140.63
+    },
+    {
+      "source": "ما مشيتش للبانكة مع الخدام ولبارح",
+      "model_translation": "I didn't go to the bank with the worker the day before yesterday.",
+      "corrected_translation": "I didn't go to the bank with the worker the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 212,
+      "latency_ms": 180.64
+    },
+    {
+      "source": "التيليفون ديالي صغير فالسوق دابا",
+      "model_translation": "My phone is small in the market right now.",
+      "corrected_translation": "My phone is small at the market right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 85.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 213,
+      "latency_ms": 116.28
+    },
+    {
+      "source": "شريتي البغرير فالمطار البارح فالليل",
+      "model_translation": "You bought Moroccan crepes at the airport last night.",
+      "corrected_translation": "You bought Moroccan crepes at the airport last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 214,
+      "latency_ms": 130.84
+    },
+    {
+      "source": "ما شفتش المخدة فالفارماسيان البارح فالليل",
+      "model_translation": "I didn't see the pillow at the pharmacy last night.",
+      "corrected_translation": "I didn't see the pillow at the pharmacy last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 215,
+      "latency_ms": 173.52
+    },
+    {
+      "source": "الكتاب ديالي صحيح فالجامع هاد السيمانة",
+      "model_translation": "My book is true at the mosque this week.",
+      "corrected_translation": "My book is strong at the mosque this week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.07,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 216,
+      "latency_ms": 141.35
+    },
+    {
+      "source": "شرا القهوة فالحانوت بكري",
+      "model_translation": "He bought the coffee shop at the corner store early.",
+      "corrected_translation": "He bought coffee at the corner store early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 81.75,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 217,
+      "latency_ms": 119.66
+    },
+    {
+      "source": "التيليفون ديالو عادي فالحانوت اليوم",
+      "model_translation": "His phone is normal in the corner store today.",
+      "corrected_translation": "His phone is normal at the corner store today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 86.27,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 218,
+      "latency_ms": 110.31
+    },
+    {
+      "source": "نتوما غاديين للبوسطا مع جدتي العام الجاي",
+      "model_translation": "You all are going to post office with my grandmother next year.",
+      "corrected_translation": "You all are going to the post office with my grandmother next year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 90.35,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 219,
+      "latency_ms": 162.34
+    },
+    {
+      "source": "مشيتي للبانكة مع جدي البارح",
+      "model_translation": "You went to the bank with my grandmother yesterday.",
+      "corrected_translation": "You went to the bank with my grandfather yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.49,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 220,
+      "latency_ms": 124.37
+    },
+    {
+      "source": "بغا حضاش ديور فالمدينة اليوم",
+      "model_translation": "He wants to take a house in the city today.",
+      "corrected_translation": "He wants eleven houses in the city today.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 63.11,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 221,
+      "latency_ms": 120.02
+    },
+    {
+      "source": "نتي غادية للجامع مع الخدام فالليل",
+      "model_translation": "You are going to the mosque with the worker tonight.",
+      "corrected_translation": "You're going to the mosque with the worker at night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.04,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 222,
+      "latency_ms": 122.07
+    },
+    {
+      "source": "نتي غادية لكازا مع جدتي هاد السيمانة",
+      "model_translation": "You are going to Casablanca with my grandmother this week.",
+      "corrected_translation": "You're going to Casablanca with my grandmother this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.02,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 223,
+      "latency_ms": 141.87
+    },
+    {
+      "source": "شرا المانطة فالسبيطار الشهر اللي فات",
+      "model_translation": "He bought the blanket at the hospital last month.",
+      "corrected_translation": "He bought the blanket at the hospital last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 224,
+      "latency_ms": 100.75
+    },
+    {
+      "source": "ما بغيتش عشرة سوارت فالفارماسيان بعد شوية",
+      "model_translation": "I don't want ten keys at the pharmacy after a moment.",
+      "corrected_translation": "I don't want ten keys at the pharmacy in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 70.12,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 225,
+      "latency_ms": 151.54
+    },
+    {
+      "source": "شراو السرجم فالدار البارح فالليل",
+      "model_translation": "They bought the window at home last night.",
+      "corrected_translation": "They bought the window at home last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 226,
+      "latency_ms": 89.09
+    },
+    {
+      "source": "شريت البيصارة فالكراج السيمانة اللي فاتت",
+      "model_translation": "I bought fava bean soup at the garage last week.",
+      "corrected_translation": "I bought fava bean soup at the garage last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 227,
+      "latency_ms": 138.91
+    },
+    {
+      "source": "بغيتي حضاش كراسا فالكراج دابا",
+      "model_translation": "You want to talk about the garage right now.",
+      "corrected_translation": "You want eleven chairs at the garage right now.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 60.31,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 228,
+      "latency_ms": 103.92
+    },
+    {
+      "source": "مشيتي للفران مع ماما السيمانة اللي فاتت",
+      "model_translation": "You went to the bakery with my mom last week.",
+      "corrected_translation": "You went to the bakery with my mom last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 229,
+      "latency_ms": 179.12
+    },
+    {
+      "source": "بغات جوج كتوبة فالقهوة فالعشية",
+      "model_translation": "She wants two books in the coffee shop this afternoon.",
+      "corrected_translation": "She wants two books at the coffee shop in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 76.66,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 230,
+      "latency_ms": 121.14
+    },
+    {
+      "source": "ما شافش الحليب فالقهوة العام اللي فات",
+      "model_translation": "He didn't see milk at the coffee shop last year.",
+      "corrected_translation": "He didn't see milk at the coffee shop last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 231,
+      "latency_ms": 164.66
+    },
+    {
+      "source": "مشاو للمدينة مع ولد عمي قبيل",
+      "model_translation": "They went downtown with my cousin a little while ago.",
+      "corrected_translation": "They went downtown with my cousin a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 232,
+      "latency_ms": 134.11
+    },
+    {
+      "source": "شافت البنان فالقهوة السيمانة اللي فاتت",
+      "model_translation": "I saw the bananas at the coffee shop last week.",
+      "corrected_translation": "She saw bananas at the coffee shop last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 85.19,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 233,
+      "latency_ms": 111.44
+    },
+    {
+      "source": "ما بغيتش جوج كراسا فالبحر بعد شوية",
+      "model_translation": "I don't want two chairs in the beach after a moment.",
+      "corrected_translation": "I don't want two chairs at the beach in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 59.63,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 234,
+      "latency_ms": 151.08
+    },
+    {
+      "source": "ما شراش الوراق فالخدمة بكري",
+      "model_translation": "He didn't buy the papers at work early.",
+      "corrected_translation": "He didn't buy the papers at work early.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 235,
+      "latency_ms": 161.21
+    },
+    {
+      "source": "مشينا للمطار مع صاحبي اليوم فالصباح",
+      "model_translation": "We went to the airport with my friend this morning.",
+      "corrected_translation": "We went to the airport with my friend this morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 236,
+      "latency_ms": 125.54
+    },
+    {
+      "source": "ما مشيتش لمراكش مع بنتي السيمانة اللي فاتت",
+      "model_translation": "I didn't go to Marrakech last week.",
+      "corrected_translation": "I didn't go to Marrakech with my daughter last week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 65.14,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 237,
+      "latency_ms": 142.16
+    },
+    {
+      "source": "مشيتي للمطار مع الشيفور الشهر اللي فات",
+      "model_translation": "You went to the airport with the driver last month.",
+      "corrected_translation": "You went to the airport with the driver last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 238,
+      "latency_ms": 117.09
+    },
+    {
+      "source": "بغا ربعة قمايج فالقهوة بعد شوية",
+      "model_translation": "He wants four shirts in the coffee shop after a moment.",
+      "corrected_translation": "He wants four shirts at the coffee shop in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 61.81,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 239,
+      "latency_ms": 150.72
+    },
+    {
+      "source": "الساروت ديالي تقيل فمراكش فالعشية",
+      "model_translation": "My key is leaning at Marrakech this afternoon.",
+      "corrected_translation": "My key is heavy in Marrakech in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 54.34,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 240,
+      "latency_ms": 112.01
+    },
+    {
+      "source": "شريت خيزو فالبانكة الشهر اللي فات",
+      "model_translation": "I bought carrots at the bank last month.",
+      "corrected_translation": "I bought carrots at the bank last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 241,
+      "latency_ms": 126.03
+    },
+    {
+      "source": "ما بغيتش عشرين قمايج فالدار فالليل",
+      "model_translation": "I don't want twenty shirt at home tonight.",
+      "corrected_translation": "I don't want twenty shirts at home at night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 71.96,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 242,
+      "latency_ms": 182.39
+    },
+    {
+      "source": "مشات للخدمة مع صاحبتي السيمانة اللي فاتت",
+      "model_translation": "She went to work with my friend last week.",
+      "corrected_translation": "She went to work with my friend last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 243,
+      "latency_ms": 112.45
+    },
+    {
+      "source": "شفنا الفوطة فالمكتبة",
+      "model_translation": "We saw the towel at the library.",
+      "corrected_translation": "We saw the towel at the library.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 244,
+      "latency_ms": 99.72
+    },
+    {
+      "source": "بغيتي مية صيكان فالمدرسة دابا",
+      "model_translation": "You want a hundred hours at school right now.",
+      "corrected_translation": "You want one hundred bags at school right now.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 69.25,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 245,
+      "latency_ms": 135.62
+    },
+    {
+      "source": "ما بغيتش تلاتة سباطات فالمطار اليوم",
+      "model_translation": "I don't want three shoes at the airport today.",
+      "corrected_translation": "I don't want three shoes at the airport today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 246,
+      "latency_ms": 136.16
+    },
+    {
+      "source": "ما شراوش الكباب فالوطيل العام اللي فات",
+      "model_translation": "They didn't buy kebab at the hotel last year.",
+      "corrected_translation": "They didn't buy kebab at the hotel last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 247,
+      "latency_ms": 150.2
+    },
+    {
+      "source": "شراو البنان فالمكتبة البارح فالليل",
+      "model_translation": "They bought the bananas at the library last night.",
+      "corrected_translation": "They bought bananas at the library last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 91.46,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 248,
+      "latency_ms": 124.53
+    },
+    {
+      "source": "بغيتي واحد دار فالسبيطار فالصباح",
+      "model_translation": "You want someone at the hospital in the morning.",
+      "corrected_translation": "You want one house at the hospital in the morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.44,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 249,
+      "latency_ms": 101.88
+    },
+    {
+      "source": "بغيتي تلاتة سراول فالبارك فالليل",
+      "model_translation": "You want three pants at the park tonight.",
+      "corrected_translation": "You want three pairs of pants at the park at night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 67.68,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 250,
+      "latency_ms": 113.2
+    },
+    {
+      "source": "الساروت ديالك خفيف فالقنيطرة غدا",
+      "model_translation": "Your key is light in the corner tomorrow.",
+      "corrected_translation": "Your key is light in Kenitra tomorrow.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 70.74,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 251,
+      "latency_ms": 121.63
+    },
+    {
+      "source": "التيليفون ديالي خضر فالمدرسة فالصباح",
+      "model_translation": "My phone is green at school in the morning.",
+      "corrected_translation": "My phone is green at school in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 252,
+      "latency_ms": 103.33
+    },
+    {
+      "source": "ما شريناش الكرسي فالبانكة اليوم فالصباح",
+      "model_translation": "We didn't buy the chair in the bank today.",
+      "corrected_translation": "We didn't buy the chair at the bank this morning.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 62.81,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 253,
+      "latency_ms": 144.58
+    },
+    {
+      "source": "ما شريتيش العصير فالخدمة الشهر اللي فات",
+      "model_translation": "You didn't buy juice at work last month.",
+      "corrected_translation": "You didn't buy juice at work last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 254,
+      "latency_ms": 174.35
+    },
+    {
+      "source": "ما شافتش الموطور فالسبيطار البارح فالليل",
+      "model_translation": "I didn't see the motorcycle at the hospital last night.",
+      "corrected_translation": "She didn't see the motorcycle at the hospital last night.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 93.29,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 255,
+      "latency_ms": 132.72
+    },
+    {
+      "source": "ما شفناش البنان فالقهوة قبيل",
+      "model_translation": "We didn't see the banana at the coffee shop a little while ago.",
+      "corrected_translation": "We didn't see bananas at the coffee shop a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 87.51,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 256,
+      "latency_ms": 205.55
+    },
+    {
+      "source": "الكتاب ديالو بيض فالحانوت بعد شوية",
+      "model_translation": "His book is white in the corner store after a moment.",
+      "corrected_translation": "His book is white at the corner store in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 61.3,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 257,
+      "latency_ms": 126.71
+    },
+    {
+      "source": "بغيتي واحد بنانة فالدار غدا",
+      "model_translation": "You want one building at home tomorrow.",
+      "corrected_translation": "You want one banana at home tomorrow.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.44,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 258,
+      "latency_ms": 128.16
+    },
+    {
+      "source": "نتي غادية للمدينة مع جدتي فالعشية",
+      "model_translation": "You are going to town with my grandmother this afternoon.",
+      "corrected_translation": "You're going downtown with my grandmother in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 61.75,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 259,
+      "latency_ms": 182.59
+    },
+    {
+      "source": "ما شفناش الفوطة فالبانكة البارح",
+      "model_translation": "We didn't see the towel at the bank yesterday.",
+      "corrected_translation": "We didn't see the towel at the bank yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 260,
+      "latency_ms": 167.82
+    },
+    {
+      "source": "أنا غادي للفران مع ولد عمي الشهر الجاي",
+      "model_translation": "I'm going to the bakery with my cousin next month.",
+      "corrected_translation": "I'm going to the bakery with my cousin next month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 261,
+      "latency_ms": 153.1
+    },
+    {
+      "source": "هي غادية لمكناس مع صاحبتي معطل",
+      "model_translation": "She is going to Meknes with my friend late.",
+      "corrected_translation": "She's going to Meknes with my friend late.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 89.5,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 262,
+      "latency_ms": 129.42
+    },
+    {
+      "source": "التيليفون ديالكم صحيح فمراكش السيمانة الجاية",
+      "model_translation": "Your phone is correct in Marrakech next week.",
+      "corrected_translation": "Your phone is strong in Marrakech next week.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 77.46,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 263,
+      "latency_ms": 126.41
+    },
+    {
+      "source": "شريتي الحوايج فالخدمة",
+      "model_translation": "You bought the clothes at work.",
+      "corrected_translation": "You bought the clothes at work.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 264,
+      "latency_ms": 98.8
+    },
+    {
+      "source": "شرينا البيسكليت فالفارماسيان اليوم فالصباح",
+      "model_translation": "We bought the bike at the pharmacy today.",
+      "corrected_translation": "We bought the bike at the pharmacy this morning.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 74.09,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 265,
+      "latency_ms": 145.01
+    },
+    {
+      "source": "ما شفتش الماكلة فالمدرسة اليوم فالصباح",
+      "model_translation": "I didn't see the food at school this morning.",
+      "corrected_translation": "I didn't see the food at school this morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 266,
+      "latency_ms": 135.28
+    },
+    {
+      "source": "ما شافش المخدة فالخدمة الشهر اللي فات",
+      "model_translation": "He didn't see the pillow at work last month.",
+      "corrected_translation": "He didn't see the pillow at work last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 267,
+      "latency_ms": 141.48
+    },
+    {
+      "source": "ما مشيتش لأكادير مع صاحبتي ولبارح",
+      "model_translation": "I didn't go to Agadir with my friend the day before yesterday.",
+      "corrected_translation": "I didn't go to Agadir with my friend the day before yesterday.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 268,
+      "latency_ms": 216.26
+    },
+    {
+      "source": "ما مشيتش للبارك مع الخدام اليوم فالصباح",
+      "model_translation": "I didn't go to the park today.",
+      "corrected_translation": "I didn't go to the park with the worker this morning.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 2,
+        "fluency": 3,
+        "total": 14
+      },
+      "sentence_chrf++": 46.53,
+      "severity": "major",
+      "errors": [
+        {
+          "category": "omission",
+          "source_span": "ما مشيتش للبارك مع الخدام اليوم فالصباح",
+          "model_span": "I didn't go to the park today.",
+          "explanation": "Output significantly shorter than reference (7 vs 11 words).",
+          "suggested_correction": "I didn't go to the park with the worker this morning."
+        }
+      ],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 269,
+      "latency_ms": 165.76
+    },
+    {
+      "source": "ما شافش الكفتة فالمدرسة العام اللي فات",
+      "model_translation": "He didn't see ground at school last year.",
+      "corrected_translation": "He didn't see ground beef at school last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.89,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 270,
+      "latency_ms": 140.28
+    },
+    {
+      "source": "نتي غادية لمكناس مع جدي فالصباح",
+      "model_translation": "You are going to Meknes with my grandmother in the morning.",
+      "corrected_translation": "You're going to Meknes with my grandfather in the morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 81.62,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 271,
+      "latency_ms": 170.2
+    },
+    {
+      "source": "شراو الحمص فالمدرسة السيمانة اللي فاتت",
+      "model_translation": "They bought chickpeas at school last week.",
+      "corrected_translation": "They bought chickpeas at school last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 272,
+      "latency_ms": 121.15
+    },
+    {
+      "source": "ما شريتش الصابون فالكراج اليوم فالصباح",
+      "model_translation": "I didn't buy the soap in the garage today.",
+      "corrected_translation": "I didn't buy the soap at the garage this morning.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 62.81,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 273,
+      "latency_ms": 141.94
+    },
+    {
+      "source": "بغا عشرة صيكان فالبحر غدا",
+      "model_translation": "He wants ten bags at the beach tomorrow.",
+      "corrected_translation": "He wants ten bags at the beach tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 274,
+      "latency_ms": 102.52
+    },
+    {
+      "source": "الكتاب ديالهم خفيف فالبارك فالعشية",
+      "model_translation": "Their book is lighted at the park this afternoon.",
+      "corrected_translation": "Their book is light at the park in the afternoon.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 71.59,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 275,
+      "latency_ms": 136.7
+    },
+    {
+      "source": "ما شافتش الروز فالجامعة الشهر اللي فات",
+      "model_translation": "I didn't see rice at the university last month.",
+      "corrected_translation": "She didn't see rice at the university last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 92.24,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 276,
+      "latency_ms": 144.09
+    },
+    {
+      "source": "ما شافش مطيشة فالكراج قبيل",
+      "model_translation": "He didn't see tomatoes at the garage a little while ago.",
+      "corrected_translation": "He didn't see tomatoes at the garage a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 277,
+      "latency_ms": 184.89
+    },
+    {
+      "source": "الساروت ديالي حمر فالقهوة دابا",
+      "model_translation": "My key is red at the coffee shop right now.",
+      "corrected_translation": "My key is red at the coffee shop right now.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 278,
+      "latency_ms": 116.09
+    },
+    {
+      "source": "الكتاب ديالو خفيف فالخدمة هاد السيمانة",
+      "model_translation": "His book is light at work this week.",
+      "corrected_translation": "His book is light at work this week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 279,
+      "latency_ms": 92.19
+    },
+    {
+      "source": "شفتي القهوة فالكراج قبيل",
+      "model_translation": "You saw the coffee shop at the garage a little while ago.",
+      "corrected_translation": "You saw coffee at the garage a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 83.68,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 280,
+      "latency_ms": 118.0
+    },
+    {
+      "source": "ما بغيتش جوج كراسا فالمدينة",
+      "model_translation": "I don't want two chairs in the city.",
+      "corrected_translation": "I don't want two chairs in the city.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 281,
+      "latency_ms": 110.08
+    },
+    {
+      "source": "الكتاب ديالي صعيب فالوطيل غدا",
+      "model_translation": "My book is difficult at the hotel tomorrow.",
+      "corrected_translation": "My book is difficult at the hotel tomorrow.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 282,
+      "latency_ms": 107.99
+    },
+    {
+      "source": "شاف الخاتم فالخدمة العام اللي فات",
+      "model_translation": "He saw the ring at work last year.",
+      "corrected_translation": "He saw the ring at work last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 283,
+      "latency_ms": 91.53
+    },
+    {
+      "source": "ما شفناش الخبز فالسبيطار قبيل",
+      "model_translation": "We didn't see bread at the hospital a little while ago.",
+      "corrected_translation": "We didn't see bread at the hospital a little while ago.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 284,
+      "latency_ms": 146.85
+    },
+    {
+      "source": "شرات الكباب فالفران اليوم فالصباح",
+      "model_translation": "She bought kebab at the bakery this morning.",
+      "corrected_translation": "She bought kebab at the bakery this morning.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 285,
+      "latency_ms": 140.73
+    },
+    {
+      "source": "حنا غاديين لمراكش مع جارتي فالليل",
+      "model_translation": "We are going to Marrakech with my neighbor tonight.",
+      "corrected_translation": "We're going to Marrakech with my neighbor at night.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 78.11,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 286,
+      "latency_ms": 108.06
+    },
+    {
+      "source": "نتوما غاديين للبارك مع خويا كل سيمانة",
+      "model_translation": "You all are going to the park with my brother every week.",
+      "corrected_translation": "You all are going to the park with my brother every week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 287,
+      "latency_ms": 128.36
+    },
+    {
+      "source": "التيليفون ديالو طويل فآسفي",
+      "model_translation": "His phone is long in my space.",
+      "corrected_translation": "His phone is long in Safi.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 72.47,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 288,
+      "latency_ms": 91.16
+    },
+    {
+      "source": "بغيتي مية كيسان فالوطيل فالليل",
+      "model_translation": "You want a hundred hours at night.",
+      "corrected_translation": "You want one hundred glasses at the hotel at night.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 2,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 10
+      },
+      "sentence_chrf++": 42.69,
+      "severity": "major",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 289,
+      "latency_ms": 103.51
+    },
+    {
+      "source": "ما بغيتش تلاتين خبزات فالسوق فالصباح",
+      "model_translation": "I didn't want to meet twice in the market.",
+      "corrected_translation": "I don't want thirty loaves of bread at the market in the morning.",
+      "scores": {
+        "semantic_accuracy": 2,
+        "grammar": 2,
+        "lexical_accuracy": 1,
+        "completeness": 2,
+        "fluency": 2,
+        "total": 9
+      },
+      "sentence_chrf++": 33.59,
+      "severity": "critical",
+      "errors": [
+        {
+          "category": "vocabulary",
+          "source_span": "ما بغيتش تلاتين خبزات فالسوق فالصباح",
+          "model_span": "I didn't want to meet twice in the market.",
+          "explanation": "Low character-ngram semantic overlap with reference (chrF++=33.6).",
+          "suggested_correction": "I don't want thirty loaves of bread at the market in the morning."
+        }
+      ],
+      "linguistic_tags": [],
+      "training_recommendation": "correct_and_retrain",
+      "id": 290,
+      "latency_ms": 136.59
+    },
+    {
+      "source": "الساروت ديالي بارد فوجدة بعد شوية",
+      "model_translation": "My key is cold in a bit later.",
+      "corrected_translation": "My key is cold in Oujda in a little bit.",
+      "scores": {
+        "semantic_accuracy": 3,
+        "grammar": 3,
+        "lexical_accuracy": 3,
+        "completeness": 3,
+        "fluency": 3,
+        "total": 15
+      },
+      "sentence_chrf++": 51.56,
+      "severity": "moderate",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "human_review",
+      "id": 291,
+      "latency_ms": 97.92
+    },
+    {
+      "source": "الساروت ديالي موسخ فالفارماسيان السيمانة الجاية",
+      "model_translation": "My key is dirty at the pharmacy next week.",
+      "corrected_translation": "My key is dirty at the pharmacy next week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 292,
+      "latency_ms": 130.68
+    },
+    {
+      "source": "شفتي السباط فالبحر السيمانة اللي فاتت",
+      "model_translation": "You saw the shoes in the beach last week.",
+      "corrected_translation": "You saw the shoes at the beach last week.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 84.64,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 293,
+      "latency_ms": 105.57
+    },
+    {
+      "source": "بغيتي ربعة بنانات فالوطيل بعد شوية",
+      "model_translation": "You want four bananas at the hotel after a moment.",
+      "corrected_translation": "You want four bananas at the hotel in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 68.26,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 294,
+      "latency_ms": 157.84
+    },
+    {
+      "source": "ما بغيتش خمسة سوارت فالوطيل اليوم",
+      "model_translation": "I don't want five keys at the hotel today.",
+      "corrected_translation": "I don't want five keys at the hotel today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 295,
+      "latency_ms": 151.11
+    },
+    {
+      "source": "ما شراش السكر فالجامعة",
+      "model_translation": "He didn't buy sugar at the university.",
+      "corrected_translation": "He didn't buy sugar at the university.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 296,
+      "latency_ms": 110.31
+    },
+    {
+      "source": "شفت الخاتم فالفارماسيان الشهر اللي فات",
+      "model_translation": "I saw the ring at the pharmacy last month.",
+      "corrected_translation": "I saw the ring at the pharmacy last month.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 297,
+      "latency_ms": 121.83
+    },
+    {
+      "source": "بغا خمسين بيضات فالريسطوران بعد شوية",
+      "model_translation": "He wants fifty eggs at the restaurant after a moment.",
+      "corrected_translation": "He wants fifty eggs at the restaurant in a little bit.",
+      "scores": {
+        "semantic_accuracy": 4,
+        "grammar": 4,
+        "lexical_accuracy": 4,
+        "completeness": 4,
+        "fluency": 4,
+        "total": 20
+      },
+      "sentence_chrf++": 69.96,
+      "severity": "minor",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 298,
+      "latency_ms": 111.79
+    },
+    {
+      "source": "ما شريتش البيسكليت فالفران العام اللي فات",
+      "model_translation": "I didn't buy the bike at the bakery last year.",
+      "corrected_translation": "I didn't buy the bike at the bakery last year.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 299,
+      "latency_ms": 233.47
+    },
+    {
+      "source": "التيليفون ديالي خايب فالصويرة اليوم",
+      "model_translation": "My phone is bad in Essaouira today.",
+      "corrected_translation": "My phone is bad in Essaouira today.",
+      "scores": {
+        "semantic_accuracy": 5,
+        "grammar": 5,
+        "lexical_accuracy": 5,
+        "completeness": 5,
+        "fluency": 5,
+        "total": 25
+      },
+      "sentence_chrf++": 100.0,
+      "severity": "none",
+      "errors": [],
+      "linguistic_tags": [],
+      "training_recommendation": "keep",
+      "id": 300,
+      "latency_ms": 139.69
+    }
+  ]
+}

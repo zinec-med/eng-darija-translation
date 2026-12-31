@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "direction": "en_to_ary",
+      "release_dir": "/home/antigravity/zinec-med/sllm/models/release/en_to_ary",
+      "total_mb": 31.96,
+      "model_bin_mb": 28.25
+    },
+    {
+      "direction": "ary_to_en",
+      "release_dir": "/home/antigravity/zinec-med/sllm/models/release/ary_to_en",
+      "total_mb": 31.92,
+      "model_bin_mb": 28.25
+    }
+  ],
+  "combined_bidirectional_mb": 63.88
+}

@@ -1,0 +1,1859 @@
+{
+  "tag": "v12_4e4d_b2",
+  "models_dir": "models/release",
+  "beam_size": 2,
+  "darija_100_gold": {
+    "n": 100,
+    "composite_score": 75.55,
+    "semantic_sim": 86.02,
+    "chrf++": 53.53,
+    "bleu": 31.82,
+    "ter": 51.03,
+    "neg_parity_pct": 92.0,
+    "latency": {
+      "avg_total_ms": 677.3,
+      "p50_ms": 536.1,
+      "p95_ms": 1586.2,
+      "avg_preprocess_ms": 0.24,
+      "avg_model_ms": 677.1
+    },
+    "by_category": {
+      "everyday": {
+        "n": 20,
+        "semantic_sim": 90.0,
+        "chrf++": 55.47,
+        "bleu": 37.26,
+        "neg_parity_pct": 95.0,
+        "avg_ms": 487.7
+      },
+      "idioms_figurative": {
+        "n": 20,
+        "semantic_sim": 79.8,
+        "chrf++": 46.66,
+        "bleu": 26.93,
+        "neg_parity_pct": 85.0,
+        "avg_ms": 466.6
+      },
+      "negation_logic": {
+        "n": 15,
+        "semantic_sim": 89.91,
+        "chrf++": 57.15,
+        "bleu": 33.48,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 556.5
+      },
+      "sarcasm_emotional": {
+        "n": 15,
+        "semantic_sim": 82.9,
+        "chrf++": 44.9,
+        "bleu": 25.33,
+        "neg_parity_pct": 80.0,
+        "avg_ms": 499.9
+      },
+      "multi_speaker_pronoun": {
+        "n": 15,
+        "semantic_sim": 83.77,
+        "chrf++": 56.16,
+        "bleu": 34.76,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 651.8
+      },
+      "long_context": {
+        "n": 15,
+        "semantic_sim": 90.5,
+        "chrf++": 55.84,
+        "bleu": 31.6,
+        "neg_parity_pct": 93.3,
+        "avg_ms": 1535.0
+      }
+    },
+    "worst_5": [
+      {
+        "id": 38,
+        "category": "idioms_figurative",
+        "ary": "المكتوب ما منو هروب، ولكن الواحد خاصو يدير السبب وما يبقاش مربع يديه.",
+        "ref": "You can't escape destiny, yet a person still has to put in the effort and not just sit around doing nothing.",
+        "hyp": "The books don't belong to them, but a person has to do the reason and there is no square of their hands.",
+        "semantic_sim": 58.54,
+        "chrf++": 22.73,
+        "neg_ok": false,
+        "latency_ms": 509.0
+      },
+      {
+        "id": 66,
+        "category": "sarcasm_emotional",
+        "ary": "كيبقا فيا الحال ملي كنشوف شي ناس كينساو الخير اللي دار معاهم فأول فرصة.",
+        "ref": "It makes me sad to see people forget the kindness shown to them at the very first opportunity.",
+        "hyp": "He stays all the way when I see people forgetting the good he played with them at the very first opportunity.",
+        "semantic_sim": 62.16,
+        "chrf++": 55.44,
+        "neg_ok": true,
+        "latency_ms": 480.4
+      },
+      {
+        "id": 58,
+        "category": "sarcasm_emotional",
+        "ary": "والله إلا حز فخاطري بزاف ملي سمعتك كتهضر عليا بداك الأسلوب قدّام البراني.",
+        "ref": "It honestly hurt me deeply when I heard you talking about me like that in front of strangers.",
+        "hyp": "I swear, if he stays a lot when I heard you talking to me about that style in front of the stranger.",
+        "semantic_sim": 64.2,
+        "chrf++": 49.82,
+        "neg_ok": true,
+        "latency_ms": 478.3
+      },
+      {
+        "id": 40,
+        "category": "idioms_figurative",
+        "ary": "الله يعطيك الصحة على هاد الطياب، الماكلة جات بنينة وكتشهي.",
+        "ref": "Props to the chef for this cooking—the food turned out delicious and mouthwatering.",
+        "hyp": "May God give you health for this cooking; the food came out delicious and exhausted.",
+        "semantic_sim": 67.03,
+        "chrf++": 45.62,
+        "neg_ok": true,
+        "latency_ms": 436.5
+      },
+      {
+        "id": 28,
+        "category": "idioms_figurative",
+        "ary": "الهضرة ساهلة ولكن وقت المعقول كيبان شكون اللي قد فمو قد ذراعو.",
+        "ref": "Talk is cheap, but when it's crunch time you see who actually backs up their words with action.",
+        "hyp": "The talk is easy, but time of remembering shows who made their mouth in front of their arm.",
+        "semantic_sim": 69.82,
+        "chrf++": 21.38,
+        "neg_ok": true,
+        "latency_ms": 534.0
+      }
+    ],
+    "details": [
+      {
+        "id": 1,
+        "category": "everyday",
+        "ary": "صباح الخير، واش فطرتي ولا باقي كتسنى أتاي يتشحر؟",
+        "ref": "Good morning, have you had breakfast yet or are you still waiting for the tea to steep?",
+        "hyp": "Hello, are you still waiting for tea to be brewed?",
+        "semantic_sim": 83.42,
+        "chrf++": 38.79,
+        "neg_ok": true,
+        "latency_ms": 326.1
+      },
+      {
+        "id": 2,
+        "category": "everyday",
+        "ary": "دوز عندي للحانوت فالعشية باش نخلصك فداك الشي اللي بقى ليك.",
+        "ref": "Stop by my shop this evening so I can pay you the rest of what I owe you.",
+        "hyp": "Swing my shop in the afternoon to pay you back on what's left for you.",
+        "semantic_sim": 84.82,
+        "chrf++": 29.24,
+        "neg_ok": true,
+        "latency_ms": 452.6
+      },
+      {
+        "id": 3,
+        "category": "everyday",
+        "ary": "الطريق للمطار عامرة بالزحام اليوم، من الأحسن تخرج قبل الوقت بساعة.",
+        "ref": "The road to the airport is packed with traffic today; you'd better leave an hour early.",
+        "hyp": "The road to the airport is packed with traffic today, it's best to come out an hour before.",
+        "semantic_sim": 91.91,
+        "chrf++": 65.95,
+        "neg_ok": true,
+        "latency_ms": 524.1
+      },
+      {
+        "id": 4,
+        "category": "everyday",
+        "ary": "واش شفتي السوارت ديال الطوموبيل؟ كنت حاطهم فوق الطبلة وما لقيتهمش.",
+        "ref": "Have you seen the car keys? I left them on the table and can't find them.",
+        "hyp": "Did you see the car keys? I had hung them on the table and found them.",
+        "semantic_sim": 91.91,
+        "chrf++": 59.99,
+        "neg_ok": false,
+        "latency_ms": 370.0
+      },
+      {
+        "id": 5,
+        "category": "everyday",
+        "ary": "الخبز ديال الفران باقي سخون، جيب معاك شوية ديال زيت العود.",
+        "ref": "The bread from the bakery is still warm; bring some olive oil with you.",
+        "hyp": "The bakery bread is still hot, bring a bit of olive oil with you.",
+        "semantic_sim": 94.97,
+        "chrf++": 54.04,
+        "neg_ok": true,
+        "latency_ms": 411.5
+      },
+      {
+        "id": 6,
+        "category": "everyday",
+        "ary": "غدا عندي موعد مع الطبيب مع العشرة ديال الصباح، خاصني نفيق بكري.",
+        "ref": "I have a doctor's appointment tomorrow at ten in the morning, so I need to wake up early.",
+        "hyp": "tomorrow I have a doctor appointment at 10 in the morning, I need to wake up early.",
+        "semantic_sim": 98.01,
+        "chrf++": 73.67,
+        "neg_ok": true,
+        "latency_ms": 403.2
+      },
+      {
+        "id": 7,
+        "category": "everyday",
+        "ary": "الويفي تقيل بزاف هاد النهار، ما قدرتش حتى نفتح الإيميل ديال الخدمة.",
+        "ref": "The Wi-Fi is super slow today; I couldn't even open my work email.",
+        "hyp": "The Wi-Fi is very heavy this day, I couldn't even open the work email.",
+        "semantic_sim": 91.4,
+        "chrf++": 59.42,
+        "neg_ok": true,
+        "latency_ms": 556.0
+      },
+      {
+        "id": 8,
+        "category": "everyday",
+        "ary": "شحال كيدير كيلو ديال الليمون اليوم؟ راه بان ليا الثمن طلع شوية.",
+        "ref": "How much is a kilo of oranges today? Looks like the price went up a bit.",
+        "hyp": "how much does a kilo of oranges today? The price came up a bit.",
+        "semantic_sim": 97.88,
+        "chrf++": 58.74,
+        "neg_ok": true,
+        "latency_ms": 334.3
+      },
+      {
+        "id": 9,
+        "category": "everyday",
+        "ary": "سمح ليا تعطلت عليك، كان الطوبيس عامر واضطريت نتسنى اللي من بعدو.",
+        "ref": "Sorry I kept you waiting; the bus was full so I had to wait for the next one.",
+        "hyp": "I'm sorry I was late for you; the bus was packed and had to wait for what afterwards.",
+        "semantic_sim": 82.95,
+        "chrf++": 40.93,
+        "neg_ok": true,
+        "latency_ms": 505.1
+      },
+      {
+        "id": 10,
+        "category": "everyday",
+        "ary": "فين مشيتي البارح بالليل؟ عيطت ليك جوج مرات وتيليفونك كان طافي.",
+        "ref": "Where did you go last night? I called you twice and your phone was turned off.",
+        "hyp": "where did you go last night? I called you two times and phones were on.",
+        "semantic_sim": 92.78,
+        "chrf++": 60.05,
+        "neg_ok": true,
+        "latency_ms": 327.0
+      },
+      {
+        "id": 11,
+        "category": "everyday",
+        "ary": "هاد الكرا فكازا ولا غالي بزاف، صعيب تلقا برطمة مزيانة بثمن معقول.",
+        "ref": "Rent in Casablanca has gotten way too expensive; it's hard to find a decent apartment at a reasonable price.",
+        "hyp": "This rent is in Casablanca or very expensive; it's hard to find a good pair at a reasonable price.",
+        "semantic_sim": 89.9,
+        "chrf++": 61.14,
+        "neg_ok": true,
+        "latency_ms": 635.9
+      },
+      {
+        "id": 12,
+        "category": "everyday",
+        "ary": "سد السرجم عافاك، البرد بدا كيدخل والشتا غادي تطيح دابا شوية.",
+        "ref": "Close the window please, the cold air is coming in and it's about to start raining.",
+        "hyp": "close the window, please, cold started walking in and it's going to fall now.",
+        "semantic_sim": 85.26,
+        "chrf++": 46.17,
+        "neg_ok": true,
+        "latency_ms": 439.6
+      },
+      {
+        "id": 13,
+        "category": "everyday",
+        "ary": "خويا الصغير نجح فالباك بميزة حسن جداً، والعائلة كاملة فرحانة بيه.",
+        "ref": "My little brother passed his baccalaureate with high honors, and the whole family is thrilled for him.",
+        "hyp": "My little brother passed at the pack with a very good job, and the whole family is happy for him.",
+        "semantic_sim": 83.54,
+        "chrf++": 57.23,
+        "neg_ok": true,
+        "latency_ms": 573.6
+      },
+      {
+        "id": 14,
+        "category": "everyday",
+        "ary": "عافاك واش تقدر تصيفط ليا اللوكاليزاسيون ف WhatsApp باش ما نتلفش فالطريق؟",
+        "ref": "Could you please send me the location on WhatsApp so I don't get lost on the way?",
+        "hyp": "Please can you send me the pinchion in WhatsApp so I don't get lost on the road?",
+        "semantic_sim": 88.28,
+        "chrf++": 62.13,
+        "neg_ok": true,
+        "latency_ms": 595.0
+      },
+      {
+        "id": 15,
+        "category": "everyday",
+        "ary": "اليوم غادي نتغداو عند الوالدة، دارت لينا الكسكس بالخضرة والتفاية.",
+        "ref": "Today we're having lunch at Mom's; she made us couscous with vegetables and caramelized onions.",
+        "hyp": "Today we'll have lunch with my mom, I made the couscous with vegetable and exaggeration.",
+        "semantic_sim": 90.87,
+        "chrf++": 39.36,
+        "neg_ok": true,
+        "latency_ms": 667.8
+      },
+      {
+        "id": 16,
+        "category": "everyday",
+        "ary": "خاصني نمشي للمقاطعة غدا باش نخرج شهادة السكنى ونكمل الوراق ديال الباسبور.",
+        "ref": "I need to go to the local district office tomorrow to get a proof of residence and finish my passport paperwork.",
+        "hyp": "I need to go to the district office tomorrow so I can get out of a residency test and finish the passport papers.",
+        "semantic_sim": 92.95,
+        "chrf++": 61.3,
+        "neg_ok": true,
+        "latency_ms": 630.7
+      },
+      {
+        "id": 17,
+        "category": "everyday",
+        "ary": "تبارك الله هاد الصباح الجو زوين ومشمش، مزيان للخرجة حدا البحر.",
+        "ref": "What gorgeous sunny weather this morning—perfect for going out by the beach.",
+        "hyp": "Look at all this morning, it's nice and sunny; it'll go out to the beach.",
+        "semantic_sim": 87.13,
+        "chrf++": 33.43,
+        "neg_ok": true,
+        "latency_ms": 514.9
+      },
+      {
+        "id": 18,
+        "category": "everyday",
+        "ary": "الشارجور ديال البيسي تحرق ليا البارح، خاصني نشري واحد جديد قبل الاجتماع.",
+        "ref": "My laptop charger burned out yesterday; I need to buy a new one before the meeting.",
+        "hyp": "The business charger burned for me yesterday, I need to buy a new one before the meeting",
+        "semantic_sim": 90.07,
+        "chrf++": 70.37,
+        "neg_ok": true,
+        "latency_ms": 426.8
+      },
+      {
+        "id": 19,
+        "category": "everyday",
+        "ary": "غير سالي الخدمة ديالك وعيط ليا باش نتلاقاو فالقهوة اللي حدا المحطة.",
+        "ref": "Just finish up your work and call me so we can meet at the cafe near the station.",
+        "hyp": "Just finish your work and call me so we can meet at the café next to the station.",
+        "semantic_sim": 98.7,
+        "chrf++": 80.38,
+        "neg_ok": true,
+        "latency_ms": 533.2
+      },
+      {
+        "id": 20,
+        "category": "everyday",
+        "ary": "البارح سهرت حتى لثلاثة ديال الصباح كنوجد العرض، واليوم ما قديتش نحل عيني.",
+        "ref": "Last night I stayed up until three in the morning preparing the presentation, and today I can barely keep my eyes open.",
+        "hyp": "Yesterday I went up to three in the morning preparing the show, and today I couldn't open my eyes.",
+        "semantic_sim": 83.27,
+        "chrf++": 50.25,
+        "neg_ok": true,
+        "latency_ms": 526.1
+      },
+      {
+        "id": 21,
+        "category": "idioms_figurative",
+        "ary": "على راسي وعيني، غير قول ليا شنو محتاج ودابا نقادو ليك.",
+        "ref": "My pleasure, just tell me what you need and I'll take care of it for you right away.",
+        "hyp": "My own eyes, just tell me what I need and now we're cleaning up for you.",
+        "semantic_sim": 75.92,
+        "chrf++": 41.1,
+        "neg_ok": true,
+        "latency_ms": 420.5
+      },
+      {
+        "id": 22,
+        "category": "idioms_figurative",
+        "ary": "اللي فات مات، خلينا نبداو صفحة جديدة وما نبقاوش نجبدو القديم.",
+        "ref": "What's past is past; let's turn over a new leaf and stop bringing up old issues.",
+        "hyp": "What's past is done, let's start a new page and not keep dragging on the old page.",
+        "semantic_sim": 72.87,
+        "chrf++": 33.65,
+        "neg_ok": false,
+        "latency_ms": 519.6
+      },
+      {
+        "id": 23,
+        "category": "idioms_figurative",
+        "ary": "اللي بغا العسل يصبر لقريص النحل، والنجاح ما كيجيش غير بالتمني.",
+        "ref": "Whoever wants honey must endure bee stings; success doesn't come from wishful thinking alone.",
+        "hyp": "Whoever wants honey to put on bees stings, and success doesn't just come in wishfulness.",
+        "semantic_sim": 93.79,
+        "chrf++": 49.32,
+        "neg_ok": true,
+        "latency_ms": 529.7
+      },
+      {
+        "id": 24,
+        "category": "idioms_figurative",
+        "ary": "ضرب عصفورين بحجر واحد ملي مشى يخدم فطنجة ولقى فرصة يكمل قرايتو تما.",
+        "ref": "He killed two birds with one stone when he went to work in Tangier and found a chance to finish his studies there.",
+        "hyp": "He killed two birds with one stone when he went to work in Tangier and found a chance to finish his studies there.",
+        "semantic_sim": 100.0,
+        "chrf++": 100.0,
+        "neg_ok": true,
+        "latency_ms": 521.8
+      },
+      {
+        "id": 25,
+        "category": "idioms_figurative",
+        "ary": "ما تبيعش الحوت فالبحر، تسنى حتى توقع الكونطرا عاد احتافل.",
+        "ref": "Don't count your chickens before they hatch; wait until you sign the contract before celebrating.",
+        "hyp": "Don't sell fish at the beach; until the contract happens, then I celebrate.",
+        "semantic_sim": 71.66,
+        "chrf++": 29.82,
+        "neg_ok": true,
+        "latency_ms": 422.2
+      },
+      {
+        "id": 26,
+        "category": "idioms_figurative",
+        "ary": "يد وحدة ما كتصفقش، إلا ما تعاوناش كاملين هاد المشروع ما غاديش ينجح.",
+        "ref": "One hand can't clap on its own; if we don't all work together, this project won't succeed.",
+        "hyp": "One hand doesn't tango, if not all this project helped me, it won't succeed.",
+        "semantic_sim": 79.78,
+        "chrf++": 43.27,
+        "neg_ok": true,
+        "latency_ms": 480.7
+      },
+      {
+        "id": 27,
+        "category": "idioms_figurative",
+        "ary": "دار ليا العصا فالرويضة غير حيث شاف الخدمة ديالي غادية مزيان.",
+        "ref": "He threw a wrench in my plans just because he saw my work going well.",
+        "hyp": "He acted in the wheel just because he saw my work going smoothly.",
+        "semantic_sim": 77.59,
+        "chrf++": 53.91,
+        "neg_ok": true,
+        "latency_ms": 314.3
+      },
+      {
+        "id": 28,
+        "category": "idioms_figurative",
+        "ary": "الهضرة ساهلة ولكن وقت المعقول كيبان شكون اللي قد فمو قد ذراعو.",
+        "ref": "Talk is cheap, but when it's crunch time you see who actually backs up their words with action.",
+        "hyp": "The talk is easy, but time of remembering shows who made their mouth in front of their arm.",
+        "semantic_sim": 69.82,
+        "chrf++": 21.38,
+        "neg_ok": true,
+        "latency_ms": 534.0
+      },
+      {
+        "id": 29,
+        "category": "idioms_figurative",
+        "ary": "بقا كيزيد الماء فالطين حتى كبر المشكل وخرج على السيطرة.",
+        "ref": "He kept adding fuel to the fire until the problem blew up out of control.",
+        "hyp": "He kept adding water to the mud until the trouble got higher and out of control.",
+        "semantic_sim": 70.42,
+        "chrf++": 54.17,
+        "neg_ok": true,
+        "latency_ms": 373.1
+      },
+      {
+        "id": 30,
+        "category": "idioms_figurative",
+        "ary": "صاحبك غير كيبيع ليك العجل، ما عندو لا معارف لا قدرة يعاونك.",
+        "ref": "Your friend is just selling you empty promises; he has neither the connections nor the ability to help you.",
+        "hyp": "Your friend just sells you a wheel; he has no knowledge nor the ability to help you.",
+        "semantic_sim": 80.89,
+        "chrf++": 51.46,
+        "neg_ok": true,
+        "latency_ms": 451.1
+      },
+      {
+        "id": 31,
+        "category": "idioms_figurative",
+        "ary": "قلب عليه القفة بمجرد ما لقى مصلحتو فبلاصة أخرى.",
+        "ref": "He turned his back on him the moment he found a better deal elsewhere.",
+        "hyp": "He turned his back on him just found out of his interest in another place.",
+        "semantic_sim": 83.71,
+        "chrf++": 44.88,
+        "neg_ok": true,
+        "latency_ms": 369.3
+      },
+      {
+        "id": 32,
+        "category": "idioms_figurative",
+        "ary": "فاش طاح الفاس فالراس عاد بدا كيقول كون غير سمعت النصيحة.",
+        "ref": "Only after the damage was already done did he start saying he wished he had listened to the advice.",
+        "hyp": "When the damage was done, he just started saying if only I had heard advice.",
+        "semantic_sim": 90.94,
+        "chrf++": 36.11,
+        "neg_ok": true,
+        "latency_ms": 437.1
+      },
+      {
+        "id": 33,
+        "category": "idioms_figurative",
+        "ary": "عقلو بحال الغربال، كتقول ليه الحاجة الصباح وكينساها فالعشية.",
+        "ref": "He has a memory like a sieve; you tell him something in the morning and he forgets it by evening.",
+        "hyp": "His mind is like a sieve, you tell him the morning thing and forget it in the afternoon.",
+        "semantic_sim": 91.1,
+        "chrf++": 46.54,
+        "neg_ok": true,
+        "latency_ms": 496.6
+      },
+      {
+        "id": 34,
+        "category": "idioms_figurative",
+        "ary": "الوقت كيطير بحال الريح، بحال البارح عاد بدينا السنة ودابا سالات.",
+        "ref": "Time flies like the wind; it feels like we just started the year yesterday and now it's already over.",
+        "hyp": "Time flies like wind, it's just like yesterday we started the year and now it'll be done.",
+        "semantic_sim": 87.18,
+        "chrf++": 54.21,
+        "neg_ok": true,
+        "latency_ms": 541.3
+      },
+      {
+        "id": 35,
+        "category": "idioms_figurative",
+        "ary": "كيهضر بلسان حلو قدامك ولكن فظهرك كيقطع فيك.",
+        "ref": "He sweet-talks you to your face, but behind your back he trashes you.",
+        "hyp": "He speaks in a tongue that is sweet in front of you, but behind your back he cuts on you.",
+        "semantic_sim": 81.12,
+        "chrf++": 48.01,
+        "neg_ok": true,
+        "latency_ms": 555.5
+      },
+      {
+        "id": 36,
+        "category": "idioms_figurative",
+        "ary": "ماشي غير كتحط رجليك فالسوق كتولي معلم، الصنعة خاصها سنين ديال الصبر.",
+        "ref": "You don't become a master the moment you step into the trade; a craft takes years of patience.",
+        "hyp": "It's not just putting your legs in the market that becomes a beast; crafting needs years of patience.",
+        "semantic_sim": 85.91,
+        "chrf++": 37.93,
+        "neg_ok": true,
+        "latency_ms": 556.0
+      },
+      {
+        "id": 37,
+        "category": "idioms_figurative",
+        "ary": "خلاه معلق فالسما لا هو قال ليه آه لا هو قال ليه لا.",
+        "ref": "He left him hanging in limbo—neither saying yes nor saying no.",
+        "hyp": "He left him hanging in the sky or did he tell him yes, no.",
+        "semantic_sim": 77.07,
+        "chrf++": 44.74,
+        "neg_ok": false,
+        "latency_ms": 431.3
+      },
+      {
+        "id": 38,
+        "category": "idioms_figurative",
+        "ary": "المكتوب ما منو هروب، ولكن الواحد خاصو يدير السبب وما يبقاش مربع يديه.",
+        "ref": "You can't escape destiny, yet a person still has to put in the effort and not just sit around doing nothing.",
+        "hyp": "The books don't belong to them, but a person has to do the reason and there is no square of their hands.",
+        "semantic_sim": 58.54,
+        "chrf++": 22.73,
+        "neg_ok": false,
+        "latency_ms": 509.0
+      },
+      {
+        "id": 39,
+        "category": "idioms_figurative",
+        "ary": "كان كيدور حول الموضوع بلا ما يدخل فالمعقول حيث خايف من الجواب.",
+        "ref": "He kept beating around the bush without getting to the point because he was afraid of the answer.",
+        "hyp": "He was spinning around the topic without getting into a field because he was afraid of the answer.",
+        "semantic_sim": 80.66,
+        "chrf++": 64.35,
+        "neg_ok": true,
+        "latency_ms": 431.4
+      },
+      {
+        "id": 40,
+        "category": "idioms_figurative",
+        "ary": "الله يعطيك الصحة على هاد الطياب، الماكلة جات بنينة وكتشهي.",
+        "ref": "Props to the chef for this cooking—the food turned out delicious and mouthwatering.",
+        "hyp": "May God give you health for this cooking; the food came out delicious and exhausted.",
+        "semantic_sim": 67.03,
+        "chrf++": 45.62,
+        "neg_ok": true,
+        "latency_ms": 436.5
+      },
+      {
+        "id": 41,
+        "category": "negation_logic",
+        "ary": "ماشي كل من ضحك فوجهك راه كيبغي ليك الخير، وماشي كل من نصحك بقساوة راه عدوك.",
+        "ref": "Not everyone who smiles to your face wishes you well, and not everyone who gives you harsh advice is your enemy.",
+        "hyp": "Not everyone who laughed at you in your face loves good for you, and not everyone who advised you harshly is your opponent.",
+        "semantic_sim": 87.89,
+        "chrf++": 52.08,
+        "neg_ok": true,
+        "latency_ms": 630.8
+      },
+      {
+        "id": 42,
+        "category": "negation_logic",
+        "ary": "عمرني ما قلت ليك بلي القرار ساهل، ولكن ما كاين حتى شي سبب يخليك تأجلو أكثر.",
+        "ref": "I never told you the decision was easy, yet there's no reason at all to keep putting it off.",
+        "hyp": "I never told you that the decision is easy, but there's no reason for you to make it even more postponed.",
+        "semantic_sim": 90.78,
+        "chrf++": 55.45,
+        "neg_ok": true,
+        "latency_ms": 539.0
+      },
+      {
+        "id": 43,
+        "category": "negation_logic",
+        "ary": "ما بقا حتى شي واحد فالفريق مستعد يتحمل مسؤولية أخطاء ما دارهاش.",
+        "ref": "No one on the team is willing anymore to take responsibility for mistakes they didn't make.",
+        "hyp": "Nobody in the team is ready to bear responsibility for mistakes that didn't do.",
+        "semantic_sim": 85.35,
+        "chrf++": 50.67,
+        "neg_ok": true,
+        "latency_ms": 409.6
+      },
+      {
+        "id": 44,
+        "category": "negation_logic",
+        "ary": "لا هو جا فالوقت ولا هو اعتذر، وحتى الميساج ما كلفش راسو يجاوب عليه.",
+        "ref": "Neither did he show up on time nor did he apologize, and he didn't even bother replying to the message.",
+        "hyp": "Neither he came at the moment or was he apologize, and even the message didn't cost himself to answer him.",
+        "semantic_sim": 91.52,
+        "chrf++": 42.86,
+        "neg_ok": true,
+        "latency_ms": 554.3
+      },
+      {
+        "id": 45,
+        "category": "negation_logic",
+        "ary": "ماشي حيت ما وافقتش على الفكرة ديالك يعني ضدك، غير بان ليا فيها مخاطرة كبيرة.",
+        "ref": "Just because I didn't agree with your idea doesn't mean I'm against you; I just saw a big risk in it.",
+        "hyp": "Just because I didn't agree on your idea doesn't mean against you; only it seemed to have a huge risk.",
+        "semantic_sim": 96.08,
+        "chrf++": 60.82,
+        "neg_ok": true,
+        "latency_ms": 603.4
+      },
+      {
+        "id": 46,
+        "category": "negation_logic",
+        "ary": "كون ما كانش التدخل ديال الجيران، ما كناش غادي نعرفو شنو وقع حتى لغد ليه.",
+        "ref": "If it hadn't been for the neighbors stepping in, we wouldn't have known what happened until the next day.",
+        "hyp": "Had it not been for the neighbor interference, we wouldn't have known what happened until tomorrow.",
+        "semantic_sim": 90.68,
+        "chrf++": 62.99,
+        "neg_ok": true,
+        "latency_ms": 471.5
+      },
+      {
+        "id": 47,
+        "category": "negation_logic",
+        "ary": "ما يمكنش تحكم على الكتاب من الغلاف ديالو، ولا تحكم على بنادم من أول لقاء.",
+        "ref": "You can't judge a book by its cover, nor judge a person from a first meeting.",
+        "hyp": "You can't judge the book from its cover, or judge people from the very first meeting.",
+        "semantic_sim": 93.09,
+        "chrf++": 57.22,
+        "neg_ok": true,
+        "latency_ms": 413.1
+      },
+      {
+        "id": 48,
+        "category": "negation_logic",
+        "ary": "ماشي كلشي اللي سكت كان راضي، كاين اللي سكت غير حيث عيا من التكرار.",
+        "ref": "Not everyone who stayed quiet was satisfied; some stayed quiet simply because they were tired of repeating themselves.",
+        "hyp": "Not everyone who stayed quiet was happy; there's someone who just kept quiet because I'm tired of repeating.",
+        "semantic_sim": 88.41,
+        "chrf++": 53.11,
+        "neg_ok": true,
+        "latency_ms": 612.1
+      },
+      {
+        "id": 49,
+        "category": "negation_logic",
+        "ary": "ما لقيت حتى شي دليل كيثبت بلي هو اللي سرب المعلومات، داكشي علاش ما قدرتش نتهمو.",
+        "ref": "I didn't find a single piece of evidence proving he was the one who leaked the information, which is why I couldn't accuse him.",
+        "hyp": "I couldn't find any evidence that proves it was the one who sneakered the information, which is why I could't inccus him.",
+        "semantic_sim": 89.66,
+        "chrf++": 60.76,
+        "neg_ok": true,
+        "latency_ms": 743.9
+      },
+      {
+        "id": 50,
+        "category": "negation_logic",
+        "ary": "إلا ما تبدلش أسلوب الخدمة هاد الشهر، ما غاديش نقدر نكمل معاهم العام الجاي.",
+        "ref": "Unless the way work is handled changes this month, I won't be able to stay with them next year.",
+        "hyp": "If it doesn't change the work style this month, I won't be able to finish with them next year.",
+        "semantic_sim": 91.4,
+        "chrf++": 61.82,
+        "neg_ok": true,
+        "latency_ms": 579.3
+      },
+      {
+        "id": 51,
+        "category": "negation_logic",
+        "ary": "ماشي غير نسيت الموعد، راه أصلاً ما عمر شي واحد ما أكد ليا الساعة بالضبط.",
+        "ref": "It's not just that I forgot the appointment—nobody ever confirmed the exact time with me in the first place.",
+        "hyp": "It's not just forgot the appointment; no one has ever confirmed to me at all.",
+        "semantic_sim": 90.73,
+        "chrf++": 45.54,
+        "neg_ok": true,
+        "latency_ms": 538.2
+      },
+      {
+        "id": 52,
+        "category": "negation_logic",
+        "ary": "ما بقا عندنا لا وقت لا ميزانية باش نعاودو المشروع من الصفر.",
+        "ref": "We have neither the time nor the budget left to restart the project from scratch.",
+        "hyp": "We no longer have time or budget left to redo the project from scratch.",
+        "semantic_sim": 83.69,
+        "chrf++": 58.18,
+        "neg_ok": true,
+        "latency_ms": 355.9
+      },
+      {
+        "id": 53,
+        "category": "negation_logic",
+        "ary": "ما نقدرش ننكر بلي عاونني فالبداية، ولكن هادشي ما كيعطيهش الحق يتحكم فقراراتي.",
+        "ref": "I can't deny that he helped me at the beginning, but that doesn't give him the right to control my decisions.",
+        "hyp": "I can't disrespect that he helped me at first, but this doesn't give him the right to control my own paragraphs.",
+        "semantic_sim": 84.25,
+        "chrf++": 65.08,
+        "neg_ok": true,
+        "latency_ms": 679.8
+      },
+      {
+        "id": 54,
+        "category": "negation_logic",
+        "ary": "حتى إلا اعتذر قدّام الجميع، كاينين حوايج إلا تهرسو ما كيرجعوش كيفما كانو.",
+        "ref": "Even if he apologizes in front of everyone, there are some things that once broken never go back to the way they were.",
+        "hyp": "Even if he apologizes in front of everyone, there are things to break down, they don't return the way they used.",
+        "semantic_sim": 90.44,
+        "chrf++": 62.46,
+        "neg_ok": true,
+        "latency_ms": 590.0
+      },
+      {
+        "id": 55,
+        "category": "negation_logic",
+        "ary": "ماشي حيث الخطأ صغير يعني نغضو عليه الطرف، حيث الأخطاء الصغيرة هي اللي كتجيب الكوارث.",
+        "ref": "Just because a mistake is small doesn't mean we should overlook it, since small mistakes are what lead to disasters.",
+        "hyp": "Just because the mistake is small doesn't mean we can close it on it, because small mistakes are what brings disasters.",
+        "semantic_sim": 94.62,
+        "chrf++": 65.39,
+        "neg_ok": true,
+        "latency_ms": 625.9
+      },
+      {
+        "id": 56,
+        "category": "sarcasm_emotional",
+        "ary": "آه تبارك الله عليك، جاي معطل بساعتين وباغي نرحبو بيك بالتصفيق!",
+        "ref": "Oh, bravo to you—showing up two hours late and expecting us to greet you with applause!",
+        "hyp": "Oh, look at you, it's late for two hours and I want to welcome you by appreciation!",
+        "semantic_sim": 87.42,
+        "chrf++": 27.95,
+        "neg_ok": true,
+        "latency_ms": 555.1
+      },
+      {
+        "id": 57,
+        "category": "sarcasm_emotional",
+        "ary": "زعما نتا بوحدك اللي عندك الخدمة والالتزامات، وحنا كاملين جالسين ما عندنا ما نديرو؟",
+        "ref": "So supposedly you're the only one with work and commitments, and the rest of us are just sitting around with nothing to do?",
+        "hyp": "As if you are the only one with work and commitments, and we're all sitting there waiting for nothing to do?",
+        "semantic_sim": 92.17,
+        "chrf++": 57.74,
+        "neg_ok": true,
+        "latency_ms": 500.1
+      },
+      {
+        "id": 58,
+        "category": "sarcasm_emotional",
+        "ary": "والله إلا حز فخاطري بزاف ملي سمعتك كتهضر عليا بداك الأسلوب قدّام البراني.",
+        "ref": "It honestly hurt me deeply when I heard you talking about me like that in front of strangers.",
+        "hyp": "I swear, if he stays a lot when I heard you talking to me about that style in front of the stranger.",
+        "semantic_sim": 64.2,
+        "chrf++": 49.82,
+        "neg_ok": true,
+        "latency_ms": 478.3
+      },
+      {
+        "id": 59,
+        "category": "sarcasm_emotional",
+        "ary": "يا سلام على هاد الزهر اللي عندي، غير شريت الصباط الجديد طاحت الشتا والغيس!",
+        "ref": "What amazing luck I have—the moment I bought new shoes, it started pouring and turned muddy!",
+        "hyp": "Oh, look at that luck I have, only bought the new shoes, it rain and gossip!",
+        "semantic_sim": 78.96,
+        "chrf++": 34.58,
+        "neg_ok": true,
+        "latency_ms": 442.0
+      },
+      {
+        "id": 60,
+        "category": "sarcasm_emotional",
+        "ary": "عيت من كثر ما كنبرر ليك وكنقول غدا يتبدل، ولكن الصراحة صبري تقاضا.",
+        "ref": "I'm exhausted from constantly making excuses for you and telling myself you'll change tomorrow, but honestly my patience has run out.",
+        "hyp": "I'm tired of making it worse and saying tomorrow it changes, but honestly my patience is tight.",
+        "semantic_sim": 83.93,
+        "chrf++": 36.4,
+        "neg_ok": true,
+        "latency_ms": 449.4
+      },
+      {
+        "id": 61,
+        "category": "sarcasm_emotional",
+        "ary": "آه بصاح، العالم كامل ظالمك ونتا بوحدك اللي عمرك ما درتي حتى شي غلطة!",
+        "ref": "Oh sure, the whole world is unfair to you and you're the only one who has never made a single mistake!",
+        "hyp": "Oh right, sure, the whole world is wrong with you and you're the only one who never made a mistake!",
+        "semantic_sim": 93.66,
+        "chrf++": 70.26,
+        "neg_ok": true,
+        "latency_ms": 470.5
+      },
+      {
+        "id": 62,
+        "category": "sarcasm_emotional",
+        "ary": "ملي كتكون محتاجني كتلقاني ديما واقف معاك، ولكن ملي كنحتاجك أنا كتغبر بحال الدخان.",
+        "ref": "Whenever you need me I'm always there standing by you, yet the moment I need you, you vanish into thin air.",
+        "hyp": "When you need me, you always stand by you, but when I need you, you're hiding like a smoke.",
+        "semantic_sim": 83.3,
+        "chrf++": 41.07,
+        "neg_ok": true,
+        "latency_ms": 516.0
+      },
+      {
+        "id": 63,
+        "category": "sarcasm_emotional",
+        "ary": "فرحت ليك من قلبي، حيث شفت شحال ضربتي ديال التمارة باش توصل لهاد النتيجة.",
+        "ref": "I'm genuinely happy for you from the bottom of my heart, because I saw how hard you worked to reach this result.",
+        "hyp": "I'm happy for you from my heart, because I saw how much you hit the hard work to get this result.",
+        "semantic_sim": 90.84,
+        "chrf++": 58.98,
+        "neg_ok": true,
+        "latency_ms": 497.1
+      },
+      {
+        "id": 64,
+        "category": "sarcasm_emotional",
+        "ary": "ما بقيتش كنعرف واش نضحك ولا نبكي على هاد الوضع اللي وصلنا ليه.",
+        "ref": "I don't even know whether to laugh or cry at the situation we've ended up in.",
+        "hyp": "I no longer know whether to laugh or cry about this situation we reached.",
+        "semantic_sim": 90.94,
+        "chrf++": 52.85,
+        "neg_ok": true,
+        "latency_ms": 304.3
+      },
+      {
+        "id": 65,
+        "category": "sarcasm_emotional",
+        "ary": "برافو على هاد التنظيم الرائع، ثلاثة د السوايع وحنا واقفين فالصف وبلا نتيجة!",
+        "ref": "Bravo on this brilliant organization—three hours standing in line and nothing to show for it!",
+        "hyp": "Look at this amazing organization, three hours of organization we're standing in line and no result!",
+        "semantic_sim": 89.15,
+        "chrf++": 47.07,
+        "neg_ok": false,
+        "latency_ms": 410.1
+      },
+      {
+        "id": 66,
+        "category": "sarcasm_emotional",
+        "ary": "كيبقا فيا الحال ملي كنشوف شي ناس كينساو الخير اللي دار معاهم فأول فرصة.",
+        "ref": "It makes me sad to see people forget the kindness shown to them at the very first opportunity.",
+        "hyp": "He stays all the way when I see people forgetting the good he played with them at the very first opportunity.",
+        "semantic_sim": 62.16,
+        "chrf++": 55.44,
+        "neg_ok": true,
+        "latency_ms": 480.4
+      },
+      {
+        "id": 67,
+        "category": "sarcasm_emotional",
+        "ary": "زعما دابا فقتي وتفكرتي تسول فيا من بعد ست شهور ديال الغياب؟",
+        "ref": "Oh, so now you suddenly woke up and remembered to check on me after six months of disappearing?",
+        "hyp": "So, now you've got up and thought about me after six months of late commotion?",
+        "semantic_sim": 81.04,
+        "chrf++": 36.07,
+        "neg_ok": true,
+        "latency_ms": 496.0
+      },
+      {
+        "id": 68,
+        "category": "sarcasm_emotional",
+        "ary": "حسيت بواحد الراحة كبيرة ملي سالا داك الامتحان اللي كان مخليني ما كنعسش الليل.",
+        "ref": "I felt such a huge wave of relief once that exam was over—it had been keeping me up all night.",
+        "hyp": "I felt a huge comfort when that exam was finished, leaving me not to sleep at night.",
+        "semantic_sim": 86.52,
+        "chrf++": 35.58,
+        "neg_ok": false,
+        "latency_ms": 456.0
+      },
+      {
+        "id": 69,
+        "category": "sarcasm_emotional",
+        "ary": "ما كاينش شي حاجة كتقهر قد أنك تعطي كلشي لشي واحد وفالأخير يقول ليك شنو درتي ليا أصلاً.",
+        "ref": "Nothing hurts more than giving everything to someone, only for them to ask in the end what you ever did for them.",
+        "hyp": "There's nothing you crawling up that you can give everything to someone and in the end, telling you what did you do for me.",
+        "semantic_sim": 76.68,
+        "chrf++": 41.34,
+        "neg_ok": true,
+        "latency_ms": 761.4
+      },
+      {
+        "id": 70,
+        "category": "sarcasm_emotional",
+        "ary": "سبحان الله، ديما فاش كيكون الربح كتولي صاحب الفكرة، وفاش كتكون الخسارة كتقول أنا ما كنتش عارف!",
+        "ref": "Funny how whenever there's profit it's suddenly your idea, and whenever there's a loss you claim you had no idea!",
+        "hyp": "Amazing God, always when the profit comes to be a friend of the idea, and when the loss is saying I wasn't aware of!",
+        "semantic_sim": 82.5,
+        "chrf++": 26.05,
+        "neg_ok": false,
+        "latency_ms": 681.9
+      },
+      {
+        "id": 71,
+        "category": "multi_speaker_pronoun",
+        "ary": "سارة عطات لخوها الكتاب اللي سلفاتها صاحبتها، ووصاتو يرجعو ليها قبل نهار التنين.",
+        "ref": "Sara gave her brother the book her friend had lent her, and told him to return it to her before Monday.",
+        "hyp": "Sarah gave her brother the book her friend lent up, and he called him to return to her before dragon day.",
+        "semantic_sim": 88.7,
+        "chrf++": 67.78,
+        "neg_ok": true,
+        "latency_ms": 594.8
+      },
+      {
+        "id": 72,
+        "category": "multi_speaker_pronoun",
+        "ary": "أمين قال لرشيد بلي المدير عيط ليه باش يشرح ليه علاش التقرير ديالو تأخر.",
+        "ref": "Amine told Rachid that the manager had called him to explain why his report was late.",
+        "hyp": "My mother told him the manager called him to explain why his report was delayed.",
+        "semantic_sim": 80.85,
+        "chrf++": 62.47,
+        "neg_ok": true,
+        "latency_ms": 415.9
+      },
+      {
+        "id": 73,
+        "category": "multi_speaker_pronoun",
+        "ary": "ملي تلاقاو كريم ويوسف فالقهوة، كريم فكرو فالوعد اللي عطاه ليه الشهر الفايت ولكن يوسف دار راسو ناسي.",
+        "ref": "When Karim and Youssef met at the cafe, Karim reminded him of the promise he had made him last month, but Youssef pretended to forget.",
+        "hyp": "When Cream and Yosesf met at the café, they thought about the promise he gave him the last month but Youssef acted like himself a favor.",
+        "semantic_sim": 84.04,
+        "chrf++": 41.98,
+        "neg_ok": true,
+        "latency_ms": 1022.9
+      },
+      {
+        "id": 74,
+        "category": "multi_speaker_pronoun",
+        "ary": "نادية سولات أمها واش خالتها غادي تجي عندهم العشية، وجاوباتها بلي عيطات ليها وقالت ليها ما غاديش تقدر.",
+        "ref": "Nadia asked her mother if her aunt was coming over to their place this evening, and she answered that she had called her and said she wouldn't be able to make it.",
+        "hyp": "Her mother asked her if her aunt would come to them this evening, and she answered that she called her and told her she wouldn't be able to do.",
+        "semantic_sim": 91.97,
+        "chrf++": 64.62,
+        "neg_ok": true,
+        "latency_ms": 796.9
+      },
+      {
+        "id": 75,
+        "category": "multi_speaker_pronoun",
+        "ary": "البنت اللي شفتيها كتتكلم مع الأستاذ هي خت صاحبي، وهو اللي كان كيقريها العام اللي فات.",
+        "ref": "The girl you saw talking to the professor is my friend's sister, and he's the one who taught her last year.",
+        "hyp": "The girl you saw is my friend's sister, and he was the one who read it last year.",
+        "semantic_sim": 85.57,
+        "chrf++": 60.11,
+        "neg_ok": true,
+        "latency_ms": 464.6
+      },
+      {
+        "id": 76,
+        "category": "multi_speaker_pronoun",
+        "ary": "أنا قلت ليك ما تعولش عليه، ونتا قلتي ليا بلي كتعرفو مزيان، ودابا هو خلاك بوحدك فالنص ديال الطريق.",
+        "ref": "I told you not to count on him, and you told me you knew him well, and now he's left you all alone halfway through.",
+        "hyp": "I told you not to count on him, and you told me you know very well, and now he's alone in the middle of the road.",
+        "semantic_sim": 87.18,
+        "chrf++": 65.62,
+        "neg_ok": true,
+        "latency_ms": 638.2
+      },
+      {
+        "id": 77,
+        "category": "multi_speaker_pronoun",
+        "ary": "المهندس شرح للتقنيين فين كاين العطب، وطلب منهم يصلحوه قبل ما يوصل الكليان يشوف النتيجة.",
+        "ref": "The engineer explained to the technicians where the fault was and asked them to fix it before the client arrived to inspect the result.",
+        "hyp": "The engineer explained the technicians where the slick is located, and asked them to fix it before the client can get the result.",
+        "semantic_sim": 86.34,
+        "chrf++": 72.75,
+        "neg_ok": true,
+        "latency_ms": 634.5
+      },
+      {
+        "id": 78,
+        "category": "multi_speaker_pronoun",
+        "ary": "مريم صيفطات للمديرة الوراق اللي طلباتها منها، ولكن المديرة قالت ليها باقي خاصها نسخة مصادق عليها.",
+        "ref": "Meryem sent the director the documents she had asked her for, but the director told her she still needed a certified copy.",
+        "hyp": "Mary sent the papers to the manager asking for her, but the boss told her she still needs a hypothetical version.",
+        "semantic_sim": 72.48,
+        "chrf++": 39.04,
+        "neg_ok": true,
+        "latency_ms": 652.6
+      },
+      {
+        "id": 79,
+        "category": "multi_speaker_pronoun",
+        "ary": "خالد قال ليا بلي نتا اللي عطيتيه العنوان الغالط، ولكن أنا متأكد بلي هو اللي ما قراش الميساج ديالك مزيان.",
+        "ref": "Khalid told me that you were the one who gave him the wrong address, but I'm sure he's the one who didn't read your message properly.",
+        "hyp": "Uncleal told me you're the one you gave him the wrong address, but I'm sure he didn't read your message well.",
+        "semantic_sim": 88.48,
+        "chrf++": 61.63,
+        "neg_ok": true,
+        "latency_ms": 663.6
+      },
+      {
+        "id": 80,
+        "category": "multi_speaker_pronoun",
+        "ary": "الوالد عطى لولدو الساروت ديال الدار وقال ليه يسدها مزيان حيث هما مسافرين حتى للحد.",
+        "ref": "The father gave his son the house key and told him to lock it properly because they are traveling until Sunday.",
+        "hyp": "My dad gave his kids the house key and told him to close it carefully because they're traveling to the station.",
+        "semantic_sim": 79.09,
+        "chrf++": 54.4,
+        "neg_ok": true,
+        "latency_ms": 539.3
+      },
+      {
+        "id": 81,
+        "category": "multi_speaker_pronoun",
+        "ary": "سلمى وهدى تافقو يتلاقاو مع الخمسة، ولكن سلمى تعطلات عليها بسباب الطوبيس وهدى مشات بلا ما تسناها.",
+        "ref": "Salma and Hoda agreed to meet at five, but Salma was late for her because of the bus, and Hoda left without waiting for her.",
+        "hyp": "Hello, and here we meet with the five, but greeted off on her because of the bus and took a walk without waiting for it.",
+        "semantic_sim": 73.34,
+        "chrf++": 48.69,
+        "neg_ok": true,
+        "latency_ms": 667.4
+      },
+      {
+        "id": 82,
+        "category": "multi_speaker_pronoun",
+        "ary": "هو سولني واش عرفت شنو قالو عليه فغيابو، فقلت ليه ما بغيتش ندخل بيناتهم ولكن الأحسن يواجههم.",
+        "ref": "He asked me if I knew what they had said about him in his absence, so I told him I didn't want to get in between them, though it's better for him to confront them.",
+        "hyp": "He asked me if I know what they told him about in his desire, so I didn't want to come in between them but it's best to face them.",
+        "semantic_sim": 85.9,
+        "chrf++": 52.11,
+        "neg_ok": true,
+        "latency_ms": 748.9
+      },
+      {
+        "id": 83,
+        "category": "multi_speaker_pronoun",
+        "ary": "الطبيبة طمئنات الأم على ولدها وقالت ليها يعطيوه الدوا فوقتو ويرجعو عندها من بعد سيمانة.",
+        "ref": "The doctor reassured the mother about her son and told her to give him his medicine on time and come back to see her in a week.",
+        "hyp": "The doctor's mom had satisfies about her son and told her to hand him medicine on time and then return to her after a week.",
+        "semantic_sim": 91.54,
+        "chrf++": 54.9,
+        "neg_ok": true,
+        "latency_ms": 671.5
+      },
+      {
+        "id": 84,
+        "category": "multi_speaker_pronoun",
+        "ary": "الشاف عيط لعمر وسولو علاش ما عاونش سمير فالمشروع، فعمر شرح ليه بلي سمير أصلاً ما طلبش منو المساعدة.",
+        "ref": "The boss called Omar and asked him why he hadn't helped Samir on the project, so Omar explained to him that Samir had never asked him for help in the first place.",
+        "hyp": "The boss called age and asked why he didn't help him with the project, he never explained that his name was not even asked for help.",
+        "semantic_sim": 78.34,
+        "chrf++": 44.49,
+        "neg_ok": true,
+        "latency_ms": 802.0
+      },
+      {
+        "id": 85,
+        "category": "multi_speaker_pronoun",
+        "ary": "هي عطاتو فرصة أخرى باش يثبت ليها حسن النية ديالو، ولكن هو ضيعها ملي عاود نفس التصرف.",
+        "ref": "She gave him another chance to prove his good intentions to her, but he blew it when he repeated the exact same behavior.",
+        "hyp": "She gave him another chance to prove his best intentions, but he wasted it when he replayed.",
+        "semantic_sim": 82.79,
+        "chrf++": 57.94,
+        "neg_ok": true,
+        "latency_ms": 463.6
+      },
+      {
+        "id": 86,
+        "category": "long_context",
+        "ary": "ملي بديت الخدمة فهاد الشركة قبل ثلاث سنين، كنت كنظن بلي الاجتهاد بوحدو كافي باش تطلع فالدرجة، ولكن مع الوقت اكتاشفت بلي التواصل الواضح والقدرة على الدفاع على المجهود ديالك مهمين بزاف، حيث كاينين ناس كيهضرو أكثر ما كيخدمو وكيبانو قدام الإدارة حسن من اللي ساكت وخدام.",
+        "ref": "When I started working at this company three years ago, I thought hard work alone was enough to get promoted, but over time I discovered that clear communication and being able to advocate for your own effort matter hugely, because some people talk more than they work and end up looking better to management than someone who quietly gets the job done.",
+        "hyp": "When I started working at this company three years ago, I thought that the effort alone was enough to get up to the point, but during time I realized that clear communication and ability to defend your efforts are very important, because there are more people talking than they work and look in front of management better than anyone who stays quiet and works.",
+        "semantic_sim": 90.49,
+        "chrf++": 58.39,
+        "neg_ok": true,
+        "latency_ms": 1444.5
+      },
+      {
+        "id": 87,
+        "category": "long_context",
+        "ary": "البارح كنا معولين نمشيو للبحر بكري قبل ما يسخن الحال، ولكن خويا تعطل فالفيقان وزادت الطوموبيل ما بغاتش تديماري، واضطرينا نعيطو للميكانيسيان اللي جا مع الطناش وصلح لينا الباتري، وفالأخير وصلنا للبحر مع الجوج ولقينا البلايص الزوينين كاملين عامرين.",
+        "ref": "Yesterday we had planned to head to the beach early before it got hot, but my brother overslept and on top of that the car wouldn't start, so we had to call the mechanic who came at noon and fixed the battery, and in the end we arrived at the beach at two to find all the good spots completely packed.",
+        "hyp": "Yesterday we were supposed to go to the beach early before he warms up, but my brother broke down on the spot and increased the car didn't want to drive down, and we had to call the mechanic who came with the cattle and fix us the bakery, and in the end, we arrived at the beach with both sides and found all the nice places full.",
+        "semantic_sim": 89.01,
+        "chrf++": 54.46,
+        "neg_ok": true,
+        "latency_ms": 1833.7
+      },
+      {
+        "id": 88,
+        "category": "long_context",
+        "ary": "رغم أننا تافقنا من الأول على الميزانية والوقت اللي غادي ياخدو المشروع، الكليان بدا كيزيد طلبات جديدة كل سيمانة بلا ما يهضر على الزيادة فالأجر، وملي قلت ليه خاصنا نراجعو الاتفاق قبل ما نكملو، تقلق وبدا كيقول بلي ما بغيناش نتعاونو معاه.",
+        "ref": "Even though we agreed from the very start on the budget and timeline for the project, the client kept adding new requests every week without mentioning any extra pay, and when I told him we needed to revise the agreement before continuing, he got upset and started claiming we didn't want to cooperate with him.",
+        "hyp": "Even though we agreed from the first time on the budget and when they're going to get the project, the client started adding new calls every week without talking about salary increase, and when I told him we need to review the agreement before we finishing, it gets upset and start saying we don't want to collaborate with.",
+        "semantic_sim": 91.01,
+        "chrf++": 61.55,
+        "neg_ok": true,
+        "latency_ms": 1449.0
+      },
+      {
+        "id": 89,
+        "category": "long_context",
+        "ary": "ماشي حيت قررت نبدل المدينة ونبعد شوية يعني ما بقيتش باغي نعرف حتى شي واحد، غير حسيت براسي محتاج فترة ديال الهدوء باش نرتب أفكاري ونعرف شنو باغي ندير فالمستقبل، حيث الضغط اليومي والروتين خلاوني ننسى الأهداف اللي كنت حاطها لراسي.",
+        "ref": "Just because I decided to move to another city and take some distance doesn't mean I don't want to stay in touch with anyone anymore; I just felt I needed a quiet period to sort out my thoughts and figure out what I want for the future, because the daily pressure and routine had made me lose sight of the goals I had set for myself.",
+        "hyp": "Just because I decided to change the city and stay away a bit doesn't mean I no longer want to know anyone; only I felt like I needed a period of calm to organize my thoughts and know what I wanted to do in the future, because daily pressure and string made me forgetting the goals I had set for myself.",
+        "semantic_sim": 88.63,
+        "chrf++": 54.04,
+        "neg_ok": true,
+        "latency_ms": 1459.1
+      },
+      {
+        "id": 90,
+        "category": "long_context",
+        "ary": "فاش سافرت لأول مرة بوحدي على برا، النهار اللول حسيت بالخوف والغربة حيث ما كنعرف حتى شي حد واللغة كانت شوية صعيبة عليا، ولكن غير دازت السيمانة اللولة بديت كنتأقلم وتعرفت على ناس طيبين عاونوني بزاف، وديك التجربة علماتني نعتمد على راسي أكثر.",
+        "ref": "When I traveled abroad alone for the first time, on the first day I felt scared and homesick because I didn't know anyone and the language was a bit tough for me, but as soon as the first week passed I started adapting and met kind people who helped me a lot, and that experience taught me to rely on myself much more.",
+        "hyp": "When I first traveled alone on my outside, the first day I felt fear and weird because I don't know anyone and language was a little hard for me, but only it went through the first week I started arguing and finding out of good people who helped me a lot, and that experience told me to rely on myself more.",
+        "semantic_sim": 91.29,
+        "chrf++": 60.53,
+        "neg_ok": true,
+        "latency_ms": 1517.8
+      },
+      {
+        "id": 91,
+        "category": "long_context",
+        "ary": "كون جاوبني بصراحة من النهار اللول وقال ليا بلي ما غاديش يقدر يسالي الجزء ديالو فالوقت، كنا غادي نوزعو الخدمة على باقي الفريق ونعتقو الموقف، ولكن بقا ساكت حتى لليلة التسليم عاد صيفط لينا ميساج كيعتذر فيه، وهادشي خلا الفريق كامل فموقف محرج قدام الإدارة.",
+        "ref": "If he had been honest with me from day one and told me he wouldn't be able to finish his part on time, we would have split the work across the rest of the team and saved the situation, but he stayed silent until the night before delivery and only then sent an apology text, putting the entire team in an embarrassing spot in front of management.",
+        "hyp": "If only he had answered me honestly from the first day and told me that he wouldn't be able to finish his part at the time, we would have distributed work on the rest of the team and rejected the situation, but he kept quiet until night the delivery just sent us a message he apologized to him, which left the whole team in an embarrassive position in front of management.",
+        "semantic_sim": 92.72,
+        "chrf++": 59.44,
+        "neg_ok": true,
+        "latency_ms": 1774.6
+      },
+      {
+        "id": 92,
+        "category": "long_context",
+        "ary": "الجار ديالنا الحاج محمد كان ديما كيعاون الناس ديال الحومة بلا ما ينتظر منهم مقابل، سواء فالمناسبات ولا فوقت الشدة، وملي مرض الشهر الفايت ودخل للسبيطار، الحومة كاملة تحركات باش تسول فيه وتوقف مع عائلتو، حيث الخير اللي كيديرو الإنسان ديما كيرجع ليه.",
+        "ref": "Our neighbor Haj Mohammed always helped everyone in the neighborhood without expecting anything in return, both on happy occasions and in hard times, and when he fell ill last month and went to the hospital, the entire neighborhood rallied to check on him and stand by his family, because the good a person does always comes back to them.",
+        "hyp": "Our neighbor always helped the neighborhood without expecting from them, either at times or during hardships, and when he got sick month's disease and went to hospital, the whole neighborhood moved to ask about him and stopped with his family, because the favor a person always makes them return.",
+        "semantic_sim": 87.61,
+        "chrf++": 50.32,
+        "neg_ok": true,
+        "latency_ms": 1256.6
+      },
+      {
+        "id": 93,
+        "category": "long_context",
+        "ary": "بغيت نصحك نصيحة من القلب: قبل ما تدخل فشراكة مالية مع أي واحد، حتى لو كان أقرب صاحب ليك، ضروري تكتبو كلشي فورقة واضحة وتحددو مسؤولية كل طرف، حيث الثقة زوينة ولكن الفلوس إلا ما كانتش مضبوطة كتفرق حتى الخوت.",
+        "ref": "I want to give you a piece of advice from the heart: before entering a financial partnership with anyone, even your closest friend, you must write everything down clearly on paper and define each side's responsibilities, because trust is great, but when money isn't properly accounted for it can tear even brothers apart.",
+        "hyp": "I want to give advice from the heart: Before you go into a financial partner with anyone, even if there's your nearest friend for you, you need to write everything in clear paper and determine responsibility for each party, because trust is nice but money is not tight that separates even the emptiness.",
+        "semantic_sim": 93.35,
+        "chrf++": 52.13,
+        "neg_ok": true,
+        "latency_ms": 1377.5
+      },
+      {
+        "id": 94,
+        "category": "long_context",
+        "ary": "ملي وصلنا لمحطة القطار ففاس لقينا بلي الرحلة ديالنا تأجلات بساعة ونص بسباب عطب تقني فالسكة، فمشينا جلسنا فواحد القهوة قريبة نشربو أتاي ونهضرو، والغريب أن داك التأخير كان فيه خير حيث تلاقيت تما بواحد الأستاذ قديم ديالي وعرض عليا فرصة خدمة زوينة.",
+        "ref": "When we arrived at the train station in Fez, we found out our trip had been delayed by an hour and a half due to a technical issue on the tracks, so we went and sat at a nearby cafe to drink tea and chat, and strangely that delay turned out to be a blessing in disguise because I ran into an old professor of mine there who offered me a great job opportunity.",
+        "hyp": "When we arrived at the train station in Fez found out our trip was postponed for an hour and a half due to a snippet on me in silence, so we sat down at a café nearby, drinking tea and talking, and my desire that delay was a favor because I met there with an old teacher and exposed a great job.",
+        "semantic_sim": 92.1,
+        "chrf++": 47.54,
+        "neg_ok": true,
+        "latency_ms": 1527.1
+      },
+      {
+        "id": 95,
+        "category": "long_context",
+        "ary": "كاين فرق كبير بين واحد كينتقدك باش يعاونك تطور راسك، وواحد كينتقدك غير باش ينقص من القيمة ديالك قدام الناس؛ اللول كيجي يهضر معاك بوحدكم وكيعطيك حلول عملية، أما الثاني غير كيتسنى أي غلطة صغيرة باش يفضحك ويبان هو اللي فاهم كلشي.",
+        "ref": "There's a huge difference between someone who criticizes you to help you improve and someone who criticizes you just to belittle you in front of others; the first one talks to you privately and offers practical solutions, while the second just waits for any tiny mistake to expose you and look like the one who knows everything.",
+        "hyp": "There is a huge difference between someone who criticies you to help you develop yourself, and one who only critigates you to reduce your worth in front of people; the first comes to talk to you alone and gives you practical solutions, while the second just waits for any small mistake to make a smile and look like what understands everything.",
+        "semantic_sim": 94.7,
+        "chrf++": 61.27,
+        "neg_ok": true,
+        "latency_ms": 1549.8
+      },
+      {
+        "id": 96,
+        "category": "long_context",
+        "ary": "هاد العام تعلمت درس مهم بزاف وهو أنني ما نبقاش نقول آه لكلشي غير باش نرضي الناس على حساب راحتي وصحتي، حيث ملي كتقول ديما آه كينساو بلي حتى نتا عندك طاقة محدودة، وبمجرد ما تقول لا مرة وحدة كينساو كلشي اللي درتي قبل.",
+        "ref": "This year I learned a very important lesson, which is to stop saying yes to everything just to please people at the expense of my own peace and health, because when you always say yes they forget you have limited energy too, and the very first time you say no they forget everything you ever did before.",
+        "hyp": "This year I learned a very important lesson when I don't keep saying yes to everyone just to please people based on my comfort and health, because when you say yes it forgets that even you have limited energy, and only once do not tell anyone forget everything you did before.",
+        "semantic_sim": 96.11,
+        "chrf++": 59.49,
+        "neg_ok": false,
+        "latency_ms": 1284.0
+      },
+      {
+        "id": 97,
+        "category": "long_context",
+        "ary": "فاش قررنا نفتحو المحل الصغير ديال القهوة فالحي، بزاف ديال الناس قالو لينا السوق عامر وما غاديش تنجحو، ولكن حنا ركزنا على الجودة والمعاملة الزوينة والنظافة، وبعد ست شهور ديال التعب والالتزام، ولاو عندنا كليان دائمين كيجيو من أحياء بعيدة غير على قبلنا.",
+        "ref": "When we decided to open our little coffee shop in the neighborhood, lots of people told us the market was saturated and we wouldn't succeed, yet we focused on quality, friendly service, and cleanliness, and after six months of hard work and dedication, we gained loyal regulars who come from distant neighborhoods just for us.",
+        "hyp": "When we decided to open the small café shop in the neighborhood, many people told us the market is packed and won't succeed, but we focused on quality, nice treatments and cleanness, after six months of exhaustion and dedication, and we have a permanent client who comes away from distant lives just for us.",
+        "semantic_sim": 84.94,
+        "chrf++": 57.89,
+        "neg_ok": true,
+        "latency_ms": 1798.2
+      },
+      {
+        "id": 98,
+        "category": "long_context",
+        "ary": "الاجتماع كان خاصو يبدا مع التسعود ولكن المدير ما دخلش حتى للعشرة بلا ما يعطي حتى تفسير، وملي بدا النقاش ما خلاش حتى شي واحد يكمل الفكرة ديالو، وفالأخير خرجنا من القاعة بعد ساعتين بلا ما ناخدو حتى قرار واضح يخلينا نعرفو شنو غادي نديرو السيمانة الجاية.",
+        "ref": "The meeting was supposed to start at nine, yet the manager didn't walk in until ten without giving any explanation, and once the discussion began he didn't let anyone finish their point, so in the end we walked out of the room after two hours without making a single clear decision about what we're supposed to do next week.",
+        "hyp": "The meeting had to start at nine o'am, but the manager didn't go into until 10 without even giving any explanation, and when no one started debating their idea, and in the end we came out of the hall after two hours without taking a clear decision let's know what's going to do next week.",
+        "semantic_sim": 93.18,
+        "chrf++": 52.61,
+        "neg_ok": true,
+        "latency_ms": 1586.2
+      },
+      {
+        "id": 99,
+        "category": "long_context",
+        "ary": "الوالدة ديما كتقول ليا الصبر مفتاح الفرج، ولكن الصراحة ملي كيدوز الوقت ونتا كتحاول وما كتبانش النتيجة دغيا، الواحد كيضعاف شوية، غير هو ملي كتراجع الطريق اللي قطعتيها كتلقا راسك تعلمتي بزاف ديال الحوايج اللي ما كنتيش غادي تفهمهم بلا ديك المرحلة الصعيبة.",
+        "ref": "My mother always tells me patience is the key to relief, though honestly when time goes by and you keep trying without seeing quick results, it's easy to lose heart; still, when you look back at how far you've come, you realize you learned so many things you never would have understood without going through that tough phase.",
+        "hyp": "My mom always tells me patience is the key to relief, but honestly when time goes and you try and don't look like the result quickly, a person gets a bit weak, just when you cut it off, you find yourself learning a lot of things that wouldn't have understood without that difficult stage.",
+        "semantic_sim": 90.4,
+        "chrf++": 45.2,
+        "neg_ok": true,
+        "latency_ms": 1648.9
+      },
+      {
+        "id": 100,
+        "category": "long_context",
+        "ary": "قبل ما نحكمو على علاقة ولا صداقة بلي سالات، خاصنا نكونو صريحين مع ريوسنا ونعرفو واش فعلاً درنا المجهود الكافي باش نتواصلو ونفهمو الطرف الآخر، حيث بزاف ديال الخلافات الكبيرة كتبدا غير من سوء فهم بسيط كان ممكن يتحل فخمسة دقايق ديال الحوار الهادئ.",
+        "ref": "Before declaring that a relationship or friendship is over, we need to be honest with ourselves and ask whether we truly made enough effort to communicate and understand the other person, because so many major fallouts start from a simple misunderstanding that could have been resolved in five minutes of calm conversation.",
+        "hyp": "Before judging a relationship or friendship that it was finished, we should be honest with Rysena and know whether we actually did enough effort to communicate and understand the other party, because many major violates start just from the simple misunderstanding that could have been deleted in five minutes of broad dialogue.",
+        "semantic_sim": 81.95,
+        "chrf++": 62.58,
+        "neg_ok": true,
+        "latency_ms": 1518.0
+      }
+    ]
+  },
+  "adversarial_10": {
+    "n": 10,
+    "composite_score": 77.64,
+    "semantic_sim": 89.3,
+    "chrf++": 55.69,
+    "bleu": 32.88,
+    "ter": 48.74,
+    "neg_parity_pct": 90.0,
+    "latency": {
+      "avg_total_ms": 1166.1,
+      "p50_ms": 1115.8,
+      "p95_ms": 1659.8,
+      "avg_preprocess_ms": 0.4,
+      "avg_model_ms": 1165.7
+    },
+    "by_category": {
+      "idiom_betrayal": {
+        "n": 1,
+        "semantic_sim": 84.16,
+        "chrf++": 45.3,
+        "bleu": 11.84,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1461.4
+      },
+      "sarcasm": {
+        "n": 1,
+        "semantic_sim": 86.64,
+        "chrf++": 54.3,
+        "bleu": 27.17,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1181.8
+      },
+      "two_faced_idiom": {
+        "n": 1,
+        "semantic_sim": 81.46,
+        "chrf++": 51.24,
+        "bleu": 33.56,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1025.5
+      },
+      "nested_negation": {
+        "n": 1,
+        "semantic_sim": 92.14,
+        "chrf++": 63.85,
+        "bleu": 42.74,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 885.6
+      },
+      "counterfactual": {
+        "n": 1,
+        "semantic_sim": 93.02,
+        "chrf++": 66.68,
+        "bleu": 48.55,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 908.1
+      },
+      "truth_silence_negation": {
+        "n": 1,
+        "semantic_sim": 94.55,
+        "chrf++": 64.51,
+        "bleu": 40.42,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 901.6
+      },
+      "emotional_contradiction": {
+        "n": 1,
+        "semantic_sim": 95.43,
+        "chrf++": 58.45,
+        "bleu": 35.23,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1299.7
+      },
+      "manipulation_pronouns": {
+        "n": 1,
+        "semantic_sim": 92.53,
+        "chrf++": 52.96,
+        "bleu": 31.83,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1049.9
+      },
+      "resignation": {
+        "n": 1,
+        "semantic_sim": 82.59,
+        "chrf++": 50.24,
+        "bleu": 22.76,
+        "neg_parity_pct": 0.0,
+        "avg_ms": 1288.0
+      },
+      "multi_actor_long": {
+        "n": 1,
+        "semantic_sim": 90.46,
+        "chrf++": 55.06,
+        "bleu": 32.05,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1659.8
+      }
+    },
+    "worst_5": [
+      {
+        "id": 3,
+        "category": "two_faced_idiom",
+        "ary": "بقا كيدور معايا بالوجهين حتى حسب راسو غادي يبقى ضاحك على الجميع، ولكن نهار تحط فالموقف بان ليه شكون كيعرف يوقف معاه وشكون غير كان كيتسنى الفرصة باش يشوفو طايح.",
+        "ref": "He kept acting two-faced with me until he thought he could keep fooling everyone, but the day he was actually put to the test, he saw who really stands by him and who was just waiting for a chance to watch him fall.",
+        "hyp": "He kept walking around me until he thought he's going to keep laughing at everyone, but the day he set up in the situation showed who knew to stand by him and who was just waiting for the chance to look down.",
+        "semantic_sim": 81.46,
+        "chrf++": 51.24,
+        "neg_ok": true,
+        "latency_ms": 1025.5
+      },
+      {
+        "id": 9,
+        "category": "resignation",
+        "ary": "ما بقا عندي ما نقول، دير اللي بغيتي، راه حتى إلا شرحت ليك ألف مرة، اللي مقرر يفهمك بالغلط غادي يلقى ألف طريقة باش يديرها، والمضحك أنني أنا اللي كنت كنحاول نحافظ على شي حاجة نتا من زمان تخليتي عليها.",
+        "ref": "I have nothing left to say—do whatever you want, because even if I explained it to you a thousand times, someone determined to misunderstand you will find a thousand ways to do it, and the ironic part is that I'm the one who was trying to hold onto something you gave up on long ago.",
+        "hyp": "I keep saying, do whatever you want; it's even if I explain a thousand times, whichever decided to understand you will find a thousand ways to handle, and the laughing that I was the one who tried to keep something from your time left.",
+        "semantic_sim": 82.59,
+        "chrf++": 50.24,
+        "neg_ok": false,
+        "latency_ms": 1288.0
+      },
+      {
+        "id": 1,
+        "category": "idiom_betrayal",
+        "ary": "ماشي أنا اللي غادي نعلّمك شنو هو الوفا، ولكن غير باش تكون عارف، اللي كيبيعك بنص كلمة اليوم، غدا يقدر يبيعك بسكاتو، والمشكل ماشي فلي دارها، المشكل فلي باقي كيقلب ليه على الأعذار.",
+        "ref": "I'm not the one to teach you what loyalty is, but just so you know, someone who betrays you with half a word today could betray you with their silence tomorrow—and the problem isn't the one who did it, the problem is the one still making excuses for them.",
+        "hyp": "It's not that I am the one who will teaches you what is loyalty, but just to be aware of it, which sells you in half a word today, tomorrow he can sell you with his scatch, and the problem isn't at home; the only problem he's still looking for excuses.",
+        "semantic_sim": 84.16,
+        "chrf++": 45.3,
+        "neg_ok": true,
+        "latency_ms": 1461.4
+      },
+      {
+        "id": 2,
+        "category": "sarcasm",
+        "ary": "آه زعما دابا وليتي نقي وعمرك غلطتي، غير هو الغريب أن كل مرة كتكون فيها شي مشكلة كتلقا راسك ديما الضحية، وديما الناس كاملين فاهمينك بالغلط، واش حتى المراية ولات ضدك؟",
+        "ref": "Oh, so now you're suddenly innocent and you've never made a mistake? It's just strange how every time there's a problem you always end up the victim and everyone else is misunderstanding you—has even the mirror turned against you?",
+        "hyp": "Oh, right, so now you're clean and never used to make a mistake; just the weird that every time you have a problem you always find yourself victim, and everyone always understands you mistake, isn't even the mirror turned against you?",
+        "semantic_sim": 86.64,
+        "chrf++": 54.3,
+        "neg_ok": true,
+        "latency_ms": 1181.8
+      },
+      {
+        "id": 10,
+        "category": "multi_actor_long",
+        "ary": "نهار وقع المشكل، أنا كنت متافق معاك على حاجة، وهو كان عارف غير النص ديال الاتفاق، ولكن منين وصل الكلام عندهم تبدلات الرواية وولا كل واحد كيهضر بحال إلا كان حاضر فكلشي. نتا قلتي بلي أنا اللي عطيت الموافقة، وهو قال بلي سمعها منك، وأنا أصلا ما وافقت لا عليك لا عليه، غير سكتّ حيث كنت كنتسنى نشوف شكون فيكم غادي يتحمل مسؤولية الكلام ديالو. ودابا من بعد ما بان كلشي، ما بقاش مهم شكون بدا الحكاية، المهم أن حتى واحد فيكم ما قدر يقول بصراحة شنو دار.",
+        "ref": "The day the problem happened, I had agreed with you on one thing, and he only knew half of the agreement, yet by the time word reached them the story had changed and everyone started talking as if they had been there for all of it. You said I was the one who gave approval, and he said he heard it from you, when I never agreed with either of you in the first place—I only stayed quiet because I was waiting to see which one of you would own up to their words. And now that everything has come out, it no longer matters who started the story; what matters is that neither of you could honestly admit what you did.",
+        "hyp": "The day the problem happened, I was in agreement with you about something, and he knew only the text of the agreement, but when the talk came from their story changed and everyone talks like they were present for everything. You said I was the one who gave the apology, and he said that he heard it from you, and I didn't even agree to nor at all, just stayed quiet because I was waiting to see who of you will bear their responsibility. And now everything turns out, it's no longer important who started the story; the important thing is that nobody in you could honestly say what they did.",
+        "semantic_sim": 90.46,
+        "chrf++": 55.06,
+        "neg_ok": true,
+        "latency_ms": 1659.8
+      }
+    ],
+    "details": [
+      {
+        "id": 1,
+        "category": "idiom_betrayal",
+        "ary": "ماشي أنا اللي غادي نعلّمك شنو هو الوفا، ولكن غير باش تكون عارف، اللي كيبيعك بنص كلمة اليوم، غدا يقدر يبيعك بسكاتو، والمشكل ماشي فلي دارها، المشكل فلي باقي كيقلب ليه على الأعذار.",
+        "ref": "I'm not the one to teach you what loyalty is, but just so you know, someone who betrays you with half a word today could betray you with their silence tomorrow—and the problem isn't the one who did it, the problem is the one still making excuses for them.",
+        "hyp": "It's not that I am the one who will teaches you what is loyalty, but just to be aware of it, which sells you in half a word today, tomorrow he can sell you with his scatch, and the problem isn't at home; the only problem he's still looking for excuses.",
+        "semantic_sim": 84.16,
+        "chrf++": 45.3,
+        "neg_ok": true,
+        "latency_ms": 1461.4
+      },
+      {
+        "id": 2,
+        "category": "sarcasm",
+        "ary": "آه زعما دابا وليتي نقي وعمرك غلطتي، غير هو الغريب أن كل مرة كتكون فيها شي مشكلة كتلقا راسك ديما الضحية، وديما الناس كاملين فاهمينك بالغلط، واش حتى المراية ولات ضدك؟",
+        "ref": "Oh, so now you're suddenly innocent and you've never made a mistake? It's just strange how every time there's a problem you always end up the victim and everyone else is misunderstanding you—has even the mirror turned against you?",
+        "hyp": "Oh, right, so now you're clean and never used to make a mistake; just the weird that every time you have a problem you always find yourself victim, and everyone always understands you mistake, isn't even the mirror turned against you?",
+        "semantic_sim": 86.64,
+        "chrf++": 54.3,
+        "neg_ok": true,
+        "latency_ms": 1181.8
+      },
+      {
+        "id": 3,
+        "category": "two_faced_idiom",
+        "ary": "بقا كيدور معايا بالوجهين حتى حسب راسو غادي يبقى ضاحك على الجميع، ولكن نهار تحط فالموقف بان ليه شكون كيعرف يوقف معاه وشكون غير كان كيتسنى الفرصة باش يشوفو طايح.",
+        "ref": "He kept acting two-faced with me until he thought he could keep fooling everyone, but the day he was actually put to the test, he saw who really stands by him and who was just waiting for a chance to watch him fall.",
+        "hyp": "He kept walking around me until he thought he's going to keep laughing at everyone, but the day he set up in the situation showed who knew to stand by him and who was just waiting for the chance to look down.",
+        "semantic_sim": 81.46,
+        "chrf++": 51.24,
+        "neg_ok": true,
+        "latency_ms": 1025.5
+      },
+      {
+        "id": 4,
+        "category": "nested_negation",
+        "ary": "ما نقدرش نقول ليك ما كنتش عارف بلي ماشي كلشي اللي قالوه عليك كان صحيح، ولكن حتى نتا ما عطيتينيش سبب باش نصدق بلي كنتي بريء من كلشي.",
+        "ref": "I can't tell you I didn't know that not everything they said about you was true, but you haven't given me any reason to believe you were completely innocent of everything either.",
+        "hyp": "I can't tell you I didn't know that it was not everyone they told about you was right, but you didnna give me a reason to believe you were innocent of everything.",
+        "semantic_sim": 92.14,
+        "chrf++": 63.85,
+        "neg_ok": true,
+        "latency_ms": 885.6
+      },
+      {
+        "id": 5,
+        "category": "counterfactual",
+        "ary": "كون غير قلتي ليا الحقيقة من الأول، ما كنتش غادي نوصل لهاد المرحلة، ولكن حيث خليتيني نكتاشف كلشي بوحدي، حتى التفسير ديالك دابا ما بقاش عندو نفس القيمة اللي كان يقدر تكون عندو قبل.",
+        "ref": "If only you had told me the truth from the start, I wouldn't have reached this point, but because you left me to find everything out on my own, even your explanation now no longer carries the same weight it could have had before.",
+        "hyp": "If only you had told me the truth from the beginning, I wouldn't have reached this stage, but because you left me to explore everything all by myself, even your explanation no longer has the same value he could have already.",
+        "semantic_sim": 93.02,
+        "chrf++": 66.68,
+        "neg_ok": true,
+        "latency_ms": 908.1
+      },
+      {
+        "id": 6,
+        "category": "truth_silence_negation",
+        "ary": "ماشي كلشي اللي ما قالش الحقيقة كان باغي يكذب، وماشي كل واحد قال الحقيقة كان باغي ينصفك، حيث مرات السكوت كيكون خوف، والكلام كيكون غير وسيلة باش الواحد يحمي راسو.",
+        "ref": "Not everyone who withheld the truth intended to lie, and not everyone who told the truth wanted to do you justice, because sometimes silence comes from fear, and speaking up is just a way for someone to protect themselves.",
+        "hyp": "Not everyone who didn't say the truth wanted to lie, and not everyone said the truth was supposed to send you out, because sometimes silence is fear, and words are just a means for someone to protect themselves.",
+        "semantic_sim": 94.55,
+        "chrf++": 64.51,
+        "neg_ok": true,
+        "latency_ms": 901.6
+      },
+      {
+        "id": 7,
+        "category": "emotional_contradiction",
+        "ary": "فرحت ملي رجعتي، ولكن ماشي حيث نسيت شنو وقع، غير حيث كنت باغي نتأكد واش باقي فيك شي حاجة من داك الإنسان اللي كنت كنعرف، ولكن يمكن أنا اللي كنت متعلق بصورة ما بقاتش موجودة.",
+        "ref": "I was happy when you came back, not because I forgot what happened, just because I wanted to see if anything was left in you of the person I used to know—though maybe I'm the one who was holding onto an image that no longer exists.",
+        "hyp": "I'm happy when you got back, but it's not because I forgot what happened, just because I wanted to make sure if there's anything left of that person I used to know, but I may be the one who hung on a image that isn't still there.",
+        "semantic_sim": 95.43,
+        "chrf++": 58.45,
+        "neg_ok": true,
+        "latency_ms": 1299.7
+      },
+      {
+        "id": 8,
+        "category": "manipulation_pronouns",
+        "ary": "كان كيعرف مزيان كيفاش يخليك تحس براسك غلطان بلا ما يقولها ليك مباشرة، يعطيك نص معلومة ويخليك تكمل الباقي بوحدك، ومن بعد ملي تواجهو يقول ليك أنا أصلا ما قلت والو.",
+        "ref": "He knew very well how to make you feel like you were in the wrong without saying it directly—he'd give you half the story and leave you to fill in the rest yourself, and then when you confronted him he'd tell you he never said anything at all.",
+        "hyp": "He knew very well how to make you feel a mistake without telling you directly, giving you half of the information and letting you finish the rest by yourself, and then when you face him, he told you I never said anything.",
+        "semantic_sim": 92.53,
+        "chrf++": 52.96,
+        "neg_ok": true,
+        "latency_ms": 1049.9
+      },
+      {
+        "id": 9,
+        "category": "resignation",
+        "ary": "ما بقا عندي ما نقول، دير اللي بغيتي، راه حتى إلا شرحت ليك ألف مرة، اللي مقرر يفهمك بالغلط غادي يلقى ألف طريقة باش يديرها، والمضحك أنني أنا اللي كنت كنحاول نحافظ على شي حاجة نتا من زمان تخليتي عليها.",
+        "ref": "I have nothing left to say—do whatever you want, because even if I explained it to you a thousand times, someone determined to misunderstand you will find a thousand ways to do it, and the ironic part is that I'm the one who was trying to hold onto something you gave up on long ago.",
+        "hyp": "I keep saying, do whatever you want; it's even if I explain a thousand times, whichever decided to understand you will find a thousand ways to handle, and the laughing that I was the one who tried to keep something from your time left.",
+        "semantic_sim": 82.59,
+        "chrf++": 50.24,
+        "neg_ok": false,
+        "latency_ms": 1288.0
+      },
+      {
+        "id": 10,
+        "category": "multi_actor_long",
+        "ary": "نهار وقع المشكل، أنا كنت متافق معاك على حاجة، وهو كان عارف غير النص ديال الاتفاق، ولكن منين وصل الكلام عندهم تبدلات الرواية وولا كل واحد كيهضر بحال إلا كان حاضر فكلشي. نتا قلتي بلي أنا اللي عطيت الموافقة، وهو قال بلي سمعها منك، وأنا أصلا ما وافقت لا عليك لا عليه، غير سكتّ حيث كنت كنتسنى نشوف شكون فيكم غادي يتحمل مسؤولية الكلام ديالو. ودابا من بعد ما بان كلشي، ما بقاش مهم شكون بدا الحكاية، المهم أن حتى واحد فيكم ما قدر يقول بصراحة شنو دار.",
+        "ref": "The day the problem happened, I had agreed with you on one thing, and he only knew half of the agreement, yet by the time word reached them the story had changed and everyone started talking as if they had been there for all of it. You said I was the one who gave approval, and he said he heard it from you, when I never agreed with either of you in the first place—I only stayed quiet because I was waiting to see which one of you would own up to their words. And now that everything has come out, it no longer matters who started the story; what matters is that neither of you could honestly admit what you did.",
+        "hyp": "The day the problem happened, I was in agreement with you about something, and he knew only the text of the agreement, but when the talk came from their story changed and everyone talks like they were present for everything. You said I was the one who gave the apology, and he said that he heard it from you, and I didn't even agree to nor at all, just stayed quiet because I was waiting to see who of you will bear their responsibility. And now everything turns out, it's no longer important who started the story; the important thing is that nobody in you could honestly say what they did.",
+        "semantic_sim": 90.46,
+        "chrf++": 55.06,
+        "neg_ok": true,
+        "latency_ms": 1659.8
+      }
+    ]
+  },
+  "adversarial_15_v2": {
+    "n": 15,
+    "composite_score": 81.76,
+    "semantic_sim": 92.74,
+    "chrf++": 58.26,
+    "bleu": 34.63,
+    "ter": 51.07,
+    "neg_parity_pct": 100.0,
+    "latency": {
+      "avg_total_ms": 1059.3,
+      "p50_ms": 1040.1,
+      "p95_ms": 1606.4,
+      "avg_preprocess_ms": 0.33,
+      "avg_model_ms": 1059.0
+    },
+    "by_category": {
+      "contrast_idiom": {
+        "n": 1,
+        "semantic_sim": 88.11,
+        "chrf++": 61.14,
+        "bleu": 44.47,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1384.8
+      },
+      "sarcasm_rhetorical": {
+        "n": 1,
+        "semantic_sim": 91.09,
+        "chrf++": 59.16,
+        "bleu": 24.11,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 721.6
+      },
+      "figurative_idiom": {
+        "n": 1,
+        "semantic_sim": 83.84,
+        "chrf++": 41.69,
+        "bleu": 16.08,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1606.4
+      },
+      "counterfactual_contrast": {
+        "n": 1,
+        "semantic_sim": 94.31,
+        "chrf++": 70.29,
+        "bleu": 47.07,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 974.1
+      },
+      "negation_logic": {
+        "n": 1,
+        "semantic_sim": 97.23,
+        "chrf++": 75.37,
+        "bleu": 54.5,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1231.2
+      },
+      "emotional_clauses": {
+        "n": 1,
+        "semantic_sim": 87.09,
+        "chrf++": 54.75,
+        "bleu": 26.83,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1271.1
+      },
+      "manipulation_subtle": {
+        "n": 1,
+        "semantic_sim": 94.5,
+        "chrf++": 59.52,
+        "bleu": 34.41,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1040.1
+      },
+      "counterfactual_nested": {
+        "n": 1,
+        "semantic_sim": 97.26,
+        "chrf++": 69.09,
+        "bleu": 37.39,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 877.1
+      },
+      "emotional_forgiveness": {
+        "n": 1,
+        "semantic_sim": 94.31,
+        "chrf++": 57.72,
+        "bleu": 17.58,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1143.4
+      },
+      "contrast_actions": {
+        "n": 1,
+        "semantic_sim": 94.45,
+        "chrf++": 54.72,
+        "bleu": 25.29,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1023.5
+      },
+      "multi_actor_responsibility": {
+        "n": 1,
+        "semantic_sim": 97.42,
+        "chrf++": 77.42,
+        "bleu": 57.7,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 815.8
+      },
+      "conditional_rhetorical": {
+        "n": 1,
+        "semantic_sim": 95.62,
+        "chrf++": 69.23,
+        "bleu": 53.03,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 570.5
+      },
+      "logic_perspective": {
+        "n": 1,
+        "semantic_sim": 93.8,
+        "chrf++": 58.16,
+        "bleu": 27.72,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 936.0
+      },
+      "lexical_idiom": {
+        "n": 1,
+        "semantic_sim": 88.32,
+        "chrf++": 40.74,
+        "bleu": 17.82,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1112.8
+      },
+      "intent_vs_consequence": {
+        "n": 1,
+        "semantic_sim": 93.81,
+        "chrf++": 44.16,
+        "bleu": 16.64,
+        "neg_parity_pct": 100.0,
+        "avg_ms": 1181.9
+      }
+    },
+    "worst_5": [
+      {
+        "id": 3,
+        "category": "figurative_idiom",
+        "ary": "ماشي اللي ضحك معاك كان فرحان ليك، وماشي اللي سكت عليك كان ضدك، حيث كاين اللي كيبين ليك المحبة غير باش يعرف منين يدخل ليك، وكاين اللي كيبعد عليك حيث ما بغاش يزيد يوجعك.",
+        "ref": "Not everyone who laughed with you was happy for you, and not everyone who stayed quiet about you was against you, because some people show you affection just to figure out how to get close enough to take advantage of you, while others distance themselves because they don't want to hurt you any further.",
+        "hyp": "It's not because someone laughed with you was happy, and it wasn't what I kept quiet about you; because there's someone who shows you the love just to know where it gets in to you, and there're the one who stays away from you because he doesn't want to hurt you.",
+        "semantic_sim": 83.84,
+        "chrf++": 41.69,
+        "neg_ok": true,
+        "latency_ms": 1606.4
+      },
+      {
+        "id": 6,
+        "category": "emotional_clauses",
+        "ary": "منين كتولي كتشرح للواحد علاش تصرفاتو وجعاتك، وهو كيرجع يشرح ليك علاش ما كانش خاصك تحس بهاد الطريقة، كتفهم بلي المشكل ماشي فالتصرف بوحدو، ولكن حتى فغياب الرغبة باش يفهم الأثر ديالو.",
+        "ref": "When you end up explaining to someone why their actions hurt you, and they turn around and explain why you shouldn't feel that way, you realize the problem isn't just the behavior itself, but also the lack of willingness to understand its impact.",
+        "hyp": "When you start explaining to someone why their actions and hurts, while he repeats and explains why you didn't have to realize that way, you understand that the problem is not just in acting alone, but even in a desire to understand its impact.",
+        "semantic_sim": 87.09,
+        "chrf++": 54.75,
+        "neg_ok": true,
+        "latency_ms": 1271.1
+      },
+      {
+        "id": 1,
+        "category": "contrast_idiom",
+        "ary": "ماشي حيث ما جاوبتكش فداك الوقت يعني ما فهمتش شنو كنتي كتحاول توصل ليا، بالعكس فهمت مزيان، غير فضلت ما نجاوبش حتى نشوف واش غادي تبدل كلامك بوحدك ولا غادي تبقى مصر على نفس الرواية.",
+        "ref": "Just because I didn't reply to you at the time doesn't mean I didn't understand what you were trying to get across to me; on the contrary, I understood completely—I just chose not to answer until I saw whether you'd change your tune on your own or keep insisting on the same story.",
+        "hyp": "Just because I didn't reply to you at that time doesn't mean I don't understand what you were trying to reach me, on the contrary, I preferred not to answer until I see if I will change your words by yourself or keep Egypt on the same story.",
+        "semantic_sim": 88.11,
+        "chrf++": 61.14,
+        "neg_ok": true,
+        "latency_ms": 1384.8
+      },
+      {
+        "id": 14,
+        "category": "lexical_idiom",
+        "ary": "ماشي أنا اللي تبدلت، غير وليت كنشوف بعض التصرفات اللي كنت كنبررها ليك على أساس أنها أخطاء عابرة، ولكن ملي كيتعاود نفس الشي بزاف ديال المرات، كيولي صعيب تبقى تسميه غير صدفة.",
+        "ref": "I'm not the one who changed; I just started seeing certain behaviors that I used to excuse for you as passing mistakes, but when the same thing repeats so many times, it becomes hard to keep calling it a coincidence.",
+        "hyp": "It's not because I was the one who changed, but only I saw some actions I was justifying to you as if they were interrupted mistakes, but when it repeats a lot of times, it becomes difficult to name them just by chance.",
+        "semantic_sim": 88.32,
+        "chrf++": 40.74,
+        "neg_ok": true,
+        "latency_ms": 1112.8
+      },
+      {
+        "id": 2,
+        "category": "sarcasm_rhetorical",
+        "ary": "إلا كنتي فعلاً مقتانع بلي ما درتي والو، علاش كل مرة كنرجعو لنفس الموضوع كتبدل التفاصيل؟ واش الحقيقة تبدلات ولا غير الذاكرة ديالك ولات كتخدم حسب المصلحة؟",
+        "ref": "If you're really convinced you did nothing wrong, why do you change the details every time we come back to the same topic? Did the truth change, or has your memory just started working according to what suits your interests?",
+        "hyp": "If you're actually convinced that you did nothing, why is it every time we turn back to the same matter by changing details? Did the truth change or just your memory become working according to self-interest?",
+        "semantic_sim": 91.09,
+        "chrf++": 59.16,
+        "neg_ok": true,
+        "latency_ms": 721.6
+      }
+    ],
+    "details": [
+      {
+        "id": 1,
+        "category": "contrast_idiom",
+        "ary": "ماشي حيث ما جاوبتكش فداك الوقت يعني ما فهمتش شنو كنتي كتحاول توصل ليا، بالعكس فهمت مزيان، غير فضلت ما نجاوبش حتى نشوف واش غادي تبدل كلامك بوحدك ولا غادي تبقى مصر على نفس الرواية.",
+        "ref": "Just because I didn't reply to you at the time doesn't mean I didn't understand what you were trying to get across to me; on the contrary, I understood completely—I just chose not to answer until I saw whether you'd change your tune on your own or keep insisting on the same story.",
+        "hyp": "Just because I didn't reply to you at that time doesn't mean I don't understand what you were trying to reach me, on the contrary, I preferred not to answer until I see if I will change your words by yourself or keep Egypt on the same story.",
+        "semantic_sim": 88.11,
+        "chrf++": 61.14,
+        "neg_ok": true,
+        "latency_ms": 1384.8
+      },
+      {
+        "id": 2,
+        "category": "sarcasm_rhetorical",
+        "ary": "إلا كنتي فعلاً مقتانع بلي ما درتي والو، علاش كل مرة كنرجعو لنفس الموضوع كتبدل التفاصيل؟ واش الحقيقة تبدلات ولا غير الذاكرة ديالك ولات كتخدم حسب المصلحة؟",
+        "ref": "If you're really convinced you did nothing wrong, why do you change the details every time we come back to the same topic? Did the truth change, or has your memory just started working according to what suits your interests?",
+        "hyp": "If you're actually convinced that you did nothing, why is it every time we turn back to the same matter by changing details? Did the truth change or just your memory become working according to self-interest?",
+        "semantic_sim": 91.09,
+        "chrf++": 59.16,
+        "neg_ok": true,
+        "latency_ms": 721.6
+      },
+      {
+        "id": 3,
+        "category": "figurative_idiom",
+        "ary": "ماشي اللي ضحك معاك كان فرحان ليك، وماشي اللي سكت عليك كان ضدك، حيث كاين اللي كيبين ليك المحبة غير باش يعرف منين يدخل ليك، وكاين اللي كيبعد عليك حيث ما بغاش يزيد يوجعك.",
+        "ref": "Not everyone who laughed with you was happy for you, and not everyone who stayed quiet about you was against you, because some people show you affection just to figure out how to get close enough to take advantage of you, while others distance themselves because they don't want to hurt you any further.",
+        "hyp": "It's not because someone laughed with you was happy, and it wasn't what I kept quiet about you; because there's someone who shows you the love just to know where it gets in to you, and there're the one who stays away from you because he doesn't want to hurt you.",
+        "semantic_sim": 83.84,
+        "chrf++": 41.69,
+        "neg_ok": true,
+        "latency_ms": 1606.4
+      },
+      {
+        "id": 4,
+        "category": "counterfactual_contrast",
+        "ary": "كنت غادي نصدقك كون ما كنتش عارف شنو وقع من قبل، ولكن المشكل أنني عارف شنو قلتي ليا وشنو قلتي ليهم، وهاد الجوج ما عندهم حتى علاقة ببعضياتهم.",
+        "ref": "I would have believed you if I hadn't known what happened before, but the problem is I know what you told me and what you told them, and those two have nothing to do with each other.",
+        "hyp": "I was going to believe you if I didn't know what happened before, but the problem is that I knew what you told me and what you said to them, and these two have nothing to do with their members.",
+        "semantic_sim": 94.31,
+        "chrf++": 70.29,
+        "neg_ok": true,
+        "latency_ms": 974.1
+      },
+      {
+        "id": 5,
+        "category": "negation_logic",
+        "ary": "ما قلتش ليك ما تثقش فيه، قلت ليك غير ما تعطيهش ثقة أكثر من اللي عطاك، حيث اللي ما كيحافظش على كلمتو مع الناس ما عندك حتى ضمانة أنه غادي يحافظ عليها معاك.",
+        "ref": "I didn't tell you not to trust him—I just told you not to give him more trust than he gave you, because when someone doesn't keep their word with others, you have no guarantee they'll keep it with you.",
+        "hyp": "I didn't tell you not to trust him; I told you just not to give him more trust than he gave you, because someone who doesn't keep their word with people without even a guarantee that they will keep it with you.",
+        "semantic_sim": 97.23,
+        "chrf++": 75.37,
+        "neg_ok": true,
+        "latency_ms": 1231.2
+      },
+      {
+        "id": 6,
+        "category": "emotional_clauses",
+        "ary": "منين كتولي كتشرح للواحد علاش تصرفاتو وجعاتك، وهو كيرجع يشرح ليك علاش ما كانش خاصك تحس بهاد الطريقة، كتفهم بلي المشكل ماشي فالتصرف بوحدو، ولكن حتى فغياب الرغبة باش يفهم الأثر ديالو.",
+        "ref": "When you end up explaining to someone why their actions hurt you, and they turn around and explain why you shouldn't feel that way, you realize the problem isn't just the behavior itself, but also the lack of willingness to understand its impact.",
+        "hyp": "When you start explaining to someone why their actions and hurts, while he repeats and explains why you didn't have to realize that way, you understand that the problem is not just in acting alone, but even in a desire to understand its impact.",
+        "semantic_sim": 87.09,
+        "chrf++": 54.75,
+        "neg_ok": true,
+        "latency_ms": 1271.1
+      },
+      {
+        "id": 7,
+        "category": "manipulation_subtle",
+        "ary": "هو ما كذبش عليا مباشرة، غير خلاّني نفهم واحد الحاجة ما كانتش صحيحة، ومن بعد ملي بان العكس، تصرف بحال إلا أنا اللي فهمت غلط، مع أنه كان عارف مزيان شنو خلاّني نعتقد.",
+        "ref": "He didn't lie to me directly; he just let me believe something that wasn't true, and later when the opposite came out, he acted as if I was the one who misunderstood, even though he knew very well what he led me to believe.",
+        "hyp": "He didn't lie to me directly, just let me understand something that was incorrect, and afterwards the opposite seemed, act like I'm the one who misunderstood a mistake, even though he knew very well what made me think.",
+        "semantic_sim": 94.5,
+        "chrf++": 59.52,
+        "neg_ok": true,
+        "latency_ms": 1040.1
+      },
+      {
+        "id": 8,
+        "category": "counterfactual_nested",
+        "ary": "كون ما كانش عارف بلي أنا عارف الحقيقة، كون ما كانش بدل الطريقة اللي كيهضر بها معايا من نهار سمع بلي الموضوع وصل عندي.",
+        "ref": "If he hadn't known that I knew the truth, he wouldn't have changed the way he spoke to me from the day he heard the matter had reached me.",
+        "hyp": "If he hadn't known I know the truth, he wouldn've not have changed the way he talks to me since the day he heard that the matter reached my place.",
+        "semantic_sim": 97.26,
+        "chrf++": 69.09,
+        "neg_ok": true,
+        "latency_ms": 877.1
+      },
+      {
+        "id": 9,
+        "category": "emotional_forgiveness",
+        "ary": "كاين فرق بين أنك تسامح شي واحد حيث اقتانعتي بالاعتذار ديالو، وبين أنك تسامحو حيث عييت من أنك تبقى كل مرة كتعاود تشرح ليه نفس الوجع، ومرات حتى هوما كيخلطو بين الجوج.",
+        "ref": "There's a difference between forgiving someone because you were convinced by their apology and forgiving them because you're tired of having to explain the same hurt over and over—and sometimes even they confuse the two.",
+        "hyp": "There's a difference between being forgiven by someone because you convinced them with their apology, and you showed that you forgived because you're tired of staying every time you explain the exact same pain, and times even when they mix between the two.",
+        "semantic_sim": 94.31,
+        "chrf++": 57.72,
+        "neg_ok": true,
+        "latency_ms": 1143.4
+      },
+      {
+        "id": 10,
+        "category": "contrast_actions",
+        "ary": "ماشي حيت رجع يهضر معاك يعني ندم، يمكن غير ما لقا حتى واحد آخر يسمعو، ويمكن حتى ندم فعلاً، ولكن هاد المرة خاصك تشوف شنو تبدل فالأفعال ماشي شنو تبدل فالكلام.",
+        "ref": "Just because he started talking to you again doesn't mean he regrets it; maybe he just couldn't find anyone else to listen to him, or maybe he actually does regret it—but this time you need to look at what changed in his actions, not in his words.",
+        "hyp": "Just because he came back talking to you doesn't mean regrets, he couldn't find anyone else to listen, and even be regretted, but this time you need to see what changed in actions rather than what changes in words.",
+        "semantic_sim": 94.45,
+        "chrf++": 54.72,
+        "neg_ok": true,
+        "latency_ms": 1023.5
+      },
+      {
+        "id": 11,
+        "category": "multi_actor_responsibility",
+        "ary": "أنا ما كنتش باغي نعرف شكون قال شنو، كنت باغي غير نعرف علاش كل واحد فيكم كان متأكد أن الآخر هو اللي غادي يتحمل المسؤولية، مع أن القرار كان مشترك من الأول.",
+        "ref": "I didn't want to know who said what; I just wanted to know why each of you was so sure the other would take responsibility, even though it was a joint decision from the start.",
+        "hyp": "I didn't want to know who said what, I just wanted to know why each of you was sure that the other is going to take responsibility, even though the decision was shared from the start.",
+        "semantic_sim": 97.42,
+        "chrf++": 77.42,
+        "neg_ok": true,
+        "latency_ms": 815.8
+      },
+      {
+        "id": 12,
+        "category": "conditional_rhetorical",
+        "ary": "إلى كان السكوت ديالي هو اللي خلاك تفهم بلي موافق، علاش ما سولتينيش قبل ما تدير داكشي؟ ولا كنتي محتاج غير شي تفسير من بعد باش ما تبقاش المسؤولية كاملة عليك؟",
+        "ref": "If my silence is what made you think I agreed, why didn't you ask me before doing that? Or did you just need an excuse afterward so the whole responsibility wouldn't fall on you?",
+        "hyp": "If my silence is what made you understand that I agree, why didn't you ask me before you do that? Or did you just need an explanation after that to keep the whole responsibility on you?",
+        "semantic_sim": 95.62,
+        "chrf++": 69.23,
+        "neg_ok": true,
+        "latency_ms": 570.5
+      },
+      {
+        "id": 13,
+        "category": "logic_perspective",
+        "ary": "اللي وقع ما كانش سوء تفاهم بسيط، حيث كل واحد كان عارف جزء من الحقيقة، ولكن كل واحد اختار الجزء اللي كيخدم الموقف ديالو، حتى ولات الحقيقة كاملة ما عند حتى واحد فيكم.",
+        "ref": "What happened wasn't a simple misunderstanding, because everyone knew part of the truth, yet each person chose only the part that served their own position, until none of you had the full truth left.",
+        "hyp": "Whoever happened wasn't a simple misunderstood, because everyone knew a part of the truth, but each one chose the part that works their position, not even the whole truth has a single one of you.",
+        "semantic_sim": 93.8,
+        "chrf++": 58.16,
+        "neg_ok": true,
+        "latency_ms": 936.0
+      },
+      {
+        "id": 14,
+        "category": "lexical_idiom",
+        "ary": "ماشي أنا اللي تبدلت، غير وليت كنشوف بعض التصرفات اللي كنت كنبررها ليك على أساس أنها أخطاء عابرة، ولكن ملي كيتعاود نفس الشي بزاف ديال المرات، كيولي صعيب تبقى تسميه غير صدفة.",
+        "ref": "I'm not the one who changed; I just started seeing certain behaviors that I used to excuse for you as passing mistakes, but when the same thing repeats so many times, it becomes hard to keep calling it a coincidence.",
+        "hyp": "It's not because I was the one who changed, but only I saw some actions I was justifying to you as if they were interrupted mistakes, but when it repeats a lot of times, it becomes difficult to name them just by chance.",
+        "semantic_sim": 88.32,
+        "chrf++": 40.74,
+        "neg_ok": true,
+        "latency_ms": 1112.8
+      },
+      {
+        "id": 15,
+        "category": "intent_vs_consequence",
+        "ary": "تقدر تكون عندك النية مزيانة، ولكن هادشي ما كيعنيش بالضرورة أن الأثر ديال تصرفاتك كان مزيان، وكونك ما كنتيش قاصد تضرني ما كيمحيش الضرر اللي وقع، ولا كيخليني ملزم نتعامل معاك بحال والو ما وقع.",
+        "ref": "You may have good intentions, but that doesn't necessarily mean the impact of your actions was good; the fact that you didn't mean to hurt me doesn't erase the harm that was done, nor does it obligate me to treat you as if nothing happened.",
+        "hyp": "You can have good intention, but that doesn't mean the effect of your actions was good, and you wouldn't have been hurting me not to insolving the damage that happened, or makes me firm to deal with you like nothing ever happened.",
+        "semantic_sim": 93.81,
+        "chrf++": 44.16,
+        "neg_ok": true,
+        "latency_ms": 1181.9
+      }
+    ]
+  }
+}

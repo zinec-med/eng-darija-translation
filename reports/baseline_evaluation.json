@@ -1,0 +1,226 @@
+{
+  "en_to_ary:abdeljalilELmajjodi/Terjman-Nano-v2.1": {
+    "model_id": "abdeljalilELmajjodi/Terjman-Nano-v2.1",
+    "direction": "en_to_ary",
+    "heldout_test": {
+      "bleu": 25.97,
+      "chrf++": 50.44,
+      "ter": 63.25,
+      "batch_sents_per_sec": 12.9,
+      "single_p50_ms": 577.5,
+      "single_p95_ms": 2337.9,
+      "ct2_size_mb": 79.49,
+      "samples": [
+        [
+          "replace email subject with previous email subject and optimize for open also replace our card with give me card",
+          "بدل عنوان الإيميل بالعنوان السابق وحسنو باش يتفتح أكثر وبدل بطاقتنا ببطاقة Giftme",
+          "بدل الموضوع ديال الإيميل مع موضوع الإيميل اللي فات وحسن لـ فتح حتى هو بدل الكارطة ديالنا بـ كارطة"
+        ],
+        [
+          "The boys cannot be spraying each other with water and playing video games simultaneously. The answer is no.",
+          "الدراري ما يمكنش يكونو كيرشو على بعضياتهم بالما وفنفس الوقت كيلعبو فيديو گيم. الجواب هو لا.",
+          "الدراري ما يمكنش يكونو كيرشّو بعضياتهم بالما وكيلعبو ألعاب الفيديو فدقة وحدة. الجواب هو لا."
+        ],
+        [
+          "Fares Fares",
+          "إريك كروغ",
+          "عوارض عوارض"
+        ],
+        [
+          "who used viruses to determine that dna was the molecule of heredity",
+          "اللي استخدموا الفيروسات لتحديد ما هو الحمض النووي جزيء الوراثة",
+          "شكون اللي استعمل الفيروسات باش يعرف بلي الحمض النووي كان جزيء ديال الهرطقة"
+        ],
+        [
+          "\"Is this secret your own?\"",
+          "\"واش هاد السر ديالك؟\"",
+          "\"واش هاد السر ديالك؟\""
+        ]
+      ]
+    },
+    "flores_plus": {
+      "bleu": 11.1,
+      "chrf++": 40.47,
+      "ter": 78.12,
+      "batch_sents_per_sec": 8.2,
+      "single_p50_ms": 955.9,
+      "single_p95_ms": 1439.0,
+      "ct2_size_mb": 79.49,
+      "samples": [
+        [
+          "Many observed rhythms in physiology and behavior often crucially depend on the presence of endogenous cycles and their production through biological clocks.",
+          "بزاف لاحظو أن الإيقاعات فعلم وظائف الأعضاء والسلوك دائما تيعتامدو على دورات داخلية والإنتاج ديالها عبر الساعة البيولوجية.",
+          "بزاف ديال الإيقاعات الملاحظة في علم الفيزيولوجيا والسلوك غالباً ما كتعتمد بشكل حاسم على وجود الدورات الداخلية والإنتاج ديالها من خلال الساعات البيولوجية."
+        ],
+        [
+          "The D-Day landings and the following battles had freed the north of France, but the south still wasn't free.",
+          "انزالات د-داي العسكرية و المعارك الاحقة حررت شمال فرنسا و لكن ماحرراتش الجنوب.",
+          "الهبوط ديال النهار والمعارك اللي موراها حلوا شمال فرنسا، ولكن الجنوب مازال ما كانش حر."
+        ],
+        [
+          "Just like the moon exerts a pull on the earth, causing tides, so does the Milky Way exert a force on the Sagittarius galaxy.",
+          "بحال كيفما القمر تيأثر على الأرض ويسبب المد والجزر فحتى درب التبانة تيطبق قوة على مجرة القوس.",
+          "بحال القمر اللي كيجر على الأرض، وكيسبب المد والجزر، وداكشي علاش درب التبانة كيدير قوة على مجرة القوس."
+        ],
+        [
+          "During these periods fierce warfare took place between many nobles fighting for the throne.",
+          "تجبدات فهاد الفترات حرب شرسة بين العديد من النبلاء على العرش.",
+          "فهاد الوقت، كانت الحرب مجهدة بين بزاف ديال النبلاء اللي كيقاتلو على العرش."
+        ],
+        [
+          "Gosling and Stone received nominations for Best Actor and Actress respectively.",
+          "جوسلينغ وستون جاتلهم بجوج بيهم الترشيحات ديال أفضل ممثل وممثلة.",
+          "غوسلينغ وستون تلقاو ترشيحات لأفضل ممثل وممثل على التوالي."
+        ]
+      ]
+    },
+    "doda": {
+      "bleu": 8.11,
+      "chrf++": 34.81,
+      "ter": 79.34,
+      "batch_sents_per_sec": 33.0,
+      "single_p50_ms": 280.6,
+      "single_p95_ms": 647.7,
+      "ct2_size_mb": 79.49,
+      "samples": [
+        [
+          "don't tell anyone about this",
+          "ماتڭولش هادشي لحتا واحد",
+          "ماتعاودش لحتى واحد علا هادشي"
+        ],
+        [
+          "I'm a unique child",
+          "أنا طفل مكاينش بحالي",
+          "أنا دري فريد"
+        ],
+        [
+          "she gave me a nice massage earlier!",
+          "دارت ليا ماساڭ زوين ڭبيلا!",
+          "دارت ليا مساج زوين بكري!"
+        ],
+        [
+          "I hate my job but I don't want to leave it",
+          "أنا كانكره لخدما ديالي والاكين مابغيتش نخرج منها",
+          "كانكره خدمتي والاكين مابغيتش نخليها"
+        ],
+        [
+          "Especially since we don't have a tent to shelter us",
+          "خوصوصان حيت ماعندناش خيما اللي غادي تحمينا",
+          "خصوصّا حيت ماعندناش خيما باش نحماينا"
+        ]
+      ]
+    }
+  },
+  "ary_to_en:centino00/darija-to-english": {
+    "model_id": "centino00/darija-to-english",
+    "direction": "ary_to_en",
+    "heldout_test": {
+      "bleu": 9.36,
+      "chrf++": 29.86,
+      "ter": 79.49,
+      "batch_sents_per_sec": 13.5,
+      "single_p50_ms": 554.8,
+      "single_p95_ms": 1868.6,
+      "ct2_size_mb": 80.34,
+      "samples": [
+        [
+          "بدل عنوان الإيميل بالعنوان السابق وحسنو باش يتفتح أكثر وبدل بطاقتنا ببطاقة Giftme",
+          "replace email subject with previous email subject and optimize for open also replace our card with give me card",
+          "He changed the address from the previous address to a more open address and changed our card with a Giftme card"
+        ],
+        [
+          "الدراري ما يمكنش يكونو كيرشو على بعضياتهم بالما وفنفس الوقت كيلعبو فيديو گيم. الجواب هو لا.",
+          "The boys cannot be spraying each other with water and playing video games simultaneously. The answer is no.",
+          "The children can't be worried about their loved ones with the same time they're playing an anim video."
+        ],
+        [
+          "إريك كروغ",
+          "Fares Fares",
+          "Mr. Crowe"
+        ],
+        [
+          "اللي استخدموا الفيروسات لتحديد ما هو الحمض النووي جزيء الوراثة",
+          "who used viruses to determine that dna was the molecule of heredity",
+          "the one who used the arthritis to determine what the progeny was"
+        ],
+        [
+          "\"واش هاد السر ديالك؟\"",
+          "\"Is this secret your own?\"",
+          "what is your secret?"
+        ]
+      ]
+    },
+    "flores_plus": {
+      "bleu": 11.01,
+      "chrf++": 34.26,
+      "ter": 80.38,
+      "batch_sents_per_sec": 8.1,
+      "single_p50_ms": 997.3,
+      "single_p95_ms": 1533.7,
+      "ct2_size_mb": 80.34,
+      "samples": [
+        [
+          "بزاف لاحظو أن الإيقاعات فعلم وظائف الأعضاء والسلوك دائما تيعتامدو على دورات داخلية والإنتاج ديالها عبر الساعة البيولوجية.",
+          "Many observed rhythms in physiology and behavior often crucially depend on the presence of endogenous cycles and their production through biological clocks.",
+          "They also noticed that organic events always depended on in-house courses and the production of their products through the B-hour."
+        ],
+        [
+          "انزالات د-داي العسكرية و المعارك الاحقة حررت شمال فرنسا و لكن ماحرراتش الجنوب.",
+          "The D-Day landings and the following battles had freed the north of France, but the south still wasn't free.",
+          "D.D.'s military downings and the fights have been set in north France but they're not for the south."
+        ],
+        [
+          "بحال كيفما القمر تيأثر على الأرض ويسبب المد والجزر فحتى درب التبانة تيطبق قوة على مجرة القوس.",
+          "Just like the moon exerts a pull on the earth, causing tides, so does the Milky Way exert a force on the Sagittarius galaxy.",
+          "As the moon affects the ground and the ocean leaves even the Milkyway applying force to the crossword."
+        ],
+        [
+          "تجبدات فهاد الفترات حرب شرسة بين العديد من النبلاء على العرش.",
+          "During these periods fierce warfare took place between many nobles fighting for the throne.",
+          "She made the coldest moments of war among many nobles on the march."
+        ],
+        [
+          "جوسلينغ وستون جاتلهم بجوج بيهم الترشيحات ديال أفضل ممثل وممثلة.",
+          "Gosling and Stone received nominations for Best Actor and Actress respectively.",
+          "Goesling and Stone brought together the idealist and actor."
+        ]
+      ]
+    },
+    "doda": {
+      "bleu": 17.66,
+      "chrf++": 33.9,
+      "ter": 75.19,
+      "batch_sents_per_sec": 39.5,
+      "single_p50_ms": 257.5,
+      "single_p95_ms": 649.9,
+      "ct2_size_mb": 80.34,
+      "samples": [
+        [
+          "ماتڭولش هادشي لحتا واحد",
+          "don't tell anyone about this",
+          "no worries at all"
+        ],
+        [
+          "أنا طفل مكاينش بحالي",
+          "I'm a unique child",
+          "I'm a kid who doesn't exist"
+        ],
+        [
+          "دارت ليا ماساڭ زوين ڭبيلا!",
+          "she gave me a nice massage earlier!",
+          "It's been a long time since we've been in the U.S."
+        ],
+        [
+          "أنا كانكره لخدما ديالي والاكين مابغيتش نخرج منها",
+          "I hate my job but I don't want to leave it",
+          "I hate my favourites and the machines don't want to get out of them"
+        ],
+        [
+          "خوصوصان حيت ماعندناش خيما اللي غادي تحمينا",
+          "Especially since we don't have a tent to shelter us",
+          "I don't have a tent to protect us"
+        ]
+      ]
+    }
+  }
+}

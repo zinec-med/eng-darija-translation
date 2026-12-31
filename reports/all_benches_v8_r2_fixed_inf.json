@@ -1,0 +1,167 @@
+{
+  "tag": "v8_r2_fixed_inf",
+  "suites": {
+    "hard_300k_test": {
+      "n": 200,
+      "bleu": 86.26,
+      "chrf++": 90.7,
+      "ter": 9.75,
+      "judge_pct": 96.48,
+      "pass_minor_or_none_pct": 96.5,
+      "avg_ms": 91.5,
+      "samples": [
+        [
+          "كيما كتعرف، مع أول أزمة حقيقية، ما قدرنا نعرفو لا فين مشا لا واش باغي يرجع أصلا، وحتى الخدمة ديال السيمانة الجاية تعقلات بسببهم.",
+          "As you already know, at the first real crisis, we couldn't figure out where he went or whether he even plans to come back, and even next week's work got derailed because of them.",
+          "As you already know, at the first real crisis, we couldn't figure out where he went or whether he even plans to come back, and even next week's work got derailed because of them."
+        ],
+        [
+          "واللي كيعصب أكثر هو أن ف الرباط، الماء ديال العين بارد، ولكن العائلة خايفة من العين ديال بنادم، وإيلا بقينا هكا ما غاديش نوصلو ل حتى شي نتيجة.",
+          "And what's even more frustrating is that in Rabat, the spring water is ice-cold, yet the family's worried about people giving them the evil eye, and if we keep going like this, we won't get anywhere.",
+          "And what's even more frustrating is that in Rabat, the spring water is ice-cold, yet the family worried about people, and if we keep going like this, we won't get anywhere."
+        ],
+        [
+          "صراحة، ف نص الليل، مخبلين ليا الوريقات ديال التمارة كاملين وسط البزطام الصغير، المشكل ماشي ف الفلوس قد ما هو ف الاحترام.",
+          "Honestly, in the middle of the night, all my work stubs from busting my tail got jammed into a tangled mess inside my little wallet, it's not even about the money as much as it is about basic respect.",
+          "Honestly, in the middle of the night, all my work stubs from busting my tail got jammed into a tangled mess inside my little wallet, it's not even about the money as much as it is about basic respect."
+        ]
+      ]
+    },
+    "drive_2m_test": {
+      "n": 200,
+      "bleu": 90.08,
+      "chrf++": 93.56,
+      "ter": 6.77,
+      "judge_pct": 96.9,
+      "pass_minor_or_none_pct": 99.0,
+      "avg_ms": 47.0,
+      "samples": [
+        [
+          "أختي، فين حطيتي السوارت ديال الدار؟ حيت ما بغيتش نضيع الفرصة، سول حتى صحابك.",
+          "Hey sis, where did you put the house keys? Because I don't want to miss the chance, Ask your friends too.",
+          "Hey sis, where did you put the house keys? Because I don't want to miss the chance, Ask your friends too."
+        ],
+        [
+          "غير بيناتنا، شحال كيدير الكرا فهاد الحي؟ حيت المدير سولني عليها، غير قول ليا آه ولا لا.",
+          "Just between us, how much is rent in this neighborhood? Because the boss asked me about it, Just tell me yes or no.",
+          "Just between us, how much is rent in this neighborhood? Because the boss asked me about it, just tell me yes or no."
+        ],
+        [
+          "ألالة، علاش ما جيتيش للحفلة؟ باش نرتبو الأمور مزيان، الله يرحم الوالدين.",
+          "Ma'am, why didn't you come to the party? So we can organize things properly, Appreciate it so much.",
+          "Ma'am, why didn't you come to the party? So we can organize things properly, Appreciate it."
+        ]
+      ]
+    },
+    "long_stress_20": {
+      "n": 20,
+      "bleu": 22.09,
+      "chrf++": 45.97,
+      "ter": 60.42,
+      "judge_pct": 47.8,
+      "pass_minor_or_none_pct": 0.0,
+      "avg_ms": 160.2,
+      "samples": [
+        [
+          "ماشي حيت سكتّ ملي سمعتك كتقول قدّامهم بلي كلشي كان متّافق عليه، راه حتى أنا كنت عارف شكون بدّل كلامو فآخر لحظة، ولكن فضّلت نعطيك فرصة تشرح راسك قبل ما نحكم عليك، حيث اللي كيبني الثقة عام كامل يقدر يضيّعها بكلمة وحدة، وماشي كل اعتذار كيرجّع الأمور كيفما كانت، خصوصاً إلا كان الضرر وقع منين ما بقا حتى شي حد قادر يصلّح اللي تكسّر.",
+          "Just because I stayed quiet when I heard you telling them that everything had been agreed upon doesn't mean I didn't know who went back on their word at the last moment, but I chose to give you a chance to explain yourself before judging you, because someone who spends a whole year building trust can lose it with a single word, and not every apology puts things back the way they were, especially if the damage happens when no one is left who can fix what was broken.",
+          "Just because I heard you hear you to say in front of them that it was agreed on, it's even though I knew who changed his words at the end of the very last second, but I honestly gave you an opportunity to explain yourself before judge, where trust can be completely blew up with one word, and not every excuses as it sounds like it, especially if the damage is nothing happened, especially when the damage would have happened."
+        ],
+        [
+          "ماشي حيت ما جاوبتكش ديك الساعة يعني ما بقيتش مهتم بالمشروع، راه كنت فاجتماع طويل مع الكليان وما قدرتش نهز التيليفون، ولكن فاش ساليت قريت الميساج ديالك كامل، حيث ما بغيتش نعطيك جواب زربان قبل ما نتأكد من الأرقام، وخصوصاً فهاد المرحلة اللي ما بقا فيها حتى شي حد يقبل الأخطاء البسيطة.",
+          "Just because I didn't reply to you right then doesn't mean I'm no longer interested in the project; I was in a long meeting with the client and couldn't pick up the phone, but once I finished I read your entire message, because I didn't want to give you a rushed answer before double-checking the numbers, especially at this stage when no one is willing to accept simple mistakes anymore.",
+          "Just because I didn't reply to you that time doesn't mean I don't care of the project, I was in a long meeting with the client and couldn''t make your entire text, but when I finished your text, where I would like to provide a blue answer before I can see you, and especially at this stage there is nobody left."
+        ],
+        [
+          "ملي وصلنا للقاعة متأخرين بنص ساعة، لقينا الباب مسدود وما بقا حتى شي حد فالداخل، وحتى الحارس اللي سولناه قال لينا باللي الاجتماع تسالا بكري حيث المدير اضطر يسافر على غفلة.",
+          "When we arrived at the hall half an hour late, we found the door locked and no one was left inside, and even the guard we asked told us that the meeting had ended early because the manager had to travel unexpectedly.",
+          "When we got to the halls in half-hours, we found the door closed and there's nobody left inside, and even the guard asked us that we asked us to explain the meeting was expired as soon as the boss was obliged to travel a party."
+        ]
+      ]
+    },
+    "custom_hard_30": {
+      "n": 30,
+      "bleu": 27.47,
+      "chrf++": 49.85,
+      "ter": 52.03,
+      "judge_pct": 52.27,
+      "pass_minor_or_none_pct": 6.7,
+      "avg_ms": 47.0,
+      "samples": [
+        [
+          "ماشي حيت سكتت ليك يعني خايف منك، غير ما بغيتش ندير الصداع قدام الناس.",
+          "Just because I stayed quiet doesn't mean I'm afraid of you; I just didn't want to cause a scene in front of people.",
+          "Just because I stayed for you doesn't mean I'm afraid of you, except I don't want to make noise in front of everybody."
+        ],
+        [
+          "مول الحانوت عطاه الكريدي بالنية ولكن فالأخير غبر وما بقاش كيبان فالحومة.",
+          "The corner-store owner gave him credit on good faith, but in the end he disappeared and stopped showing up in the neighborhood.",
+          "The corner store gave him credit on good, but at the end it's gone and doesn't look like in the neighborhood."
+        ],
+        [
+          "تكونيكطا معايا ف Zoom مع العشرة باش نفاليديو الكود قبل ما نصيفطو ال API للكليان.",
+          "Hop on Zoom with me at ten so we can validate the code before sending the API to the client.",
+          "Beaking with Zooom at 10 so I can send a code before I send an AII for the client."
+        ]
+      ]
+    },
+    "diag_12_frozen": {
+      "n": 12,
+      "bleu": 34.83,
+      "chrf++": 53.93,
+      "ter": 46.32,
+      "judge_pct": 55.33,
+      "pass_minor_or_none_pct": 16.7,
+      "avg_ms": 91.4,
+      "samples": [
+        [
+          "إلى ما لقيتيش الطوبيس اللي كيدوز من حدا الحومة، سول شي واحد واش كاين شي طريق آخر يوصلك للمطار بلا ما تبدل بزاف ديال المواصلات.",
+          "If you can't find the bus that passes near the neighbourhood, ask someone if there's another route that can get you to the airport without changing transportation too many times.",
+          "If you can't find the bus that passes near the neighborhood, asked someone else to get you another way at the airport without a change."
+        ],
+        [
+          "قال ليا صاحبي باللي كان باغي يجي عندنا البارح ولكن الخدمة شداتو وما قدرش يخرج.",
+          "My friend told me that he wanted to come over yesterday, but work kept him busy and he couldn't leave.",
+          "My friend asked me that he wanted to come to us yesterday, but the work caught him and couldn't go out."
+        ],
+        [
+          "عطيتها الكتاب اللي سلفتيني وقلت ليها ترجعو ليك ملي تسالي منو.",
+          "I gave her the book you lent me and told her to give it back to you when she finishes reading it.",
+          "I gave her the book you lent me and told her to get back to you once you're done."
+        ]
+      ]
+    },
+    "ling_200_nat": {
+      "n": 200,
+      "bleu": 31.91,
+      "chrf++": 48.3,
+      "ter": 58.55,
+      "judge_pct": 49.32,
+      "pass_minor_or_none_pct": 21.5,
+      "avg_ms": 80.7,
+      "samples": [
+        [
+          "المجتمع الراقي ديال فيريير بدا كيتعصب حيت الانتقادات ديالهم ما كانتش كأثر في ميسيو دو رينال.",
+          "The high society of Verrieres began to grow indignant that its anathemas were making so little impression upon M. de Renal.",
+          "Their high society of Verriere began to get frustrating because M. de Renal didn't affect any effect on M. De Renal."
+        ],
+        [
+          "«شنو خاصنا نديرو؟» قال للكونت، وهو ما عارفش راسو شنو كيدير، غير حيت ولف يشاورو فكلشي.",
+          "- Que faut-il faire ? dit-il au comte, sans trop savoir ce qu'il faisait lui-même et entraîné par l'habitude de le consulter sur tout.",
+          "'What should we do?' he said to the count, when he don't know what they are doing, just because they showed up and saw him everything."
+        ],
+        [
+          "كروا دي سيد تورز كاينة فالعمارة رقم 9، عمارة أومليل، شارع الحسن التاني فأكادير. يمكن ليك تتصل بيهم على الرقم 0528825225 باش تاخد المزيد من التوجيهات.",
+          "CROIX DU SUD TOURS is located at N° 9, Imm Oumlil, Av. Hassan II in Agadir. You can call them at 0528 825225 for further directions.",
+          "Croa de Sidi TOURS is located at ATM, Imm Amill, Bd Hassan II in Agadir. You can call them at 0528 825225 for further directions."
+        ]
+      ]
+    }
+  },
+  "mean_judge_pct": 66.35,
+  "user_6clause_test": {
+    "translation": "Just because I heard you hear you to say in front of them that it was agreed on, it's even though I knew who changed his words at the end of the very last second, but I honestly gave you an opportunity to explain yourself before judge, where trust can be completely blew up with one word, and not every excuses as it sounds like it, especially if the damage is nothing happened, especially when the damage would have happened.",
+    "latency_ms": 1629.15,
+    "judge_total": 8
+  }
+}

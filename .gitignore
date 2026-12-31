@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+models/baselines/
+models/pruned/
+models/trained/
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,78 @@
+{
+  "ary_to_en": {
+    "n": 300,
+    "avg_fidelity_1_5": 2.77,
+    "avg_pragmatics_1_5": 2.77,
+    "avg_fluency_1_5": 2.88,
+    "tag_compliance_pct": 100.0,
+    "msa_leakage_pct": 0.0,
+    "idiom_error_rate_pct": 0.0,
+    "code_switch_error_rate_pct": 42.86,
+    "corpus_chrf++": 48.36,
+    "samples": [
+      {
+        "src": "كاميلا",
+        "ref": "Camila",
+        "hyp": "Camila"
+      },
+      {
+        "src": "«واش هادشي ممكن، لالة بيتي؟» قالت السيدة الكبيرة.",
+        "ref": "'And is this possible, Mrs. Betty?' says the old lady.",
+        "hyp": "\"Is that possible, Madame Petty?' said the big lady."
+      },
+      {
+        "src": "مع كانو عندنا التدريبات ديال الفتيان",
+        "ref": "Because we had the training sessions for the young men.",
+        "hyp": "When we have the training of the guys"
+      },
+      {
+        "src": "هاد الصباح، الريفيي صونا بكري وعرفت بلي خاصني نوجد راسي للميتينگ ديال زوم، ولكن ما قدرتش نتغلب على الإحساس بالعيا الكبير.",
+        "ref": "This morning, my alarm went off early and I knew I had to get ready for my Zoom meeting, but I couldn't help feeling very sluggish.",
+        "hyp": "This morning, Riaded us early and I realized that I need to prepare myself for a Zoom, but I could not overcome the feeling of great pleasure."
+      },
+      {
+        "src": "اللي قدموا العمالة لبناء السكك الحديدية في كندا",
+        "ref": "who provided the labour to build the railroads in canada",
+        "hyp": "who presented the workers to build rails in canada"
+      }
+    ]
+  },
+  "en_to_ary": {
+    "n": 300,
+    "avg_fidelity_1_5": 2.56,
+    "avg_pragmatics_1_5": 2.56,
+    "avg_fluency_1_5": 2.68,
+    "tag_compliance_pct": 100.0,
+    "msa_leakage_pct": 0.0,
+    "idiom_error_rate_pct": 0.0,
+    "code_switch_error_rate_pct": 71.43,
+    "corpus_chrf++": 41.67,
+    "samples": [
+      {
+        "src": "Camila",
+        "ref": "كاميلا",
+        "hyp": "كاميلا"
+      },
+      {
+        "src": "'And is this possible, Mrs. Betty?' says the old lady.",
+        "ref": "«واش هادشي ممكن، لالة بيتي؟» قالت السيدة الكبيرة.",
+        "hyp": "\"وهادشي ممكن، مدام بيتتي؟\" قالت السيدة الكبيرة."
+      },
+      {
+        "src": "Because we had the training sessions for the young men.",
+        "ref": "مع كانو عندنا التدريبات ديال الفتيان",
+        "hyp": "حيت كان عندنا الجلسة ديال الشباب."
+      },
+      {
+        "src": "This morning, my alarm went off early and I knew I had to get ready for my Zoom meeting, but I couldn't help feeling very sluggish.",
+        "ref": "هاد الصباح، الريفيي صونا بكري وعرفت بلي خاصني نوجد راسي للميتينگ ديال زوم، ولكن ما قدرتش نتغلب على الإحساس بالعيا الكبير.",
+        "hyp": "هاد الصباح، الضو ديالي مشا بكري وعرفت بلي خاصني نوجد الاجتماع ديالي، ولكن ما قدرتش نعاونني بزاف."
+      },
+      {
+        "src": "who provided the labour to build the railroads in canada",
+        "ref": "اللي قدموا العمالة لبناء السكك الحديدية في كندا",
+        "hyp": "شكون اللي عطاو المعامل باش يبني السكاود في كندا؟"
+      }
+    ]
+  }
+}

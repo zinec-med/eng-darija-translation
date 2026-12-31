@@ -1,0 +1,258 @@
+{
+  "tag": "phase1_clean_decode_b2",
+  "models_dir": "models/release",
+  "beam_size": 2,
+  "size_mb": {
+    "ary_to_en": 37.41,
+    "en_to_ary": 29.26,
+    "total": 66.67
+  },
+  "tier2_contrastive_probes": {
+    "n": 36,
+    "pass_count": 18,
+    "pass_rate_pct": 50.0,
+    "by_bucket": {
+      "negation_mood": {
+        "pass": 7,
+        "total": 8,
+        "pct": 87.5
+      },
+      "false_friends_msa": {
+        "pass": 2,
+        "total": 8,
+        "pct": 25.0
+      },
+      "pronoun_voice_causative": {
+        "pass": 0,
+        "total": 6,
+        "pct": 0.0
+      },
+      "lexical_precision": {
+        "pass": 3,
+        "total": 6,
+        "pct": 50.0
+      },
+      "en_to_ary_naturalness": {
+        "pass": 6,
+        "total": 8,
+        "pct": 75.0
+      }
+    }
+  },
+  "hidden_holdout_aggregate": {
+    "n": 125,
+    "ary_to_en": {
+      "composite": 79.81,
+      "semantic_sim": 88.03,
+      "chrf++": 55.85,
+      "bleu": 34.04,
+      "ter": 48.71,
+      "neg_parity_pct": 97.6,
+      "tier1_splices": 0,
+      "tier1_nonwords": 11,
+      "tier1_script_fail": 0,
+      "tier1_len_fail": 0,
+      "tier2_past_to_imp_fail": 0,
+      "p50_ms": 518.6,
+      "p95_ms": 643.1
+    },
+    "en_to_ary": {
+      "composite": 56.04,
+      "chrf++": 37.2,
+      "bleu": 10.42,
+      "ter": 70.42,
+      "msa_drift_pct": 0.0,
+      "tier1_len_fail": 0,
+      "p50_ms": 291.7,
+      "p95_ms": 451.3
+    },
+    "bidirectional_score": 71.49
+  },
+  "hypothesis": "Phase 1 zero-glitch decoding baseline (rep=1.0, ngr=5, lp=1.05, cov=0.0) on v13_targeted ary->en + v7 en->ary",
+  "decision": "BASELINE_LOCKED",
+  "probe_failures": [
+    {
+      "id": "p03",
+      "bucket": "negation_mood",
+      "direction": "ary_to_en",
+      "src": "ما تبدل والو فالبرنامج من نهار هضرنا السيمانة اللي فاتت.",
+      "out": "Don't change anything on the program the day we spoke last week.",
+      "reasons": [
+        "missing_any:['nothing changed', \"didn't change\", 'did not change', \"hasn't changed\", 'no change']",
+        "forbidden:^\\s*don't change"
+      ]
+    },
+    {
+      "id": "p10",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "ما كنتش قاصد نجرحك بكلامي، غير هضرت بلا ما نفكر.",
+      "out": "I wasn't planning to hurt you with my words; I just spoke without thinking.",
+      "reasons": [
+        "missing_any:['mean to', 'intend', 'meant to', 'purpose']"
+      ]
+    },
+    {
+      "id": "p11",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "هاد القضية محسومة من شحال هادي وما بقاش فيها النقاش.",
+      "out": "This issue is felt a long time ago and there is no discussion left.",
+      "reasons": [
+        "missing_any:['settled', 'decided', 'resolved', 'closed', 'done deal', 'final']"
+      ]
+    },
+    {
+      "id": "p12",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "هو نكر بلي شاف الرسالة، واخا كان فاتحها قدامي.",
+      "out": "He warned that he saw the message, even though he lighted it in front of me.",
+      "reasons": [
+        "missing_any:['denied', 'deny', 'denies']"
+      ]
+    },
+    {
+      "id": "p13",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "ما بغيتش نرجع هاد الاختلاف بيناتنا فرجة قدام الجيران.",
+      "out": "I didn't want to return this difference between us in front of the neighbors.",
+      "reasons": [
+        "missing_any:['spectacle', 'show', 'scene', 'entertainment', 'drama']"
+      ]
+    },
+    {
+      "id": "p14",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "الأثر ديال الكلام القاصح كيبقى فالقلب واخا تعتذر من بعد.",
+      "out": "The trace of harsh talk stays in the heart even if you apologize later.",
+      "reasons": [
+        "missing_any:['impact', 'effect', 'mark', 'toll', 'consequence']",
+        "forbidden:trace"
+      ]
+    },
+    {
+      "id": "p16",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "الاختلاف فالرأي حاجة عادية، ولكن قلة الاحترام ماشي مقبولة.",
+      "out": "The disagression in what's normal, but lack of respect is not acceptable.",
+      "reasons": [
+        "missing_any:['disagreement', 'difference', 'differing']"
+      ]
+    },
+    {
+      "id": "p17",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "إلى ما عندك حتى علاقة بالمشكل، علاش كتدافع على شي حوايج ما سولاك عليها حتى واحد؟",
+      "out": "If you have no relationship with the problem, why do you defend some things you're not asking for anyone?",
+      "reasons": [
+        "missing_any:['nobody asked you', 'no one asked you', 'nobody ever asked you', \"wasn't asked\"]"
+      ]
+    },
+    {
+      "id": "p18",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "ماشي حيث قدرتي تسكتني فداك النقاش يعني نتا اللي عندك الحق.",
+      "out": "It's not because you could keep quiet about that argument doesn't mean you're the one who has the right.",
+      "reasons": [
+        "missing_any:['silence me', 'shut me up', 'quiet me', 'make me stop talking', 'made me quiet']"
+      ]
+    },
+    {
+      "id": "p19",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "هي ما رفضاتش المشروع، رفضات غير الطريقة اللي تقدّم بها قدام الفريق.",
+      "out": "She didn't reject the project; she only rejected the way she presented in front of the team.",
+      "reasons": [
+        "forbidden:she presented"
+      ]
+    },
+    {
+      "id": "p20",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "ما تقدرش تبقى تعتمد على وعود قديمة ما بقا عندها حتى قيمة.",
+      "out": "You can't keep counting on old promises that have no value left.",
+      "reasons": [
+        "missing_any:['rely on', 'depend on', 'count on']"
+      ]
+    },
+    {
+      "id": "p21",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "هي قالت ليه بلي ما غاديش تجي، وهو قال ليهم بلي هي وافقات.",
+      "out": "She told him that she won't come, and he told them that she agreed.",
+      "reasons": [
+        "forbidden:he told him"
+      ]
+    },
+    {
+      "id": "p22",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "كلما قلت ليك علاش تضايقت، كتبدل الموضوع بحال والو ما وقع.",
+      "out": "Every time I told you why you got upset, you change the topic like nothing happened.",
+      "reasons": [
+        "missing_any:['why i got upset', 'why i was upset', 'why i felt upset', \"why i'm upset\"]",
+        "forbidden:why you got upset"
+      ]
+    },
+    {
+      "id": "p23",
+      "bucket": "lexical_precision",
+      "direction": "ary_to_en",
+      "src": "السكوت ماشي دليل على الاقتناع، مرات كيكون غير تعب من التكرار.",
+      "out": "Silence isn't proof of invention, sometimes it's just getting tired of recklessness.",
+      "reasons": [
+        "missing_any:['conviction', 'being convinced', 'persuasion', 'agreement']"
+      ]
+    },
+    {
+      "id": "p26",
+      "bucket": "lexical_precision",
+      "direction": "ary_to_en",
+      "src": "مرات التأخير ما كيكونش من الظروف، غير الواحد ما كيبغيش يلتزم.",
+      "out": "Times of delay aren't one of the circumstances; only one doesn't want to commit.",
+      "reasons": [
+        "missing_any:['sometimes']"
+      ]
+    },
+    {
+      "id": "p27",
+      "bucket": "lexical_precision",
+      "direction": "ary_to_en",
+      "src": "فهمات من هاد الشي أكثر من اللي قال ليها هو بصراحة.",
+      "out": "She understood this more than what he told her is honestly.",
+      "reasons": [
+        "missing_any:['read more into', 'read into', 'took more from', 'understood more', 'inferred more']"
+      ]
+    },
+    {
+      "id": "p29",
+      "bucket": "en_to_ary_naturalness",
+      "direction": "en_to_ary",
+      "src": "I didn't ask you to solve my problem; I just asked you to listen.",
+      "out": "ما طلبتيش تحل المشكل ديالي؛ غير سولك تسمعك.",
+      "reasons": [
+        "missing_any:['ما طلبتش', 'ماطلبتش', 'طلبت منك']"
+      ]
+    },
+    {
+      "id": "p31",
+      "bucket": "en_to_ary_naturalness",
+      "direction": "en_to_ary",
+      "src": "She didn't need to wait for him in the rain all evening.",
+      "out": "ما خصاتش تسناو فالشتا طول العشية",
+      "reasons": [
+        "missing_any:['ما كانش', 'خاصها', 'خصها', 'تتسنا', 'تستنا']"
+      ]
+    }
+  ]
+}

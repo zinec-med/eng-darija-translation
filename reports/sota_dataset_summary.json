@@ -1,0 +1,20 @@
+{
+  "train_sft_examples": 195824,
+  "val_sft_examples": 4000,
+  "golden_test_examples": 2000,
+  "train_dpo_pairs": 13351,
+  "v5_cpu_student_pairs": 40412,
+  "sft_breakdown": {
+    "src_arabic": 45030,
+    "tgt_darija_arabic": 74924,
+    "tgt_darija_arabizi": 24988,
+    "src_latin_no_digits": 24916,
+    "multi_turn_ctx": 24977,
+    "src_arabizi_digits": 29966
+  },
+  "filter_stats": {
+    "dropped_noise_nat": 14497,
+    "dropped_frozen": 57,
+    "dropped_noise_t5": 50
+  }
+}

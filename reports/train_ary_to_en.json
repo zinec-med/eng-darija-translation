@@ -1,0 +1,65 @@
+{
+  "direction": "ary_to_en",
+  "samples_seen": 5041,
+  "global_steps": 73,
+  "elapsed_minutes": 8.31,
+  "history": [
+    {
+      "step": 0,
+      "val_loss": 2.4897,
+      "val_bleu": 43.18,
+      "val_chrf++": 57.2,
+      "samples": [
+        [
+          "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
+          "At the least sign of treason, however, I'll twist your neck for you.\"",
+          "\"But only a sign of betrayal, we will twist your neck.\""
+        ],
+        [
+          "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
+          "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
+          "and the false information that came in the films and the horror was written to him in his heart doesn't shine with us in the time machine today."
+        ],
+        [
+          "\"وفين هو اللحم محمر؟\"",
+          "Where's the roast?\"",
+          "\"Wh is the meat red.\""
+        ],
+        [
+          "كيصرع الأغنية المفضلة ديالي",
+          "He/It is overwhelming my favorite song.",
+          "He is hurrying my favorite song."
+        ]
+      ]
+    },
+    {
+      "step": 73,
+      "final": true,
+      "val_loss": 2.4495,
+      "val_bleu": 44.07,
+      "val_chrf++": 57.77,
+      "samples": [
+        [
+          "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
+          "At the least sign of treason, however, I'll twist your neck for you.\"",
+          "\"But only a sign of betrayal is clear, I will twist your neck.\""
+        ],
+        [
+          "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
+          "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
+          "And the false information that came in the films and the horror was written to his heart is bad for us in the time machine today. The scenes will be ugly."
+        ],
+        [
+          "\"وفين هو اللحم محمر؟\"",
+          "Where's the roast?\"",
+          "\"Wh is the meat red?\""
+        ],
+        [
+          "كيصرع الأغنية المفضلة ديالي",
+          "He/It is overwhelming my favorite song.",
+          "He is thrilling my favorite song."
+        ]
+      ]
+    }
+  ]
+}

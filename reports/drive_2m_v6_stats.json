@@ -1,0 +1,26 @@
+{
+  "drive_2m_raw_rows": 2000000,
+  "categories": {
+    "greetings_social": 4,
+    "swears_profanity": 200006,
+    "street_slang": 200003,
+    "food_cafe_market": 250002,
+    "idioms_proverbs": 199985,
+    "daily_life_home": 250000,
+    "work_tech_finance": 250000,
+    "travel_transport": 200000,
+    "emotions_health": 250000,
+    "questions_commands": 200000
+  },
+  "registers": {
+    "casual": 1150009,
+    "slang": 200004,
+    "vulgar": 200006,
+    "formal": 449981
+  },
+  "distinct_skeletons": 315,
+  "drive_2m_heldout_test": 1000,
+  "v6_total_train_rows": 26895,
+  "v6_drive_2m_diverse_rows": 6895,
+  "v6_v5_replay_rows": 20000
+}
