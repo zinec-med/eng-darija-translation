@@ -1,0 +1,106 @@
+{
+  "tag": "v16_6e6d_20k_s3",
+  "models_dir": "/tmp/v16_6e6d_s3_ct2",
+  "beam_size": 2,
+  "size_mb": {
+    "ary_to_en": 54.86,
+    "en_to_ary": 29.26,
+    "total": 84.12
+  },
+  "tier2_contrastive_probes": {
+    "n": 36,
+    "pass_count": 33,
+    "pass_rate_pct": 91.67,
+    "by_bucket": {
+      "negation_mood": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "false_friends_msa": {
+        "pass": 7,
+        "total": 8,
+        "pct": 87.5
+      },
+      "pronoun_voice_causative": {
+        "pass": 5,
+        "total": 6,
+        "pct": 83.3
+      },
+      "lexical_precision": {
+        "pass": 5,
+        "total": 6,
+        "pct": 83.3
+      },
+      "en_to_ary_naturalness": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      }
+    }
+  },
+  "hidden_holdout_aggregate": {
+    "n": 125,
+    "ary_to_en": {
+      "composite": 80.45,
+      "semantic_sim": 88.92,
+      "chrf++": 57.55,
+      "bleu": 36.31,
+      "ter": 47.59,
+      "neg_parity_pct": 95.2,
+      "tier1_splices": 0,
+      "tier1_nonwords": 8,
+      "tier1_script_fail": 0,
+      "tier1_len_fail": 0,
+      "tier2_past_to_imp_fail": 0,
+      "p50_ms": 645.4,
+      "p95_ms": 799.5
+    },
+    "en_to_ary": {
+      "composite": 58.6,
+      "chrf++": 40.86,
+      "bleu": 13.39,
+      "ter": 68.85,
+      "msa_drift_pct": 0.0,
+      "tier1_len_fail": 0,
+      "p50_ms": 258.7,
+      "p95_ms": 386.3
+    },
+    "bidirectional_score": 72.8
+  },
+  "hypothesis": "Stage 3 cosine-annealed 6E/6D+20k training (lr=4.5e-5 -> 0, val_chrF++=58.23)",
+  "decision": "CANDIDATE",
+  "probe_failures": [
+    {
+      "id": "p13",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "ما بغيتش نرجع هاد الاختلاف بيناتنا فرجة قدام الجيران.",
+      "out": "I didn't want to restore this difference between us in front of the neighbors.",
+      "reasons": [
+        "missing_any:['spectacle', 'show', 'scene', 'entertainment', 'drama']"
+      ]
+    },
+    {
+      "id": "p17",
+      "bucket": "pronoun_voice_causative",
+      "direction": "ary_to_en",
+      "src": "إلى ما عندك حتى علاقة بالمشكل، علاش كتدافع على شي حوايج ما سولاك عليها حتى واحد؟",
+      "out": "If you have nothing to do with the problem, why are you defending things you didn't ask anyone about?",
+      "reasons": [
+        "missing_any:['nobody asked you', 'no one asked you', 'nobody ever asked you', \"wasn't asked\"]",
+        "forbidden:you didn't ask anyone"
+      ]
+    },
+    {
+      "id": "p26",
+      "bucket": "lexical_precision",
+      "direction": "ary_to_en",
+      "src": "مرات التأخير ما كيكونش من الظروف، غير الواحد ما كيبغيش يلتزم.",
+      "out": "Delay times aren't one of the circumstances; only a person doesn't want to stick around.",
+      "reasons": [
+        "missing_any:['sometimes']"
+      ]
+    }
+  ]
+}

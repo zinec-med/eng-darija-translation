@@ -1,0 +1,85 @@
+{
+  "tag": "v18_6e6d_20k",
+  "models_dir": "/tmp/v18_6e6d_ct2",
+  "beam_size": 2,
+  "size_mb": {
+    "ary_to_en": 54.86,
+    "en_to_ary": 29.26,
+    "total": 84.12
+  },
+  "tier2_contrastive_probes": {
+    "n": 36,
+    "pass_count": 35,
+    "pass_rate_pct": 97.22,
+    "by_bucket": {
+      "negation_mood": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "false_friends_msa": {
+        "pass": 7,
+        "total": 8,
+        "pct": 87.5
+      },
+      "pronoun_voice_causative": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "lexical_precision": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "en_to_ary_naturalness": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      }
+    }
+  },
+  "hidden_holdout_aggregate": {
+    "n": 125,
+    "ary_to_en": {
+      "composite": 80.35,
+      "semantic_sim": 89.06,
+      "chrf++": 57.37,
+      "bleu": 36.1,
+      "ter": 47.59,
+      "neg_parity_pct": 94.4,
+      "tier1_splices": 1,
+      "tier1_nonwords": 6,
+      "tier1_script_fail": 0,
+      "tier1_len_fail": 0,
+      "tier2_past_to_imp_fail": 0,
+      "p50_ms": 685.9,
+      "p95_ms": 887.0
+    },
+    "en_to_ary": {
+      "composite": 58.6,
+      "chrf++": 40.86,
+      "bleu": 13.39,
+      "ter": 68.85,
+      "msa_drift_pct": 0.0,
+      "tier1_len_fail": 0,
+      "p50_ms": 249.9,
+      "p95_ms": 334.8
+    },
+    "bidirectional_score": 72.74
+  },
+  "hypothesis": "V18 6E/6D+20k real-world Moroccan domain expansion (494 firewall-clean rent/inheritance/medical/travel/slang/French-loan pairs, val_chrF++=58.56)",
+  "decision": "CANDIDATE",
+  "probe_failures": [
+    {
+      "id": "p13",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "ما بغيتش نرجع هاد الاختلاف بيناتنا فرجة قدام الجيران.",
+      "out": "I didn't want to return this disagreement between us in front of the neighbors.",
+      "reasons": [
+        "missing_any:['spectacle', 'show', 'scene', 'entertainment', 'drama']"
+      ]
+    }
+  ]
+}

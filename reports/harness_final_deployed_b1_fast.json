@@ -1,0 +1,74 @@
+{
+  "tag": "final_deployed_b1_fast",
+  "models_dir": "models/release",
+  "beam_size": 1,
+  "size_mb": {
+    "ary_to_en": 54.86,
+    "en_to_ary": 29.26,
+    "total": 84.12
+  },
+  "tier2_contrastive_probes": {
+    "n": 36,
+    "pass_count": 36,
+    "pass_rate_pct": 100.0,
+    "by_bucket": {
+      "negation_mood": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "false_friends_msa": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "pronoun_voice_causative": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "lexical_precision": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "en_to_ary_naturalness": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      }
+    }
+  },
+  "hidden_holdout_aggregate": {
+    "n": 125,
+    "ary_to_en": {
+      "composite": 80.24,
+      "semantic_sim": 88.72,
+      "chrf++": 57.21,
+      "bleu": 36.28,
+      "ter": 48.14,
+      "neg_parity_pct": 95.2,
+      "tier1_splices": 0,
+      "tier1_nonwords": 10,
+      "tier1_script_fail": 0,
+      "tier1_len_fail": 0,
+      "tier2_past_to_imp_fail": 0,
+      "p50_ms": 382.8,
+      "p95_ms": 466.1
+    },
+    "en_to_ary": {
+      "composite": 58.78,
+      "chrf++": 41.11,
+      "bleu": 13.39,
+      "ter": 68.28,
+      "msa_drift_pct": 0.0,
+      "tier1_len_fail": 0,
+      "p50_ms": 136.3,
+      "p95_ms": 166.1
+    },
+    "bidirectional_score": 72.73
+  },
+  "hypothesis": "Final deployed bundle (ary->en v17_6e6d 54.86 MB + en->ary v18 29.26 MB) in ultra-fast beam=1 CPU mode",
+  "decision": "DEPLOYED_FAST_CHECK",
+  "probe_failures": []
+}

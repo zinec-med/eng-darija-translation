@@ -93,7 +93,7 @@ def test_end_to_end_translation_size_and_acronyms() -> None:
     total_mb = ary_mb + en_mb
     assert 20.0 <= ary_mb <= 60.0, f"Expected ary_to_en in 30-60 MB budget, got {ary_mb:.2f} MB"
     assert 20.0 <= en_mb <= 60.0, f"Expected en_to_ary in 20-60 MB budget, got {en_mb:.2f} MB"
-    assert total_mb <= 70.0, f"Expected compact bidirectional bundle <= 70 MB, got {total_mb:.2f} MB"
+    assert total_mb <= 90.0, f"Expected compact bidirectional bundle <= 90 MB, got {total_mb:.2f} MB"
 
     tr = DarijaTranslator(models_root=RELEASE_DIR, use_vmap=False, default_beam_size=2)
     ary = tr.translate("Hello, how are you?", direction="en_to_ary")

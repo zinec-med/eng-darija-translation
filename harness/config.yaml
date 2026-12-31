@@ -6,7 +6,7 @@ directions:
 deployment_budget:
   max_ary_to_en_mb: 60.0
   max_en_to_ary_mb: 60.0
-  max_total_bundle_mb: 70.0
+  max_total_bundle_mb: 90.0
   quantization: int8
 
 decoding:

@@ -1,0 +1,100 @@
+
+========== TEST 01 ==========
+ماشي حيث ما عارضتكش يعني كنت موافق، غير ما بغيتش ندخل معاك فنقاش عارف من الأول أنه ما غادي يوصل لحتى نتيجة.
+{"source": "ماشي حيث ما عارضتكش يعني كنت موافق، غير ما بغيتش ندخل معاك فنقاش عارف من الأول أنه ما غادي يوصل لحتى نتيجة.", "translation": "Just because I didn't object to you doesn't mean I agreed; I just didn't want to get in with you in a discussion that I know from the start that it wouldn't lead to any result.", "direction": "ary_to_en", "latency_ms": 1713.69}
+EXIT STATUS: 0
+
+========== TEST 02 ==========
+قال ليا بلي ما وعدها بوالو، ولكن هي كانت كتفكر فداك الكلام اللي قال ليها نهار طلب منها تصبر عليه.
+{"source": "قال ليا بلي ما وعدها بوالو، ولكن هي كانت كتفكر فداك الكلام اللي قال ليها نهار طلب منها تصبر عليه.", "translation": "He told me that he didn't promise her anything, but she was thinking about those words he told her the day he asked her to be patient.", "direction": "ary_to_en", "latency_ms": 984.01}
+EXIT STATUS: 0
+
+========== TEST 03 ==========
+إلا كنتي فعلاً ما مهتمش برأيي، علاش كل مرة كتبدل القرار ديالك من بعد ما كنشرح ليك وجهة نظري؟
+{"source": "إلا كنتي فعلاً ما مهتمش برأيي، علاش كل مرة كتبدل القرار ديالك من بعد ما كنشرح ليك وجهة نظري؟", "translation": "If you're really not interested in my opinion, why does every time you change your decision after I explain my perspective to you?", "direction": "ary_to_en", "latency_ms": 832.54}
+EXIT STATUS: 0
+
+========== TEST 04 ==========
+ماشي المشكل أنك نسيتي، المشكل أنك تصرفتي بحال إلا أنا اللي خاصني نذكرك بحاجة كانت مهمة عندك حتى هي.
+{"source": "ماشي المشكل أنك نسيتي، المشكل أنك تصرفتي بحال إلا أنا اللي خاصني نذكرك بحاجة كانت مهمة عندك حتى هي.", "translation": "It's not the problem that you forgot; the problem is that you acted as if I'm the one who needs to remember you was important to you too.", "direction": "ary_to_en", "latency_ms": 1103.66}
+EXIT STATUS: 0
+
+========== TEST 05 ==========
+هي ما قالتش ليه أنه كذب، قالت ليه غير أن اللي قال ماشي هو نفس الشي اللي وقع.
+{"source": "هي ما قالتش ليه أنه كذب، قالت ليه غير أن اللي قال ماشي هو نفس الشي اللي وقع.", "translation": "She didn't tell him that he lied; she only told him that whoever said wasn't the same thing that happened.", "direction": "ary_to_en", "latency_ms": 858.4}
+EXIT STATUS: 0
+
+========== TEST 06 ==========
+كنت غادي نتفهم إلا قلتي ليا ما قدرتيش، ولكن ماشي إلا بقيتي كتقنعني بلي أصلاً ما كانش خاصني نتسنى منك والو.
+{"source": "كنت غادي نتفهم إلا قلتي ليا ما قدرتيش، ولكن ماشي إلا بقيتي كتقنعني بلي أصلاً ما كانش خاصني نتسنى منك والو.", "translation": "I would have understood if you told me you couldn't, but not if you kept convincing me that I shouldn't have expected anything from you.", "direction": "ary_to_en", "latency_ms": 1096.01}
+EXIT STATUS: 0
+
+========== TEST 07 ==========
+هو فهم من سكوتها أنها موافقة، وهي سكتات غير حيث عارفة أن أي جواب غادي يعطيه فرصة يقلب الموضوع عليها.
+{"source": "هو فهم من سكوتها أنها موافقة، وهي سكتات غير حيث عارفة أن أي جواب غادي يعطيه فرصة يقلب الموضوع عليها.", "translation": "He understood from silence that she agreed, and she stayed silent simply because he knew that any answer would give him a chance to turn the matter over her.", "direction": "ary_to_en", "latency_ms": 1084.4}
+EXIT STATUS: 0
+
+========== TEST 08 ==========
+ما طلبتش منك تشرح ليا علاش درتي هكا، طلبت منك تفهم علاش الطريقة اللي درتي بها هكا جرحتني.
+{"source": "ما طلبتش منك تشرح ليا علاش درتي هكا، طلبت منك تفهم علاش الطريقة اللي درتي بها هكا جرحتني.", "translation": "I didn't ask you to explain to me why you did that; I asked you to understand why the way you did it hurt me.", "direction": "ary_to_en", "latency_ms": 959.81}
+EXIT STATUS: 0
+
+========== TEST 09 ==========
+كل مرة كتقول ليا بلي ما عندك حتى اختيار، كنكتاشف من بعد أنك كنتي غير ما باغيش تختار الاختيار اللي ما يعجبكش.
+{"source": "كل مرة كتقول ليا بلي ما عندك حتى اختيار، كنكتاشف من بعد أنك كنتي غير ما باغيش تختار الاختيار اللي ما يعجبكش.", "translation": "Every time you tell me you don't have a choice, I realize after you were just not trying to choose which choice you don't like.", "direction": "ary_to_en", "latency_ms": 993.61}
+EXIT STATUS: 0
+
+========== TEST 10 ==========
+ماشي هو اللي بدل كلامو، هو غير بدل الطريقة اللي شرح بها كلامو منين عرف أن الناس فهموه على حقيقتو.
+{"source": "ماشي هو اللي بدل كلامو، هو غير بدل الطريقة اللي شرح بها كلامو منين عرف أن الناس فهموه على حقيقتو.", "translation": "He wasn't the one who changed his words; he just changed the way he explained his words when he realized that people understood him for his true nature.", "direction": "ary_to_en", "latency_ms": 1042.56}
+EXIT STATUS: 0
+
+========== TEST 11 ==========
+إلا ما كنتيش متأكد من كلامك، علاش قلتيه قدام الجميع بحال إلا ما كاين حتى احتمال تكون غالط؟
+{"source": "إلا ما كنتيش متأكد من كلامك، علاش قلتيه قدام الجميع بحال إلا ما كاين حتى احتمال تكون غالط؟", "translation": "If you're not sure about your words, why did you say it in front of everyone as if there's no longer the chance of being wrong?", "direction": "ary_to_en", "latency_ms": 1076.58}
+EXIT STATUS: 0
+
+========== TEST 12 ==========
+هي بغات تعرف واش هو نادم على القرار ولا غير نادم حيث القرار خلا الناس يشوفو شنو كان مخبي.
+{"source": "هي بغات تعرف واش هو نادم على القرار ولا غير نادم حيث القرار خلا الناس يشوفو شنو كان مخبي.", "translation": "She wanted to know whether he regrets the decision or just regrets because the decision made people see what he was hiding.", "direction": "ary_to_en", "latency_ms": 768.31}
+EXIT STATUS: 0
+
+========== TEST 13 ==========
+ماشي كلشي اللي سامحك نسى شنو درتي، وكاين اللي نسى التفاصيل ولكن ما بقاش قادر يثق فيك.
+{"source": "ماشي كلشي اللي سامحك نسى شنو درتي، وكاين اللي نسى التفاصيل ولكن ما بقاش قادر يثق فيك.", "translation": "Not everyone who forgives you forgot what you did, and there's someone who forgot the details but is no longer able to trust you.", "direction": "ary_to_en", "latency_ms": 1012.55}
+EXIT STATUS: 0
+
+========== TEST 14 ==========
+قال ليهم بلي ما رفضش الفكرة، غير ما لقا حتى سبب يخليه يوافق عليها، وهما خرجو من الهضرة مقتانعين أنه وافق.
+{"source": "قال ليهم بلي ما رفضش الفكرة، غير ما لقا حتى سبب يخليه يوافق عليها، وهما خرجو من الهضرة مقتانعين أنه وافق.", "translation": "He told them he didn't reject the idea; he just found no reason whatsoever to make him agree on it, and they came out of the conversation convinced he agreed.", "direction": "ary_to_en", "latency_ms": 1173.87}
+EXIT STATUS: 0
+
+========== TEST 15 ==========
+كنت كنظن أنك كتسولني باش تعرف رأيي، ماشي باش تلقى فجوابي شي حاجة تستعملها من بعد ضدي.
+{"source": "كنت كنظن أنك كتسولني باش تعرف رأيي، ماشي باش تلقى فجوابي شي حاجة تستعملها من بعد ضدي.", "translation": "I thought you were asking me to know my opinion, rather than find in my answer something you would use afterwards against me.", "direction": "ary_to_en", "latency_ms": 733.0}
+EXIT STATUS: 0
+
+========== TEST 16 ==========
+إلا كنتي عارف بلي كلامك غادي يتفهم بطريقة أخرى، علاش ما وضحتيش من الأول شنو كنتي قاصد؟
+{"source": "إلا كنتي عارف بلي كلامك غادي يتفهم بطريقة أخرى، علاش ما وضحتيش من الأول شنو كنتي قاصد؟", "translation": "If you know that your words will be understood in a different way, why didn't you explain from the start what you meant?", "direction": "ary_to_en", "latency_ms": 856.07}
+EXIT STATUS: 0
+
+========== TEST 17 ==========
+ماشي حيث رجعتي تهضر معايا يعني صلحتي اللي وقع، كاين فرق بين أنك ترجع وكأن والو ما وقع وبين أنك تعترف باللي وقع.
+{"source": "ماشي حيث رجعتي تهضر معايا يعني صلحتي اللي وقع، كاين فرق بين أنك ترجع وكأن والو ما وقع وبين أنك تعترف باللي وقع.", "translation": "It's not because you came back and talked to me doesn't mean my fix that happened; it's different from you coming back as if nothing happened and you admit it happened.", "direction": "ary_to_en", "latency_ms": 1123.54}
+EXIT STATUS: 0
+
+========== TEST 18 ==========
+هو قال بلي ما شافهاش، ولكن من بعد شرح بالتفصيل شنو كانت لابسة وفين كانت واقفة.
+{"source": "هو قال بلي ما شافهاش، ولكن من بعد شرح بالتفصيل شنو كانت لابسة وفين كانت واقفة.", "translation": "He said he didn't see her, but then he explained in detail what she was wearing and where she was standing.", "direction": "ary_to_en", "latency_ms": 760.58}
+EXIT STATUS: 0
+
+========== TEST 19 ==========
+ما كانش باغي يجرحها، ولكن كان باغي يخرج من الموقف بلا ما يتحمل مسؤولية القرار اللي خدا، وهادشي هو اللي جرحها.
+{"source": "ما كانش باغي يجرحها، ولكن كان باغي يخرج من الموقف بلا ما يتحمل مسؤولية القرار اللي خدا، وهادشي هو اللي جرحها.", "translation": "He didn't want to hurt her, but he wanted to get out of the situation without taking responsibility for the decision he took, and this is what hurt her.", "direction": "ary_to_en", "latency_ms": 1043.81}
+EXIT STATUS: 0
+
+========== TEST 20 ==========
+واش تبدل رأيك حيث اقتنعتي، ولا غير حيث بان ليك أن الاستمرار فالموقف الأول غادي يكلفك أكثر؟
+{"source": "واش تبدل رأيك حيث اقتنعتي، ولا غير حيث بان ليك أن الاستمرار فالموقف الأول غادي يكلفك أكثر؟", "translation": "Did you change your mind because you're convinced, or just because it turned out that continuing the first stance would cost you more?", "direction": "ary_to_en", "latency_ms": 944.8}
+EXIT STATUS: 0

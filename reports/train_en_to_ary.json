@@ -1,24 +1,52 @@
 {
   "direction": "en_to_ary",
-  "samples_seen": 9337,
-  "global_steps": 120,
-  "elapsed_minutes": 6.88,
+  "samples_seen": 7205,
+  "global_steps": 101,
+  "elapsed_minutes": 5.82,
   "history": [
     {
       "step": 0,
-      "val_loss": 2.6692,
-      "val_bleu": 24.56,
-      "val_chrf++": 42.23,
+      "val_loss": 2.5575,
+      "val_bleu": 26.46,
+      "val_chrf++": 44.89,
       "samples": [
         [
           "At the least sign of treason, however, I'll twist your neck for you.\"",
           "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
-          "على الأقل علامة ديال ترياسون، غادي نبدل ليك."
+          "على الأقل علامة على ترياسون، ولكن غادي نبدل ليك."
         ],
         [
           "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
           "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
-          "المعلومات المزورة اللي جاو في فيلم الرعب، اللي دار قلبو حتى لبن، ما غاديش يخرج معنا فالوقت الوقت. الجو غادي يكون مخربق، يالله نمشيو."
+          "المعلومات اللي جاو فالفيلم ديال الرعب والكتب، اللي دار قلبو لقلبو، ما غاديش يخرج معنا معنا ف آلة الزمن. الجوج غادي يكونو مرعب، يالله نمشيو."
+        ],
+        [
+          "Where's the roast?\"",
+          "\"وفين هو اللحم محمر؟\"",
+          "فين كاين السوارت؟"
+        ],
+        [
+          "He/It is overwhelming my favorite song.",
+          "كيصرع الأغنية المفضلة ديالي",
+          "هو كيزيد من الأغنية المفضلةة ديالي"
+        ]
+      ]
+    },
+    {
+      "step": 100,
+      "val_loss": 2.5395,
+      "val_bleu": 26.73,
+      "val_chrf++": 45.17,
+      "samples": [
+        [
+          "At the least sign of treason, however, I'll twist your neck for you.\"",
+          "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
+          "ولكن على الأقل علامة ديال ترياسون، غادي نبدل ليك."
+        ],
+        [
+          "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
+          "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
+          "المعلومات المزورة اللي جاو في الأفلام والكتب، اللي دار قلبو لبن، ما غاديش يخرج معنا معنا ف آلة الزمن. الجو كيدورو، يالله نمشيو."
         ],
         [
           "Where's the roast?\"",
@@ -28,64 +56,36 @@
         [
           "He/It is overwhelming my favorite song.",
           "كيصرع الأغنية المفضلة ديالي",
-          "هو ثقيلة الأغنية المفضلةة"
+          "هو كثر من الأغنية المفضلةة"
         ]
       ]
     },
     {
-      "step": 120,
-      "val_loss": 2.5575,
-      "val_bleu": 26.44,
-      "val_chrf++": 44.9,
-      "samples": [
-        [
-          "At the least sign of treason, however, I'll twist your neck for you.\"",
-          "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
-          "على الأقل علامة على ترياسون، ولكن غادي نبدل ليك."
-        ],
-        [
-          "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
-          "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
-          "المعلومات اللي جاو فالفيلم ديال الرعب والكتب، اللي دار قلبو لقلبو، ما غاديش يخرج معنا معنا ف آلة الزمن. الجوج غادي يكونو مرعب، يالله نمشيو."
-        ],
-        [
-          "Where's the roast?\"",
-          "\"وفين هو اللحم محمر؟\"",
-          "فين كاين السوارت؟"
-        ],
-        [
-          "He/It is overwhelming my favorite song.",
-          "كيصرع الأغنية المفضلة ديالي",
-          "هو كيزيد من الأغنية المفضلةة ديالي"
-        ]
-      ]
-    },
-    {
-      "step": 120,
+      "step": 101,
       "final": true,
-      "val_loss": 2.5575,
-      "val_bleu": 26.44,
-      "val_chrf++": 44.9,
+      "val_loss": 2.5395,
+      "val_bleu": 26.73,
+      "val_chrf++": 45.17,
       "samples": [
         [
           "At the least sign of treason, however, I'll twist your neck for you.\"",
           "\"ولكن غير تبان شي علامة ديال الغدر، غادي نلوي ليك عنقك.\"",
-          "على الأقل علامة على ترياسون، ولكن غادي نبدل ليك."
+          "ولكن على الأقل علامة ديال ترياسون، غادي نبدل ليك."
         ],
         [
           "The false information that came in horror movies and books, which turned his heart into hay, will not come out with us in the time machine today. The scenes are going to be horrific, let's go.",
           "والمعلومات الزائفة اللي جات في الأفلام وكتب الرعب فلي قلبو هشيش ميطلعش معانا فآلة الزمن اليوم راه المشاهد غادي تكون بشعة يلاه",
-          "المعلومات اللي جاو فالفيلم ديال الرعب والكتب، اللي دار قلبو لقلبو، ما غاديش يخرج معنا معنا ف آلة الزمن. الجوج غادي يكونو مرعب، يالله نمشيو."
+          "المعلومات المزورة اللي جاو في الأفلام والكتب، اللي دار قلبو لبن، ما غاديش يخرج معنا معنا ف آلة الزمن. الجو كيدورو، يالله نمشيو."
         ],
         [
           "Where's the roast?\"",
           "\"وفين هو اللحم محمر؟\"",
-          "فين كاين السوارت؟"
+          "فين كاين العود؟"
         ],
         [
           "He/It is overwhelming my favorite song.",
           "كيصرع الأغنية المفضلة ديالي",
-          "هو كيزيد من الأغنية المفضلةة ديالي"
+          "هو كثر من الأغنية المفضلةة"
         ]
       ]
     }

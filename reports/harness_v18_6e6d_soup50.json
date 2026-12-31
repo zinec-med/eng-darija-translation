@@ -1,0 +1,85 @@
+{
+  "tag": "v18_6e6d_soup50",
+  "models_dir": "/tmp/v18_soup50_ct2",
+  "beam_size": 2,
+  "size_mb": {
+    "ary_to_en": 54.86,
+    "en_to_ary": 29.26,
+    "total": 84.12
+  },
+  "tier2_contrastive_probes": {
+    "n": 36,
+    "pass_count": 35,
+    "pass_rate_pct": 97.22,
+    "by_bucket": {
+      "negation_mood": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "false_friends_msa": {
+        "pass": 7,
+        "total": 8,
+        "pct": 87.5
+      },
+      "pronoun_voice_causative": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "lexical_precision": {
+        "pass": 6,
+        "total": 6,
+        "pct": 100.0
+      },
+      "en_to_ary_naturalness": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      }
+    }
+  },
+  "hidden_holdout_aggregate": {
+    "n": 125,
+    "ary_to_en": {
+      "composite": 80.19,
+      "semantic_sim": 88.8,
+      "chrf++": 57.71,
+      "bleu": 36.67,
+      "ter": 47.23,
+      "neg_parity_pct": 93.6,
+      "tier1_splices": 0,
+      "tier1_nonwords": 7,
+      "tier1_script_fail": 0,
+      "tier1_len_fail": 0,
+      "tier2_past_to_imp_fail": 0,
+      "p50_ms": 689.6,
+      "p95_ms": 888.7
+    },
+    "en_to_ary": {
+      "composite": 58.6,
+      "chrf++": 40.86,
+      "bleu": 13.39,
+      "ter": 68.85,
+      "msa_drift_pct": 0.0,
+      "tier1_len_fail": 0,
+      "p50_ms": 331.5,
+      "p95_ms": 435.9
+    },
+    "bidirectional_score": 72.63
+  },
+  "hypothesis": "50/50 weight soup of v17_6e6d + v18_6e6d combining 0-splice Holdout peak with V18 real-world domain coverage",
+  "decision": "CANDIDATE",
+  "probe_failures": [
+    {
+      "id": "p13",
+      "bucket": "false_friends_msa",
+      "direction": "ary_to_en",
+      "src": "ما بغيتش نرجع هاد الاختلاف بيناتنا فرجة قدام الجيران.",
+      "out": "I didn't want to return this disagreement between us in front of the neighbors.",
+      "reasons": [
+        "missing_any:['spectacle', 'show', 'scene', 'entertainment', 'drama']"
+      ]
+    }
+  ]
+}
